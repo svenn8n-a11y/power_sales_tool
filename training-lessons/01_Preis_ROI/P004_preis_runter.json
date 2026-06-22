@@ -1,0 +1,296 @@
+{
+  "objection_id": "P004",
+  "objection_text": "Koennen Sie mit dem Preis runtergehen?",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P004_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Geschaeftsfuehrer eines Tiefbauunternehmens (90 MA). Nach der Preisfolie kommt sofort die Forderung.",
+      "customer_says": "Der Preis muss runter. Punkt. Was ist Ihr bester Preis?",
+      "customer_behavior": ["Lehnt sich vor", "Direkter fordernder Blick", "Klopft mit Stift auf den Tisch", "Spricht abgehackt"],
+      "hidden_psychology": "Standardreflex eines D-Typs. Er testet ob der Verkaeufer einknickt. 80% Verhandlungstaktik, 20% echte Preisgrenze.",
+      "correct_approach": {
+        "module": "Value-Based Negotiation",
+        "strategy": "Nie Rabatt ohne Gegenleistung. Kontrolle behalten durch Gegenfrage.",
+        "sample_response": "Faire Frage. Preisanpassung mache ich gerne - wenn es passt. Was koennten Sie im Gegenzug anbieten? Laengere Laufzeit, Referenz-Case-Study, oder schnelle Entscheidung diese Woche? Dann finden wir einen Weg.",
+        "key_techniques": ["Gegenleistungs-Matrix", "Kontrolle behalten", "Optionen geben statt einknicken"]
+      },
+      "wrong_responses": [
+        {"text": "Ja klar, 10% kann ich Ihnen geben.", "why_wrong": "Sofortiges Einknicken = Preis war nie fundiert. D-Typ verliert Respekt und fordert mehr."},
+        {"text": "Ich muss meinen Chef fragen ob das geht.", "why_wrong": "Zeigt Schwaeche und fehlende Entscheidungskompetenz. Gift fuer D-Typ."},
+        {"text": "Der Preis ist fair, andere zahlen das auch.", "why_wrong": "D-Typ interessiert nicht was andere zahlen. Er will SEINEN Deal."}
+      ],
+      "success_signals": ["Nennt eine Gegenleistung", "Fragt nach Konditionen bei laengerer Laufzeit", "Sagt 'Was genau bieten Sie bei 24 Monaten?'"],
+      "fail_signals": ["Wiederholt 'Preis runter, sonst nichts'", "Steht auf", "Greift zum Telefon"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Verhandlung mit dem Einkaufsleiter eines Konzerns (300 MA). Er hat ein Wettbewerbsangebot als Druckmittel und droht den Deal platzen zu lassen wenn Sie nicht 20% runtergehen. Deadline ist morgen.",
+      "customer_says": "20% runter oder der Deal geht an den Wettbewerber. Ich brauch die Entscheidung bis morgen 12 Uhr. Letzte Chance.",
+      "customer_behavior": ["Zeigt Wettbewerbsangebot auf dem Handy", "Steht halb auf", "Schaut demonstrativ auf die Uhr", "Ultimativer Tonfall"],
+      "hidden_psychology": "Klassischer D-Typ Bluff. Das Wettbewerbsangebot ist real, aber er bevorzugt Sie. Die Deadline ist inszeniert. Er will den besten Deal, nicht den billigsten Anbieter.",
+      "correct_approach": {
+        "module": "Souveraene Verhandlung + Paket-Anpassung",
+        "strategy": "Dem Ultimatum nicht nachgeben, stattdessen souveraen bleiben und das Paket anpassen statt den Preis zu senken",
+        "sample_response": "Verstehe den Druck. 20% pauschal runter kann ich nicht - das waere unserioes. Was ich kann: Wir schnueren ein Starter-Paket fuer 300 MA das 15% unter dem Vollpaket liegt. Sie starten schlank, und wenn der ROI nach 6 Monaten stimmt - und das wird er - erweitern wir. So bekommen Sie den Preis und ich die Integritaet. Funktioniert das fuer morgen 12 Uhr?",
+        "key_techniques": ["Souveraenitaet bei Ultimatum", "Paket-Anpassung statt Rabatt", "Seinen Zeitdruck aufgreifen", "Integritaet zeigen"]
+      },
+      "wrong_responses": [
+        {"text": "OK, 20% bekommen Sie. Wo unterschreiben wir?", "why_wrong": "Entwertet alles. D-Typ denkt: 'Wenn 20% so einfach gehen, waren 30% drin.'"},
+        {"text": "Ich kann maximal 8% anbieten, mehr geht nicht.", "why_wrong": "Wirkt wie Feilschen auf dem Basar. Kein strategischer Ansatz."},
+        {"text": "Dann muessen Sie eben den Wettbewerber nehmen.", "why_wrong": "Zu frueh aufgegeben. D-Typ blufft - er WILL den Deal mit Ihnen."}
+      ],
+      "success_signals": ["Setzt sich wieder hin", "Fragt nach dem Starter-Paket Details", "Die Deadline wird flexibler"],
+      "fail_signals": ["Steht auf und geht", "Ruft den Wettbewerber an", "Sagt 'Dann wars das'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Finales Verhandlungsmeeting. Der Vorstand (D-Typ) sitzt mit seinem Einkaufsleiter (G-Typ) zusammen. Der Einkaufsleiter hat eine detaillierte Preisanalyse, der Vorstand will schnell abschliessen. Beide fordern Preisnachlass - aber aus unterschiedlichen Gruenden.",
+      "customer_says": "[Vorstand]: 'Machen Sie mir einen besseren Preis und wir sind im Geschaeft.' [Einkaufsleiter]: 'Konkret: Ihre Marge auf Schulungskosten liegt bei geschaetzt 45%. Das muss besser gehen.'",
+      "customer_behavior": ["Vorstand ungeduldig, will Ergebnis", "Einkaufsleiter hat Taschenrechner", "Beide schauen Sie erwartungsvoll an", "Vorstand trommelt mit Fingern"],
+      "hidden_psychology": "Zwei Verhandler, zwei Stile. Der Vorstand will den schnellen Handschlag (D-Typ), der Einkaufsleiter eine kalkulierbare Loesung (G-Typ). Sie muessen beide gleichzeitig bedienen.",
+      "correct_approach": {
+        "module": "Dual-Stakeholder-Verhandlung",
+        "strategy": "Dem Vorstand das schnelle Ergebnis geben UND dem Einkaufsleiter die Zahlen-Logik liefern - im selben Atemzug",
+        "sample_response": "[Zum Vorstand] Herr [Name], Deal: 24-Monats-Vertrag, 8% Gesamtrabatt, Abschluss heute. [Zum Einkaufsleiter] Herr [Name], zur Schulungsmarge: Sie liegen mit 45% falsch - es sind 28%, weil wir dedizierte Trainer einsetzen. Aber ich kann Ihnen ein Train-the-Trainer-Modell anbieten das die Schulungskosten um 35% senkt. [Zu beiden] Damit sparen Sie insgesamt 12% gegenueber dem Listenpreis und haben langfristig niedrigere Schulungskosten. Passt fuer Sie beide?",
+        "key_techniques": ["Jeden Stakeholder separat adressieren", "Unterschiedliche Sprache pro Typ", "Marge korrigieren mit Fakten", "Win-Win fuer beide"]
+      },
+      "wrong_responses": [
+        {"text": "Lassen Sie mich ein neues Angebot kalkulieren und naechste Woche...", "why_wrong": "Vorstand will JETZT abschliessen. Verzoegerung = Deal-Killer."},
+        {"text": "12% Rabatt auf alles, fertig.", "why_wrong": "Ignoriert den Einkaufsleiter komplett. Und verschenkt Marge pauschal."},
+        {"text": "Unsere Preise sind marktkonform, da gibt es wenig Spielraum.", "why_wrong": "Beide haben Nachlass gefordert. 'Kein Spielraum' beendet die Verhandlung."}
+      ],
+      "success_signals": ["Vorstand nickt schnell", "Einkaufsleiter prueft die Train-the-Trainer Kalkulation", "Einer sagt 'Klingt vernuenftig'"],
+      "fail_signals": ["Vorstand wird ungeduldig", "Einkaufsleiter widerspricht der Margenkorrektur", "Meeting wird vertagt"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Lockeres Gespraech mit dem Personalleiter eines Handwerksbetriebs (50 MA). Er mag Sie und das Produkt, fragt aber charmant nach einem Nachlass.",
+      "customer_says": "Sagen Sie mal, koennen wir da nicht was am Preis machen? Wir sind ja jetzt quasi Freunde, oder? [lacht]",
+      "customer_behavior": ["Laechelt breit", "Lehnt sich vertraulich vor", "Klopft Ihnen auf die Schulter", "Zwinkert"],
+      "hidden_psychology": "I-Typ nutzt die Beziehung als Verhandlungshebel. Meint es nicht boese, erwartet aber einen 'Freundschaftspreis'. Will sich besonders fuehlen.",
+      "correct_approach": {
+        "module": "Beziehungs-Wert-Balance",
+        "strategy": "Die Beziehung bestaetigen und einen exklusiven Vorteil anbieten der kein reiner Rabatt ist",
+        "sample_response": "[Laechelt] Freunde auf jeden Fall! Und gerade deshalb will ich Ihnen nicht irgendeinen Rabatt geben der das Produkt entwertet. Was ich Ihnen anbieten kann: Wenn wir heute handshaken, bekommen Sie unsere Premium-Schulung im Wert von 2.800 Euro gratis dazu. Das bekommt nicht jeder - aber Freunde schon.",
+        "key_techniques": ["Beziehung bestaetigen", "Exklusivitaet statt Rabatt", "Mehrwert statt Preissenkung", "Humor aufgreifen"]
+      },
+      "wrong_responses": [
+        {"text": "Tut mir leid, unsere Preise sind fuer alle gleich.", "why_wrong": "I-Typ will sich besonders fuehlen. 'Gleich wie alle' ist eine Abfuhr."},
+        {"text": "Na gut, 5% Freundschaftsrabatt fuer Sie.", "why_wrong": "Zu einfach. I-Typ wird das naechste Mal 10% wollen."},
+        {"text": "Lassen Sie uns lieber ueber den Wert sprechen als ueber den Preis.", "why_wrong": "Zu sachlich. Zerstoert die lockere Atmosphaere die der I-Typ liebt."}
+      ],
+      "success_signals": ["Lacht und sagt 'Das nehm ich!'", "Fuehlt sich exklusiv behandelt", "Erzaehlt Kollegen vom 'Sonder-Deal'"],
+      "fail_signals": ["Wird stiller", "Sagt 'Andere geben mir Rabatt'", "Beziehung kuehlt ab"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Der Vertriebsleiter eines Bauunternehmens (140 MA) hat das System seinem Golfpartner gezeigt, der auch Unternehmer ist. Beide wollen kaufen, aber nur wenn Sie einen Mengenrabatt fuer beide zusammen geben.",
+      "customer_says": "Hey, cooler Deal fuer Sie: Mein Golfkumpel und ich - zusammen 280 Mitarbeiter! Dafuer muss aber ein ordentlicher Rabatt drin sein. Sonst kauft keiner von uns. Win-Win, oder?",
+      "customer_behavior": ["Begeistert", "Spricht ueber seinen Golfkumpel wie ueber Familie", "Malt Szenarien aus", "Redet schnell und viel"],
+      "hidden_psychology": "I-Typ liebt es Deals zu machen und andere einzubinden. Der Golfkumpel-Deal gibt ihm Status als Dealmaker. Er will vor dem Freund gut dastehen.",
+      "correct_approach": {
+        "module": "Partner-Deal + Status-Booster",
+        "strategy": "Den Partner-Deal als exklusives Programm framen das ihm Status gibt, mit realem aber kontrolliertem Vorteil",
+        "sample_response": "Genial! Sie als Partner-Duo ist fuer uns Gold wert. Hier mein Vorschlag: Wir machen ein exklusives 'Partner-Programm' - nicht einfach Rabatt, sondern echten Mehrwert. Beide bekommen Premium-Onboarding, einen dedizierten Ansprechpartner, und 10% auf die Jahreslizenz bei gleichzeitigem Start. Und Sie beide werden als Referenz-Partner auf unserer Website gefeatured. Stellen Sie sich vor: Ihr Name auf unserer Partnerseite! Das koennen Sie auf dem Golfplatz erzaehlen.",
+        "key_techniques": ["Partner-Programm statt Rabatt", "Status-Element: Referenz-Partner", "Exklusivitaet betonen", "Storytelling-Potenzial geben"]
+      },
+      "wrong_responses": [
+        {"text": "Fuer 280 MA kann ich 15% machen.", "why_wrong": "Reiner Rabatt ohne Gegenwert. Und der I-Typ hat kein Status-Element zum Angeben."},
+        {"text": "Jeder muss seinen eigenen Vertrag abschliessen.", "why_wrong": "Zerstoert das Partner-Feeling das der I-Typ liebt."},
+        {"text": "Mengenrabatte starten erst ab 500 Mitarbeitern.", "why_wrong": "Buerokratisch. I-Typ will kreative Loesungen, keine Regeln."}
+      ],
+      "success_signals": ["Ruft sofort den Golfkumpel an", "Begeistert sich fuer Referenz-Partner", "Sagt 'Das ist genial!'"],
+      "fail_signals": ["Runzelt die Stirn", "Sagt 'Da muss mehr gehen'", "Vergleicht mit anderen Rabatten"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Galadinner eines Branchenverbands. Sie sitzen am Tisch des Vorsitzenden (I-Typ, 200 MA Bauunternehmen) der laut verkuendet dass er Ihr System kaufen will - aber nur wenn der Preis stimmt. Vier andere Unternehmer hoeren zu und werden potenzielle Kunden.",
+      "customer_says": "[Laut zum Tisch] Also Leute, ich sag euch - das System ist der Hammer! ABER [zu Ihnen gewandt] - Sie muessen mir schon entgegenkommen. Wenn ich kaufe, kaufen die hier alle auch! Das muss sich doch lohnen fuer Sie, oder?",
+      "customer_behavior": ["Spricht laut fuer den ganzen Tisch", "Will vor den anderen als Dealmaker dastehen", "Alle schauen auf Sie", "Atmosphaere ist festlich aber alle hoeren zu"],
+      "hidden_psychology": "Oeffentliche Verhandlung. Der I-Typ nutzt die soziale Buehne als Druckmittel. Er will als Anfuehrer dastehen der den besten Deal fuer alle rausholt. Gleichzeitig eine riesige Chance: 5 potenzielle Kunden an einem Tisch.",
+      "correct_approach": {
+        "module": "Buehnen-Management + Gruppen-Deal",
+        "strategy": "Die oeffentliche Buehne nutzen statt dagegen zu kaempfen. Ihn zum Helden machen und einen Gruppen-Vorteil anbieten der alle begeistert",
+        "sample_response": "[Steht auf, Weinglas in der Hand] Herr [Name], Sie haben mich ueberzeugt! Mein Angebot an diesen Tisch: Jeder der innerhalb von 60 Tagen startet bekommt unser exklusives 'Founders Circle' Paket - 12% Vorteil, Priority-Support und ein jaehrliches Erfahrungsaustausch-Dinner genau wie dieses hier, gesponsert von uns. Und Herr [Name] - als Initiator bekommen Sie den Titel 'Founding Partner' mit allem was dazugehoert. Auf gute Geschaefte! [hebt das Glas]",
+        "key_techniques": ["Buehne nutzen statt fliehen", "Ihn als Founding Partner ehren", "Gruppenangebot fuer alle", "Zeitlimit 60 Tage", "Sozialen Moment schaffen"]
+      },
+      "wrong_responses": [
+        {"text": "Darueber sprechen wir besser unter vier Augen.", "why_wrong": "Nimmt dem I-Typ seine Buehne. Er will oeffentlich glaenzen."},
+        {"text": "Rabatte haengen vom Einzelvertrag ab, jeder bekommt ein individuelles Angebot.", "why_wrong": "Buerokratisch. Toetet die Energie des Moments."},
+        {"text": "Na klar, fuer Sie mach ich alles moeglich!", "why_wrong": "Leere Phrase. Kein konkretes Angebot. Wirkt unserioes vor Publikum."}
+      ],
+      "success_signals": ["Der Tisch klatscht oder lacht", "Andere Unternehmer fragen nach Details", "Vorsitzender strahlt und prostet zu"],
+      "fail_signals": ["Peinliche Stille", "Jemand wechselt das Thema", "Vorsitzender wird leiser"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefonat mit der Buero-Managerin eines Handwerksbetriebs (40 MA). Sie hat das Angebot bekommen und findet den Preis zu hoch, traut sich aber kaum zu verhandeln.",
+      "customer_says": "Also, der Preis ist schon... naja... wir haben nicht so viel Spielraum. Waere es moeglich dass man da eventuell...?",
+      "customer_behavior": ["Spricht leise und zoegerlich", "Beendet Saetze nicht", "Entschuldigt sich fast fuer die Frage", "Lange Pausen"],
+      "hidden_psychology": "S-Typ fuehlt sich unwohl beim Verhandeln. Will die Beziehung nicht gefaehrden. Braucht Hilfe die richtige Option zu finden.",
+      "correct_approach": {
+        "module": "Sanfte Optionen-Praesentation",
+        "strategy": "Ihr die Verhandlung abnehmen indem man proaktiv Optionen anbietet und die Entscheidung einfach macht",
+        "sample_response": "Natuerlich koennen wir darueber sprechen, Frau [Name]. Kein Problem. Ich habe drei Moeglichkeiten fuer Sie: Option A - Starter-Paket mit den wichtigsten Funktionen, 30% unter dem Vollpreis. Option B - Vollpaket mit Ratenzahlung ueber 6 Monate. Option C - Pilot mit einer Abteilung fuer 2.800 Euro zum Testen. Welche Variante passt am besten zu Ihrer Situation?",
+        "key_techniques": ["Druck rausnehmen", "Drei klare Optionen", "Sie waehlen lassen", "Kein Verhandlungsdruck"]
+      },
+      "wrong_responses": [
+        {"text": "Was genau ist Ihr Budget? Dann sehen wir was geht.", "why_wrong": "Setzt sie unter Druck konkrekt zu werden. S-Typ mag das nicht."},
+        {"text": "Der Preis ist bereits sehr fair kalkuliert.", "why_wrong": "Klingt wie Ablehnung. S-Typ nimmt das persoenlich."},
+        {"text": "Andere Kunden zahlen das ohne Probleme.", "why_wrong": "Impliziert sie kann es sich nicht leisten. Beschaemend fuer S-Typ."}
+      ],
+      "success_signals": ["Fragt nach einer der Optionen", "Klingt erleichtert", "Sagt 'Das mit dem Pilot klingt gut'"],
+      "fail_signals": ["Entschuldigt sich und legt auf", "Sagt sie muss nochmal drueber nachdenken", "Wird ganz still"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Meeting mit dem Betriebsleiter und seiner Assistentin in einem Familien-Bauunternehmen (120 MA). Die Assistentin macht die Zahlen und hat dem Betriebsleiter gesagt der Preis sei zu hoch. Der Betriebsleiter will eigentlich kaufen, traut sich aber nicht gegen seine Assistentin.",
+      "customer_says": "[Betriebsleiter schaut zur Assistentin] Frau Mueller sagt der Preis ist zu hoch... und sie kennt unsere Zahlen am besten. Koennen Sie da was machen?",
+      "customer_behavior": ["Schaut hilfesuchend zwischen Ihnen und Assistentin", "Assistentin hat die Arme verschraenkt", "Betriebsleiter will es allen recht machen", "Nervoes"],
+      "hidden_psychology": "Zwei-Personen-Dynamik: Er will kaufen, sie blockt. Er braucht dass Sie die Assistentin ueberzeugen, damit er seine Entscheidung durchsetzen kann ohne Konflikt.",
+      "correct_approach": {
+        "module": "Team-Ueberzeugung + Assistentin als Ally",
+        "strategy": "Die Assistentin direkt einbinden und zu Ihrer Verbuendeten machen, indem Sie ihre Kompetenz anerkennen und mit ihren Zahlen arbeiten",
+        "sample_response": "Frau Mueller, ich schaetze dass Sie so genau hinschauen - das ist genau was ein guter Betrieb braucht. Darf ich Sie etwas fragen: Wie viele Stunden im Monat verbringen Sie persoenlich mit der Workwear-Verwaltung? [Antwort] OK, das sind bei Ihrem Stundensatz rund [X] Euro. Unser System wuerde Ihnen [Y] Stunden zurueckgeben. Lassen Sie uns gemeinsam rechnen ob sich das fuer SIE persoenlich lohnt - nicht fuer mich, fuer Sie.",
+        "key_techniques": ["Assistentin zur Expertin machen", "IHRE persoenliche Zeitersparnis", "Gemeinsam rechnen", "Beide einbinden"]
+      },
+      "wrong_responses": [
+        {"text": "[Zum Betriebsleiter] Am Ende entscheiden ja Sie...", "why_wrong": "Uebergeht die Assistentin und schafft Konflikt. S-Typ-Chef will gerade keinen."},
+        {"text": "Ihre Zahlen stimmen schon, aber der Nutzen geht darueber hinaus.", "why_wrong": "Invalidiert die Arbeit der Assistentin. Sie wird noch mehr blocken."},
+        {"text": "Wir koennen das Paket anpassen damit es ins Budget passt.", "why_wrong": "Geht nicht auf die Dynamik ein. Das Problem ist nicht nur der Preis sondern die Teamdynamik."}
+      ],
+      "success_signals": ["Assistentin oeffnet ihren Laptop", "Beginnt mitzurechnen", "Betriebsleiter entspannt sich"],
+      "fail_signals": ["Assistentin schuettelt den Kopf", "Betriebsleiter sagt 'Wir besprechen das intern'", "Meeting wird frueh beendet"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Der Personalleiter eines Baukonzerns (250 MA) hat intern fuer Ihr System gekaempft. Der Einkauf hat den Preis abgelehnt und den Billigeren empfohlen. Jetzt bittet er Sie verzweifelt um Preisnachlass, weil er sonst befuerchtet sein Ansehen intern zu verlieren.",
+      "customer_says": "Bitte... ich brauche irgendetwas was ich dem Einkauf vorlegen kann. Wenn wir den Billigeren nehmen war meine ganze Arbeit umsonst. Ich will nicht als derjenige dastehen der teure Projekte anschleppt. Koennen Sie mir nicht irgendwie helfen?",
+      "customer_behavior": ["Stimme zittert leicht", "Schaut auf den Tisch", "Haende ineinander verschraenkt", "Wirkt verzweifelt"],
+      "hidden_psychology": "Es geht nicht mehr um den Preis - es geht um seinen Status und seine Selbstachtung. Er hat sich persoenlich invested und fuehlt sich bedroht. Braucht eine Rettungsleine die sein Gesicht wahrt.",
+      "correct_approach": {
+        "module": "Champion-Rettung + Kreative Paketierung",
+        "strategy": "Ihm emotional Sicherheit geben und dann eine kreative Loesung finden die dem Einkauf ein 'Ja' erleichtert ohne den vollen Rabatt zu geben",
+        "sample_response": "Herr [Name], zunaechst: Dass Sie so fuer Ihr Team kaempfen zeigt Integritaet. Das vergisst keiner. Jetzt zur Loesung: Ich kann den Listenpreis nicht aendern - aber wir koennen das Paket so schnueren dass der Einkauf Ja sagen MUSS. Erstens: Wir verschieben die Schulungskosten ins zweite Jahr - das senkt die Erstjahreskosten um 18%. Zweitens: Wir garantieren 15% Einsparung oder Geld zurueck. Drittens: Ich stelle Ihnen eine Vergleichsrechnung zusammen die zeigt dass der 'Billigere' in 24 Monaten teurer ist. Damit gehen Sie zum Einkauf nicht als Bittsteller sondern als jemand der die bessere Loesung gefunden hat.",
+        "key_techniques": ["Emotionale Rettung", "Kreative Paketierung statt Rabatt", "Geld-zurueck-Garantie", "Sein Image schuetzen"]
+      },
+      "wrong_responses": [
+        {"text": "Ich gebe Ihnen 15% damit Sie es durchbekommen.", "why_wrong": "Kurzfristig loest es das Problem, langfristig entwertet es das Produkt und er muss naechstes Mal wieder betteln."},
+        {"text": "Wenn der Einkauf so entscheidet muessen Sie das akzeptieren.", "why_wrong": "Laesst ihn allein. Er hat sich hilfesuchend an Sie gewandt."},
+        {"text": "Vielleicht sollten wir direkt mit dem Einkauf verhandeln.", "why_wrong": "Nimmt ihm die Kontrolle und sein Gesicht. Er will SELBST zum Einkauf gehen koennen."}
+      ],
+      "success_signals": ["Richtet sich auf", "Sagt 'Damit kann ich arbeiten'", "Fragt nach der Vergleichsrechnung"],
+      "fail_signals": ["Laesst den Kopf haengen", "Sagt 'Ich glaub das reicht nicht'", "Wird still"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ersttermin mit dem Controlling-Leiter eines Industrieunternehmens (75 MA). Er hat Ihre Preisliste analysiert und konkrete Nachfragen.",
+      "customer_says": "Ihre Preisliste zeigt 68 Euro pro User pro Monat. Der Branchendurchschnitt liegt bei 52 Euro. Das ist 31% ueber Benchmark. Wie rechtfertigen Sie das?",
+      "customer_behavior": ["Hat Branchenreport ausgedruckt", "Zeigt auf konkrete Zahlen", "Stift bereit", "Wartet auf praezise Antwort"],
+      "hidden_psychology": "Echter Daten-Vergleich, keine Taktik. Er will eine logische Erklaerung fuer die Abweichung. Wenn die stimmt, akzeptiert er den Preis.",
+      "correct_approach": {
+        "module": "Benchmark-Dekonstruktion",
+        "strategy": "Den Benchmark analysieren und zeigen dass er Aepfel mit Birnen vergleicht",
+        "sample_response": "31% ueber Benchmark - verstehe die Frage. Darf ich den Benchmark dekonstruieren? Der 52-Euro-Durchschnitt inkludiert: Nur Lizenzen. Unser 68-Euro-Preis inkludiert: Lizenz PLUS Implementierung, Schulung, laufenden Support und Prozessoptimierung. Wenn Sie beim Benchmark die gleichen Leistungen dazurechnen: 52 plus 8 Euro Implementierung amortisiert, plus 5 Euro Support, plus 6 Euro Schulung = 71 Euro. Wir sind also 3 Euro UNTER dem vergleichbaren Benchmark. Soll ich das in einer Tabelle aufbereiten?",
+        "key_techniques": ["Benchmark dekonstruieren", "Aepfel-mit-Birnen aufdecken", "Inkludierte Leistungen aufschluesseln", "Tabelle anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Benchmarks sind oft nicht aussagekraeftig.", "why_wrong": "Beleidigt seine Recherche. G-Typ vertraut Daten."},
+        {"text": "Wir bieten einfach mehr Qualitaet.", "why_wrong": "Nicht quantifiziert. G-Typ will Zahlen, nicht Adjektive."},
+        {"text": "Ich kann Ihnen ein individuelles Angebot machen.", "why_wrong": "Weicht der Frage aus. G-Typ will erst die ERKLAERUNG, dann den Preis."}
+      ],
+      "success_signals": ["Nickt bei der Aufschluesselung", "Rechnet selbst nach", "Will die Vergleichstabelle"],
+      "fail_signals": ["Sagt 'Die Leistungen brauchen wir nicht alle'", "Schliesst den Report", "Fragt nach reduziertem Paket"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Verhandlung mit dem CFO und IT-Leiter eines Mittelstaendlers (200 MA). Beide G-Typen. Sie haben ein detailliertes Pricing-Modell erstellt und fordern eine aufwandsbasierte Preisgestaltung statt Pauschale.",
+      "customer_says": "Ihr Pauschalpreis macht keinen Sinn fuer uns. Wir nutzen voraussichtlich nur 60% der Features. Warum sollen wir 100% zahlen? Wir wollen eine aufwandsbasierte Abrechnung.",
+      "customer_behavior": ["Zeigen eine Feature-Nutzungs-Analyse", "Haben jedes Feature bewertet", "Wollen modulare Preise", "Sehr sachlich"],
+      "hidden_psychology": "Kontrollbeduerfnis: G-Typen wollen nur fuer das zahlen was sie nutzen. Die Analyse ist gruendlich. Aber sie uebersehen dass die nicht-genutzten Features spaeter kritisch werden.",
+      "correct_approach": {
+        "module": "Modular-Paket + Wachstums-Logik",
+        "strategy": "Die Analyse wertschaetzen, ein modulares Angebot machen, aber aufzeigen warum die 'ungenutzten' Features spaeter wertvoll werden",
+        "sample_response": "Respekt - so eine Feature-Analyse sehe ich selten. Hier mein Vorschlag: Wir machen ein Core-Paket mit den 60% Features die Sie jetzt brauchen. Preis: 42 Euro statt 68 Euro pro User. Aber eine wichtige Info: Ihre Analyse zeigt Feature X und Y als 'nicht benoetigt'. Unsere Erfahrung bei Kunden Ihrer Groesse: Nach 12 Monaten nutzen 87% auch diese Features - weil Compliance-Anforderungen wachsen. Upgrade dann: 58 Euro. Paket von Anfang an: 68 Euro. Sie sparen langfristig 10 Euro pro User wenn Sie jetzt das Vollpaket nehmen. Hier die Break-Even-Rechnung.",
+        "key_techniques": ["Feature-Analyse anerkennen", "Modulares Angebot", "Wachstums-Prognose mit Daten", "Break-Even transparent rechnen"]
+      },
+      "wrong_responses": [
+        {"text": "Das Paket ist als Ganzes konzipiert und nicht teilbar.", "why_wrong": "Inflexibel. G-Typen hassen 'Friss oder Stirb'."},
+        {"text": "Die anderen Features brauchen Sie bestimmt auch bald.", "why_wrong": "Ohne Daten eine leere Behauptung. G-Typ wird das hinterfragen."},
+        {"text": "Aufwandsbasiert wird am Ende teurer fuer Sie.", "why_wrong": "Behauptung ohne Beweis. G-Typ will die RECHNUNG sehen."}
+      ],
+      "success_signals": ["Studieren die Break-Even-Rechnung", "Diskutieren untereinander ueber die Wachstums-Prognose", "Fragen nach den 87%-Daten"],
+      "fail_signals": ["Bestehen auf modularem Preis", "Sagen 'Wir brauchen die Features nie'", "Fordern andere Referenzen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P004_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Finale Preisverhandlung mit dem Einkaufsleiter (G-Typ) eines Konzerns (400 MA). Er hat ein automatisiertes Scoring-Tool das Angebote nach 23 gewichteten Kriterien bewertet. Ihr Score ist 87/100, der Wettbewerber hat 82/100 - aber der Algorithmus empfiehlt den Wettbewerber wegen des Preis-Score-Verhaeltnisses.",
+      "customer_says": "Unser Algorithmus sagt: Score 87 bei 272.000 Euro Jahreskosten ergibt einen Value-Score von 0.32. Wettbewerber: Score 82 bei 198.000 Euro, Value-Score 0.41. Mathematisch ist der Wettbewerber die bessere Wahl. Koennen Sie Ihren Value-Score verbessern - entweder durch hoeheren Score oder niedrigeren Preis?",
+      "customer_behavior": ["Zeigt Dashboard mit dem Algorithmus", "Alles ist quantifiziert", "Kein Raum fuer Emotion", "Erwartet eine mathematische Antwort"],
+      "hidden_psychology": "Er vertraut seinem Algorithmus, aber ist offen fuer eine Korrektur der Eingabewerte. Wenn Sie zeigen dass der Algorithmus falsche oder unvollstaendige Inputs hat, aendert sich das Ergebnis.",
+      "correct_approach": {
+        "module": "Algorithmus-Audit + Input-Korrektur",
+        "strategy": "Nicht den Algorithmus angreifen sondern die INPUTS hinterfragen. Fehlende Variablen identifizieren die das Ergebnis kippen",
+        "sample_response": "Kluges Tool. Darf ich die Inputs prufen? Drei Variablen fehlen im Modell: Erstens - Fehlerfolgekosten: Bei 400 MA und 12% Fehlerquote beim Wettbewerber vs. 2% bei uns = 40.000 Euro Differenz pro Jahr. Das aendert die Jahreskosten des Wettbewerbers auf 238.000 Euro. Zweitens - Produktivitaetsverlust durch manuelle Prozesse: 62.000 Euro bei 400 MA. Drittens - Compliance-Risiko: Ab 2027 neue PSA-Richtlinie, geschaetzt 35.000 Euro Anpassung beim Wettbewerber. Korrigierter Value-Score Wettbewerber: 82 bei 335.000 Euro = 0.24. Unser korrigierter: 87 bei 272.000 = 0.32. Soll ich die drei Variablen in Ihr Tool einpflegen?",
+        "key_techniques": ["Algorithmus respektieren", "Fehlende Inputs identifizieren", "Quantifizierte Korrekturen", "In seinem Tool arbeiten"]
+      },
+      "wrong_responses": [
+        {"text": "Algorithmen koennen nicht alles abbilden.", "why_wrong": "Beleidigt sein Tool und seine Methodik. G-Typ-Katastrophe."},
+        {"text": "Wir senken den Preis auf 230.000 damit der Score stimmt.", "why_wrong": "Race to the bottom. Und der Wettbewerber kann auch senken."},
+        {"text": "Unser Score ist 87 vs 82, das sollte reichen.", "why_wrong": "Er hat ERKLAERT warum der Score allein nicht reicht. Wiederholung hilft nicht."}
+      ],
+      "success_signals": ["Oeffnet sein Tool zur Eingabe", "Akzeptiert die drei neuen Variablen", "Rechnet den korrigierten Score"],
+      "fail_signals": ["Sagt 'Die Variablen sind nicht verifizierbar'", "Behaelt den alten Score", "Fordert den niedrigeren Preis"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

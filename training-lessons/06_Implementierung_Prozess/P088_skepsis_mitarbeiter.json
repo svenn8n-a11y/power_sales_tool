@@ -1,0 +1,201 @@
+{
+  "id": "P088",
+  "title": "Skepsis Mitarbeiter bei Systemumstellung",
+  "category_id": 6,
+  "category": "Implementierung & Prozess",
+  "objection": "Unsere Mitarbeiter sind skeptisch bei Systemumstellungen.",
+  "scenarios": [
+    {
+      "id": "P088_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Betriebsleiter winkt ab: 'Meine Leute auf der Baustelle interessiert kein neues System. Die wollen arbeiten, nicht klicken.'",
+      "customer_context": "Bauunternehmen mit 150 Mitarbeitern, ueberwiegend gewerbliche Mitarbeiter auf Baustellen. Betriebsleiter ist pragmatisch.",
+      "correct_response": "Genau richtig - deshalb ist unser System fuer Bauarbeiter gemacht, nicht fuer Bueroleute. QR-Code scannen, Groesse waehlen, fertig. 30 Sekunden. Bei der Firma Krause haben die Poliere nach einem Tag gesagt: 'Endlich kein Papierkram mehr.' Soll ich Ihnen das kurz am Handy zeigen? Dauert 2 Minuten.",
+      "wrong_responses": [
+        "Wir bieten ausfuehrliche Schulungen an, damit alle Mitarbeiter das System verstehen.",
+        "Die juengeren Mitarbeiter werden das schnell annehmen und den aelteren helfen.",
+        "Veraenderung ist immer schwierig, aber langfristig profitieren alle davon."
+      ],
+      "explanation": "D-Typen wollen keine langen Erklaerungen sondern Beweise. Live-Demo am Handy und Referenz von Bauarbeitern ueberzeugt mehr als jede Schulungsversprechen.",
+      "key_technique": "Sofort-Demo mit Praxis-Referenz"
+    },
+    {
+      "id": "P088_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der Geschaeftsfuehrer sagt direkt: 'Letzte Umstellung hat uns drei Kuendigungen gekostet. Fachkraefte, die wir nicht ersetzen koennen. Das Risiko gehe ich nicht ein.'",
+      "customer_context": "Industriebetrieb mit 350 Mitarbeitern in einem Markt mit akutem Fachkraeftemangel. Geschaeftsfuehrer hat konkrete Verluste durch fruehere Umstellungen erlebt.",
+      "correct_response": "Drei Fachkraefte verlieren - das ist ein echter Schaden. Aber Hand aufs Herz: Ihre Leute haben nicht wegen einer Software gekuendigt, sondern weil die Umstellung schlecht gemacht war. Wir drehen das um: Unsere Kunden berichten, dass gerade juengere Fachkraefte das System als Pluspunkt sehen. Die Firma Hoffmann nutzt es sogar im Recruiting: 'Moderner Arbeitgeber, digitale Prozesse.' Statt Kuendigungen bekommen Sie ein Argument im Kampf um Talente.",
+      "wrong_responses": [
+        "Wir haben ein spezielles Change-Management-Programm, das solche Risiken minimiert.",
+        "Bei unseren bisherigen Implementierungen gab es keine Kuendigungen.",
+        "Vielleicht waren die Kuendigungen nicht nur wegen der Umstellung?"
+      ],
+      "explanation": "Bei D-Typen den Einwand reframen: Von Risiko zu Chance. Fachkraeftemangel als Hebel nutzen und zeigen, dass das System ein Wettbewerbsvorteil im Recruiting ist.",
+      "key_technique": "Reframe: Von Kuendigungsrisiko zu Recruiting-Vorteil"
+    },
+    {
+      "id": "P088_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Vorstand haemmert auf den Tisch: 'Ich habe 800 gewerbliche Mitarbeiter, davon die Haelfte ueber 50. Die streiken, wenn ich denen eine App aufzwinge. Und der Betriebsrat wird das blockieren.'",
+      "customer_context": "Grosses Bauunternehmen, 800 Mitarbeiter, starker Betriebsrat, hoher Altersdurchschnitt. Vorstand hat Angst vor Arbeitskampf.",
+      "correct_response": "Herr Direktor, verstanden. Drei Punkte: Erstens - wir zwingen niemandem eine App auf. Es gibt auch QR-Code-Karten und Terminals. Jeder waehlt seinen Weg. Zweitens - wir haben 14 Implementierungen mit Betriebsraeten hinter uns. Ich schicke Ihnen die Betriebsvereinbarung der Firma Gross als Vorlage - die hat der Betriebsrat selbst mitentwickelt. Drittens - wir schulen zuerst Ihre Vertrauensleute. Die werden zu Champions. In 4 Wochen fragt keiner mehr nach dem alten System.",
+      "wrong_responses": [
+        "Wir koennen eine Umfrage unter den Mitarbeitern machen, um die Akzeptanz vorab zu testen.",
+        "Aeltere Mitarbeiter lernen das erfahrungsgemaess schneller als man denkt.",
+        "Vielleicht sollten wir den Betriebsrat von Anfang an einbinden?"
+      ],
+      "explanation": "Expert-Level: Mehrkanal-Zugang (App + QR + Terminal) entschaerft die App-Angst. Betriebsvereinbarungs-Vorlage zeigt Erfahrung. Champion-Strategie ueber Vertrauensleute ist der Schluessel.",
+      "key_technique": "Multi-Channel + Betriebsrats-Vorlage + Champion-Strategie"
+    },
+    {
+      "id": "P088_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Die Teamleiterin lacht nervoes: 'Ach wissen Sie, meine Maedels in der Verwaltung - die sind eher Team Papier. Die werden mich hassen, wenn ich jetzt noch ein System einfuehre!'",
+      "customer_context": "Handwerksbetrieb mit 90 Mitarbeitern. Teamleiterin hat ein gutes Verhaeltnis zu ihrem Team und will das nicht gefaehrden.",
+      "correct_response": "Ha, das kenne ich! Aber stellen Sie sich vor: Ihre Maedels muessen nie wieder Bestelllisten abtippen oder Lieferscheine sortieren. Bei der Firma Keller hat die Verwaltung nach zwei Wochen eine Dankeskarte an die Chefin geschrieben - kein Witz! Die haben ploetzlich zwei Stunden am Tag frei fuer die Dinge, die wirklich Spass machen. Sie werden die beliebteste Chefin aller Zeiten!",
+      "wrong_responses": [
+        "Papier ist leider nicht mehr zeitgemaess - die Digitalisierung kommt so oder so.",
+        "Wir koennen Ihnen Schulungsvideos zur Verfuegung stellen, die das Team in Ruhe anschauen kann.",
+        "Vielleicht koennen Sie das Team langsam an den Gedanken gewoehnen?"
+      ],
+      "explanation": "I-Typen reagieren auf emotionale Geschichten und den Wunsch, beliebt zu bleiben. Die Dankeskarten-Story und die Zeitersparnis fuer 'Spass-Aufgaben' sind perfekte Motivatoren.",
+      "key_technique": "Emotionale Erfolgsgeschichte mit Beliebtheits-Frame"
+    },
+    {
+      "id": "P088_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der HR-Manager wird nachdenklich: 'Sie kennen das ja - wir haben so eine coole Unternehmenskultur aufgebaut. Teamevents, flache Hierarchien. Jetzt kommen wir mit einem System um die Ecke und alle denken: Big Brother is watching.'",
+      "customer_context": "Modernes Unternehmen mit 200 Mitarbeitern, stolz auf Kultur und Werte. HR-Manager fuerchtet, dass ein System die Vertrauenskultur zerstoert.",
+      "correct_response": "Total nachvollziehbar! Und genau das ist der Punkt: Unser System IST Vertrauenskultur. Ihre Leute bestellen selbststaendig, ohne Genehmigungsmarathon. Kein Vorgesetzter muss freigeben, keine Kontrollanrufe. Das ist wie ein interner Online-Shop - Empowerment pur. Bei der Firma Lorenz hat der HR-Manager das bei der Weihnachtsfeier verkuendet und Standing Ovations bekommen! Die Mitarbeiter fuehlen sich ernst genommen, weil sie selbst entscheiden duerfen.",
+      "wrong_responses": [
+        "Wir haben strenge Datenschutzrichtlinien und keinerlei Ueberwachungsfunktionen.",
+        "Das System ist eher ein Service fuer die Mitarbeiter, nicht ein Kontrollinstrument.",
+        "Vielleicht koennen wir das System als Teil Ihrer Kulturinitiative positionieren?"
+      ],
+      "explanation": "I-Typen mit Kulturstolz: Das System als Ausdruck von Vertrauen und Empowerment framen, nicht als Kontrolle. Die Standing-Ovations-Story trifft den I-Typ ins Herz.",
+      "key_technique": "Kultur-Reframe: System als Empowerment-Tool"
+    },
+    {
+      "id": "P088_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Die Geschaeftsfuehrerin erzaehlt ausfuehrlich: 'Wissen Sie, mein Unternehmen ist wie eine Familie. 400 Leute, viele seit ueber 20 Jahren dabei. Die aelteren Mitarbeiter haben Angst vor der Digitalisierung. Die juengeren wollen Innovation. Und ich stehe dazwischen und will es allen recht machen.'",
+      "customer_context": "Familienunternehmen mit 400 Mitarbeitern, Generationenkonflikt bei Digitalisierung. Geschaeftsfuehrerin ist emotional stark involviert und will Harmonie bewahren.",
+      "correct_response": "Frau Hartmann, dass Sie so denken, zeigt warum Ihr Unternehmen funktioniert! Hier ist mein Vorschlag: Wir machen beide Gruppen gluecklich. Die Innovativen werden Early Adopter und gestalten mit - die fuehlen sich gehoert. Die Erfahrenen bekommen persoenliche Begleitung und einfache Zugaenge - QR-Karten statt App. Bei der Firma Weber hat ein 58-jaehriger Polier nach der Einfuehrung gesagt: 'Endlich versteht mich mal einer - keine App, einfach Karte scannen.' Der wurde zum groessten Fan! So verbinden Sie die Generationen statt sie zu spalten.",
+      "wrong_responses": [
+        "Wir haben spezielle Schulungsprogramme fuer verschiedene Altersgruppen.",
+        "Die juengeren Mitarbeiter koennen als Mentoren fuer die aelteren fungieren.",
+        "In einem Jahr werden alle das System lieben - Veraenderung braucht einfach Zeit."
+      ],
+      "explanation": "Expert-Level bei I-Typen: Beide Generationen emotional abholen. Die Geschichte des 58-jaehrigen Poliers verbindet die Welten. Familien-Metapher aufgreifen und das System als verbindendes Element positionieren.",
+      "key_technique": "Generationen-Bruecke mit individualisierten Zugaengen"
+    },
+    {
+      "id": "P088_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Die Sachbearbeiterin sagt leise: 'Ich weiss nicht... die Kollegen reden schon. Alle haben Angst, dass sie das neue System nicht verstehen. Niemand will als Bremser dastehen.'",
+      "customer_context": "Mittelstaendischer Betrieb, 160 Mitarbeiter. Sachbearbeiterin spricht fuer die Gruppe und faengt Stimmungen im Team auf.",
+      "correct_response": "Frau Mueller, dass Sie das so offen sagen, hilft uns sehr. Wissen Sie was? Genau das hoere ich am Anfang bei jedem Kunden. Und wissen Sie, was nach 3 Wochen passiert? Die gleichen Leute sagen: 'Warum haben wir das nicht frueher gemacht?' Wir schulen jeden persoenlich, in kleinen Gruppen, so oft wie noetig. Und ich verspreche Ihnen: Wenn jemand eine Frage hat - egal wie klein - ruft er an und bekommt sofort Hilfe. Niemand steht alleine da.",
+      "wrong_responses": [
+        "Das System ist wirklich sehr intuitiv - das versteht jeder auf Anhieb.",
+        "Angst ist unberechtigt, wir haben eine Erfolgsquote von 99%.",
+        "Vielleicht koennen Sie als Vorbild vorangehen und den Kollegen Mut machen?"
+      ],
+      "explanation": "S-Typen sprechen fuer die Gruppe. Individuelles Schulungsversprechen und die Garantie, dass niemand alleine steht, sind entscheidend. Niemals die Angst als unberechtigt abtun.",
+      "key_technique": "Persoenliche Begleitung mit Gruppen-Sicherheit"
+    },
+    {
+      "id": "P088_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der Abteilungsleiter sagt besorgt: 'Beim letzten Systemwechsel hat sich die Stimmung im Team wochenlang verschlechtert. Krankmeldungen sind gestiegen. Das will ich meinen Leuten nicht nochmal antun.'",
+      "customer_context": "Produktionsbetrieb, 280 Mitarbeiter. Abteilungsleiter ist fuersorglicher Teammensch, der sich fuer das Wohlbefinden seiner Mitarbeiter verantwortlich fuehlt.",
+      "correct_response": "Herr Richter, das zeigt, wie sehr Ihnen Ihre Leute am Herzen liegen. Und genau deshalb machen wir es diesmal komplett anders. Erstens: Kein Big Bang. Wir fuehren Schritt fuer Schritt ein, eine Funktion nach der anderen. Zweitens: Ihre Mitarbeiter bestimmen das Tempo. Wir sind erst zufrieden, wenn sie zufrieden sind. Drittens: Unser Team ist vor Ort - nicht als Kontrolleure, sondern als Helfer. Bei der Firma Berger hat der Krankenstand nach der Einfuehrung sogar abgenommen, weil der Frust mit der alten Zettelwirtschaft weg war.",
+      "wrong_responses": [
+        "Unsere Systeme sind viel benutzerfreundlicher als herkoemmliche Software.",
+        "Wir koennen eine Mitarbeiterbefragung vorab durchfuehren.",
+        "Krankmeldungen wegen einer Systemumstellung - das klingt aber ungewoehnlich."
+      ],
+      "explanation": "S-Typen mit Fuersorgepflicht: Schrittweise Einfuehrung, Tempo durch Mitarbeiter bestimmt, Vor-Ort-Begleitung. Die Krankenstand-Story dreht den Einwand positiv um.",
+      "key_technique": "Schrittweise Einfuehrung mit Mitarbeiter-Tempo"
+    },
+    {
+      "id": "P088_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Werkleiter raeumt ein: 'Herr Meier, mein Team ist mein Kapital. 30 Jahre habe ich diese Truppe aufgebaut. Die aelteren Kollegen fragen mich schon leise: Wird unser Job jetzt ueberfluessig? Ich kann denen nicht ins Gesicht luegen.'",
+      "customer_context": "Traditionelles Industrieunternehmen, 500 Mitarbeiter. Werkleiter kurz vor der Rente, will sein Lebenswerk nicht durch eine falsche Entscheidung beschaedigen.",
+      "correct_response": "Herr Werner, Ihr Team wird nicht ueberfluessig - im Gegenteil. Das System nimmt den Leuten die nervige Verwaltungsarbeit ab. Ihre erfahrenen Mitarbeiter koennen sich auf das konzentrieren, was sie am besten koennen: ihre eigentliche Arbeit. Ich schlage vor: Laden Sie mich ein, direkt mit Ihrem Team zu sprechen. Ich erklaere jedem persoenlich, was sich aendert und was nicht. Transparent, ehrlich, auf Augenhoehe. Bei der Firma Hartmann habe ich das mit 60 Mitarbeitern gemacht. Danach hat der dienstlteste Kollege gesagt: 'Endlich kuemmert sich jemand um den Papierkram - ich kann mich auf mein Handwerk konzentrieren.' Das ist kein Jobkiller, das ist ein Jobaufwerter.",
+      "wrong_responses": [
+        "Digitalisierung schafft mehr Jobs als sie vernichtet - das zeigen alle Studien.",
+        "Niemand wird entlassen, das System ersetzt nur manuelle Prozesse.",
+        "Vielleicht waere es gut, die Personalabteilung in das Gespraech einzubeziehen."
+      ],
+      "explanation": "Expert-Level bei S-Typen: Existenzaengste ernst nehmen, persoenliches Gespraech mit dem Team anbieten und das System als Jobaufwerter positionieren. Die direkte Aussage des dienstltesten Kollegen wiegt schwerer als jede Statistik.",
+      "key_technique": "Persoenliche Team-Ansprache mit Jobaufwerter-Frame"
+    },
+    {
+      "id": "P088_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Qualitaetsmanager fragt: 'Welche Akzeptanzrate haben Sie bei Systemumstellungen? Und wie messen Sie die Mitarbeiterzufriedenheit nach der Implementierung?'",
+      "customer_context": "Industrieunternehmen, 220 Mitarbeiter. Qualitaetsmanager denkt in KPIs und will messbare Ergebnisse.",
+      "correct_response": "Gute Frage. Unsere Akzeptanzrate liegt bei 94% nach 4 Wochen, gemessen an der aktiven Nutzung. Wir erheben das ueber Login-Frequenz und Bestellaktivitaet. Die Mitarbeiterzufriedenheit messen wir mit einem standardisierten NPS-Score vor und nach der Implementierung. Durchschnittliche Verbesserung: +32 Punkte. Ich kann Ihnen die anonymisierten Auswertungen der letzten 20 Implementierungen zeigen - aufgeschluesselt nach Branche und Unternehmensgroesse.",
+      "wrong_responses": [
+        "Die Mitarbeiter sind eigentlich immer zufrieden - wir bekommen selten Beschwerden.",
+        "Akzeptanz haengt stark vom Unternehmen ab, das kann ich pauschal nicht sagen.",
+        "Unsere Referenzkunden koennen Ihnen bestaetigen, dass die Mitarbeiter begeistert sind."
+      ],
+      "explanation": "G-Typen wollen messbare Daten. Akzeptanzrate mit Messmethode, NPS-Score und anonymisierte Auswertungen sind genau die richtige Sprache.",
+      "key_technique": "KPI-basierte Akzeptanzmessung mit Benchmarks"
+    },
+    {
+      "id": "P088_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der Organisationsentwickler analysiert: 'Change Management ist komplex. Welche Methodik setzen Sie ein? Kotter? ADKAR? Und wie adressieren Sie die unterschiedlichen Reifegrade in der Organisation?'",
+      "customer_context": "Mittelgrosser Konzern, 700 Mitarbeiter. Organisationsentwickler hat Change-Management-Expertise und will methodisch fundierte Antworten.",
+      "correct_response": "Wir arbeiten mit einem adaptierten ADKAR-Modell, fokussiert auf die Phasen Awareness und Ability. Konkret: Phase 1 - Awareness durch Stakeholder-Kommunikation und Informationsveranstaltungen. Phase 2 - Desire durch Early Adopter und Quick Wins in der Pilotgruppe. Phase 3 - Knowledge durch rollenbasierte Schulungen mit unterschiedlichen Tiefenleveln. Phase 4 - Ability durch Vor-Ort-Begleitung und Helpdesk. Die Reifegrade adressieren wir durch ein Segmentierungsmodell: Power User, Standard User, Minimal User - jede Gruppe bekommt einen angepassten Onboarding-Pfad. Den detaillierten Change-Plan schicke ich Ihnen als Dokument.",
+      "wrong_responses": [
+        "Wir haben ein bewaehrtes Vorgehen, das bei allen Kunden funktioniert.",
+        "Change Management machen wir natuerlich auch - das ist bei uns inkludiert.",
+        "Unsere Implementierungsberater sind in Change Management geschult."
+      ],
+      "explanation": "G-Typen mit Fachexpertise auf Augenhoehe begegnen. ADKAR-Modell konkret auf die Implementierung herunterbrechen und Segmentierungsmodell fuer unterschiedliche Reifegrade zeigen.",
+      "key_technique": "Methodisch fundierter Change-Plan mit Segmentierung"
+    },
+    {
+      "id": "P088_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Personalvorstand legt eine Studie auf den Tisch: 'McKinsey sagt, 70% aller Transformationsprojekte scheitern an der Mitarbeiterakzeptanz. Wie wollen Sie die fehlende 30% bei uns garantieren - mit 2.000 Mitarbeitern an 8 Standorten, davon 3 im Ausland?'",
+      "customer_context": "Internationaler Konzern, 2.000 Mitarbeiter, mehrere Laender. Personalvorstand ist akademisch gepraegt und argumentiert mit Studien.",
+      "correct_response": "Die McKinsey-Studie bezieht sich auf grosse Transformationsprojekte mit fundamentalem Kulturwandel. Unser Scope ist deutlich begrenzter: ein operatives Tool, das Alltagsprozesse vereinfacht - vergleichbar mit der Einfuehrung eines Kantinenbestellsystems, nicht einer ERP-Transformation. Trotzdem nehme ich Ihren Punkt ernst. Unsere Daten aus 147 Implementierungen zeigen eine Erfolgsrate von 96,6% - definiert als 80%+ aktive Nutzung nach 8 Wochen. Fuer Ihre Multi-Standort-Situation empfehle ich ein Wellenmodell: Pilot an einem deutschen Standort, dann Rollout in 3 Wellen mit standortspezifischen Anpassungen. Die Auslandsstandorte bekommen lokalisierte Interfaces und muttersprachliche Schulungen. Ich schicke Ihnen unseren Multi-Site-Rollout-Plan mit den Ergebnissen vergleichbarer Konzerne.",
+      "wrong_responses": [
+        "McKinsey-Studien sind oft sehr theoretisch - in der Praxis sieht das anders aus.",
+        "70% Scheitern bezieht sich auf andere Projekte, nicht auf unser System.",
+        "Wir haben Erfahrung mit internationalen Rollouts - das bekommen wir hin."
+      ],
+      "explanation": "Expert-Level bei G-Typen: Die Studie nicht entwerten, sondern methodisch einordnen. Eigene Daten mit klarer Definition dagegensetzen. Wellenmodell fuer Multi-Site zeigt strukturiertes Denken.",
+      "key_technique": "Wissenschaftliche Einordnung + Eigene Daten + Wellenmodell"
+    }
+  ]
+}

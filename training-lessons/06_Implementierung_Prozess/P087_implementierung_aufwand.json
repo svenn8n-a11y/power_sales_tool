@@ -1,0 +1,201 @@
+{
+  "id": "P087",
+  "title": "Aufwand Implementierung zu hoch",
+  "category_id": 6,
+  "category": "Implementierung & Prozess",
+  "objection": "Der Aufwand fuer die Implementierung ist uns zu hoch.",
+  "scenarios": [
+    {
+      "id": "P087_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Bauleiter eines mittelstaendischen Bauunternehmens sagt knapp: 'Implementierung? Das dauert doch ewig und bindet meine Leute. Keine Zeit dafuer.'",
+      "customer_context": "Unternehmen mit 200 Mitarbeitern, aktuell Excel-basierte Verwaltung. Bauleiter entscheidet schnell und will keine langen Projekte.",
+      "correct_response": "Verstehe - Zeit ist Geld. Deshalb uebernehmen wir 90% der Arbeit. Ihre Leute brauchen maximal 2 Stunden. In 3 Wochen laeuft das System. Ein Bauunternehmen Ihrer Groesse hat das kuerzlich in 18 Tagen geschafft - ohne Betriebsunterbrechung.",
+      "wrong_responses": [
+        "Naja, eine gewisse Umstellung ist natuerlich schon noetig...",
+        "Wir koennen das Projekt in mehrere Phasen aufteilen, damit es nicht so viel auf einmal ist.",
+        "Ich verstehe Ihre Bedenken, aber langfristig lohnt sich der Aufwand bestimmt."
+      ],
+      "explanation": "D-Typen wollen klare Fakten und schnelle Ergebnisse. Zeigen Sie, dass SIE den Aufwand tragen und nennen Sie konkrete Zeitrahmen. Vermeiden Sie vage Aussagen oder Relativierungen.",
+      "key_technique": "Wir-uebernehmen-Frame mit konkretem Zeitrahmen"
+    },
+    {
+      "id": "P087_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der Geschaeftsfuehrer eines Industriebetriebs unterbricht Sie: 'Hoeren Sie, wir haben letztes Jahr ein ERP eingefuehrt - 6 Monate Chaos. Ich mache das nicht nochmal mit. Punkt.'",
+      "customer_context": "450 Mitarbeiter, traumatische ERP-Einfuehrung. Geschaeftsfuehrer hat das Vertrauen in IT-Projekte verloren. Budget waere da, aber die Angst vor Wiederholung ist gross.",
+      "correct_response": "Herr Mueller, das ist kein IT-Projekt. Kein Server, keine Installation, keine Downtime. Cloud-Loesung, laeuft im Browser. Wir starten mit einem Pilotbereich - sagen wir 50 Mitarbeiter. Wenn das in 3 Wochen laeuft, rollen wir aus. Wenn nicht, stoppen wir ohne Kosten. Fair?",
+      "wrong_responses": [
+        "Das verstehe ich total, ERP-Einfuehrungen sind wirklich anstrengend. Aber unser System ist ganz anders.",
+        "Wir haben ein sehr erfahrenes Implementierungsteam, das schon viele Projekte erfolgreich begleitet hat.",
+        "Vielleicht sollten wir erstmal einen Workshop machen, um den genauen Aufwand zu ermitteln?"
+      ],
+      "explanation": "Bei vorbelasteten D-Typen ist De-Risking entscheidend. Pilot-Angebot mit klarer Exit-Option gibt Kontrolle zurueck. Klar abgrenzen von schlechten Erfahrungen. Niemals auf die Ebene 'unser Projekt ist anders' gehen - sondern beweisen.",
+      "key_technique": "De-Risking durch Pilot mit Exit-Klausel"
+    },
+    {
+      "id": "P087_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Vorstand eines Konzerns mit 2.000 Mitarbeitern an 12 Standorten sagt scharf: 'Wir haben drei Anbieter evaluiert. Alle versprechen einfache Implementierung, keiner hat geliefert. Warum sollte es bei Ihnen anders sein?'",
+      "customer_context": "Konzern mit gescheiterten Implementierungsversuchen bei zwei Wettbewerbern. Vorstand ist extrem skeptisch, aber der Handlungsdruck ist real - Compliance-Audit steht bevor.",
+      "correct_response": "Faire Frage. Drei Unterschiede: Erstens - wir haben die Bauer AG mit 2.400 Mitarbeitern an 15 Standorten in 4 Wochen live gebracht. Rufen Sie dort an, ich gebe Ihnen die Nummer des Vorstands. Zweitens - wir garantieren den Go-Live vertraglich mit Poenale. Drittens - Sie zahlen erst nach erfolgreichem Go-Live. Wenn wir nicht liefern, kostet es Sie nichts.",
+      "wrong_responses": [
+        "Wir haben ueber 100 Jahre Erfahrung und sind ein Familienunternehmen - wir stehen zu unseren Versprechen.",
+        "Ich wuerde vorschlagen, dass wir einen detaillierten Projektplan erstellen und Ihnen zeigen, wie wir die Implementierung strukturieren.",
+        "Das tut mir leid zu hoeren. Darf ich fragen, woran es bei den anderen Anbietern gescheitert ist?"
+      ],
+      "explanation": "Auf Expert-Level bei D-Typen zaehlen nur belastbare Beweise. Referenz zum Anrufen, vertragliche Garantie mit Poenale und risikofreies Zahlungsmodell. Jede Aussage muss verifizierbar sein.",
+      "key_technique": "Dreifach-Beweis: Referenz + Vertragsgarantie + Pay-on-Success"
+    },
+    {
+      "id": "P087_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Personalleiter strahlt erst, wird dann nachdenklich: 'Klingt toll! Aber ehrlich gesagt - so eine Umstellung ist doch immer stressig fuer alle Beteiligten, oder?'",
+      "customer_context": "Mittelstaendisches Unternehmen, 180 Mitarbeiter. Personalleiter ist begeisterungsfaehig, scheut aber Konflikte, die eine Umstellung mit sich bringen koennte.",
+      "correct_response": "Ich verstehe Sie total! Das Beste ist: Ihre Mitarbeiter werden das lieben. Stellen Sie sich vor - statt Zettelwirtschaft einfach per App die Arbeitskleidung bestellen, wie bei einem Online-Shop. Bei der Firma Schulz hat die Belegschaft nach einer Woche gesagt: 'Warum haben wir das nicht frueher gemacht?' Das wird ein echtes Highlight fuer Ihr Team!",
+      "wrong_responses": [
+        "Keine Sorge, der Aufwand ist wirklich minimal - das schaffen Sie locker.",
+        "Wir haben eine detaillierte Projektplanung, die jeden Schritt genau definiert.",
+        "Es gibt natuerlich eine Umstellungsphase, aber die ist in 3-4 Wochen vorbei."
+      ],
+      "explanation": "I-Typen brauchen emotionale Bilder und soziale Beweise. Zeigen Sie, dass die Mitarbeiter begeistert sein werden - das ist fuer I-Typen wichtiger als technische Details.",
+      "key_technique": "Emotionaler Social Proof mit Team-Begeisterung"
+    },
+    {
+      "id": "P087_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der Einkaufsleiter erinnert sich enthusiastisch: 'Mensch, das ist wie damals bei der Kantinen-Umstellung! Die Leute haben wochenlang gemeckert. Ich will nicht schon wieder der Buhmann sein.'",
+      "customer_context": "Unternehmen mit 300 Mitarbeitern. Einkaufsleiter ist beliebt und will das bleiben. Letzte Systemumstellung hat zu viel Unmut gefuehrt, er fuerchtet um seinen Ruf im Unternehmen.",
+      "correct_response": "Das verstehe ich, Herr Schmidt! Und genau deswegen machen wir Sie zum Helden: Wir starten mit den Leuten, die am lautesten nach Verbesserung rufen - Ihre Early Adopters. Die werden zu Ihren Champions und ueberzeugen den Rest von alleine. Statt Buhmann werden Sie derjenige, der endlich die nervige Zettelwirtschaft abgeschafft hat. Bei der Firma Weber hat der Einkaufsleiter danach den Innovationspreis bekommen!",
+      "wrong_responses": [
+        "Unsere Implementierung ist so reibungslos, dass es gar keinen Grund zum Meckern gibt.",
+        "Wir koennen vorab eine Mitarbeiterbefragung machen, um die Bedenken zu verstehen.",
+        "Die Kantinen-Umstellung ist nicht vergleichbar - unser System ist viel benutzerfreundlicher."
+      ],
+      "explanation": "I-Typen wollen gut dastehen. Change Management ueber Early Adopters und Champions adressiert die Angst vor Imageverlust. Die Helden-Story ist fuer I-Typen unwiderstehlich.",
+      "key_technique": "Helden-Narrative mit Champion-Strategie"
+    },
+    {
+      "id": "P087_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Die HR-Direktorin erzaehlt lebhaft: 'Wissen Sie was - ich bin total begeistert von Ihrem Konzept! Aber mein Chef, der CFO, der rechnet alles durch. Und der Betriebsrat wird auch Fragen stellen. Und die IT sowieso. Ich brauche alle an Bord, sonst stehe ich alleine da.'",
+      "customer_context": "Konzern mit 1.500 Mitarbeitern, komplexe Stakeholder-Landschaft. HR-Direktorin ist Verfechterin, braucht aber Unterstuetzung bei der internen Ueberzeugungsarbeit mit CFO, Betriebsrat und IT.",
+      "correct_response": "Frau Berger, genau das machen wir zusammen! Ich schlage vor: Wir bauen eine kleine Koalition der Willigen. Fuer Ihren CFO habe ich einen Business Case mit konkreten Zahlen - ein vergleichbarer Konzern spart 340.000 Euro jaehrlich. Fuer den Betriebsrat haben wir eine Datenschutz-Dokumentation und positive Betriebsrats-Stellungnahmen von drei Referenzkunden. Und der IT sage ich persoenlich: Cloud-SaaS, kein Aufwand fuer euch, offene APIs. Wir machen das gemeinsam - ich bin an Ihrer Seite!",
+      "wrong_responses": [
+        "Am besten laden wir alle Stakeholder zu einem gemeinsamen Workshop ein.",
+        "Vielleicht sollten Sie erstmal intern klaeren, ob grundsaetzlich Interesse besteht.",
+        "Ich kann Ihnen Unterlagen fuer jeden Stakeholder zusammenstellen, die Sie dann verteilen koennen."
+      ],
+      "explanation": "Expert-Level bei I-Typen: Stakeholder-spezifische Argumentation vorbereiten, aber immer in der 'Wir-machen-das-zusammen'-Sprache. I-Typen brauchen einen Partner, keinen Lieferanten.",
+      "key_technique": "Stakeholder-Mapping mit emotionaler Partnerschaft"
+    },
+    {
+      "id": "P087_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Lagerleiter sagt zoegerlich: 'Das klingt schon gut... aber wir machen das seit 15 Jahren so. Eine Umstellung ist immer ein Risiko. Was, wenn etwas schiefgeht?'",
+      "customer_context": "Traditioneller Handwerksbetrieb, 120 Mitarbeiter. Lagerleiter ist seit 20 Jahren im Unternehmen und hat Angst vor Veraenderung.",
+      "correct_response": "Herr Wagner, das verstehe ich voellig. Deshalb gehen wir das ganz behutsam an. In den ersten zwei Wochen laeuft Ihr altes System parallel weiter - Sie haben jederzeit ein Sicherheitsnetz. Unser Team ist vor Ort und begleitet jeden Schritt. Und sollte irgendetwas nicht funktionieren, gehen wir einfach zurueck zum alten System. Es gibt null Risiko fuer Sie und Ihr Team.",
+      "wrong_responses": [
+        "15 Jahre sind eine lange Zeit - hoechste Zeit fuer eine Modernisierung!",
+        "Keine Sorge, das klappt schon. Unsere Quote ist 99% Erfolg.",
+        "Der Aufwand ist wirklich minimal, das ist in einer Woche erledigt."
+      ],
+      "explanation": "S-Typen brauchen Sicherheit und sanfte Uebergaenge. Parallelbetrieb, Vor-Ort-Begleitung und Rueckfall-Option adressieren alle Aengste. Niemals den Status quo entwerten.",
+      "key_technique": "Sicherheitsnetz mit Parallelbetrieb und Rueckfall-Option"
+    },
+    {
+      "id": "P087_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Die Disponentin sagt besorgt: 'Meine Kolleginnen und ich haben das System selbst aufgebaut - mit eigenen Listen und Ordnern. Das funktioniert fuer uns. Wenn jetzt etwas Neues kommt und es klappt nicht, stehen wir schlecht da.'",
+      "customer_context": "Familienunternehmen, 250 Mitarbeiter. Disponentin und Team haben ueber Jahre eigene Prozesse entwickelt. Starke emotionale Bindung an das aktuelle System.",
+      "correct_response": "Frau Klein, das zeigt, wie engagiert Sie und Ihr Team sind! Und genau dieses Wissen ist Gold wert. Deshalb binden wir Sie direkt ein: Wir schauen uns gemeinsam Ihre Listen und Ordner an und uebernehmen alles, was gut funktioniert, ins neue System. Nichts geht verloren. Und wir schulen Sie und Ihre Kolleginnen persoenlich - in Ihrem Tempo, so oft Sie moechten. Sie werden die Expertinnen des neuen Systems sein, nicht die Opfer einer Umstellung.",
+      "wrong_responses": [
+        "Excel-Listen und Ordner sind leider nicht zukunftsfaehig - Sie brauchen ein professionelles System.",
+        "Wir koennen Ihre bestehenden Prozesse analysieren und optimieren.",
+        "Andere Unternehmen haben die Umstellung problemlos geschafft, das schaffen Sie auch."
+      ],
+      "explanation": "S-Typen haben starke emotionale Bindung an Bewaehrtes. Wertschaetzung der bisherigen Arbeit ist entscheidend. Dann zeigen, dass bestehendes Wissen integriert wird und das Team aktiv gestalten darf.",
+      "key_technique": "Wertschaetzung + Integration bestehender Arbeit"
+    },
+    {
+      "id": "P087_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Betriebsleiter sagt leise: 'Herr Meier, ich bin ehrlich: Mein Vorgaenger hat vor drei Jahren eine Software eingefuehrt und ist daran gescheitert - er musste gehen. Ich will nicht den gleichen Fehler machen. Meine Leute vertrauen mir.'",
+      "customer_context": "Grosses Bauunternehmen, 600 Mitarbeiter. Betriebsleiter hat gesehen, wie sein Vorgaenger an einer gescheiterten Implementierung zerbrochen ist. Existenzielle Angst.",
+      "correct_response": "Herr Braun, danke fuer Ihre Offenheit. Ich verstehe, was auf dem Spiel steht. Genau deshalb schlage ich Folgendes vor: Wir starten mit einem stillen Piloten - ein Standort, 50 Mitarbeiter, 4 Wochen. Das laeuft unter dem Radar. Erst wenn die Ergebnisse da sind und Ihre Leute sagen 'das funktioniert', kommunizieren wir es nach oben. So sichern wir gemeinsam den Erfolg, bevor es sichtbar wird. Und ich gebe Ihnen mein persoenliches Wort: Wenn der Pilot nicht ueberzeugt, hoert kein Mensch davon.",
+      "wrong_responses": [
+        "Das wird bei uns nicht passieren - wir haben eine Erfolgsquote von 98%.",
+        "Ich verstehe Ihre Sorge, aber Sie koennen das nicht mit damals vergleichen.",
+        "Vielleicht sollten Sie die Entscheidung mit der Geschaeftsfuehrung gemeinsam treffen, damit Sie nicht alleine die Verantwortung tragen."
+      ],
+      "explanation": "Expert-Level bei S-Typen mit existenzieller Angst: Der stille Pilot schuetzt den Ruf des Kunden. Persoenliches Wort schafft Vertrauen. Niemals die Angst relativieren oder auf Statistiken verweisen.",
+      "key_technique": "Stiller Pilot mit persoenlicher Absicherung"
+    },
+    {
+      "id": "P087_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Controlling-Leiter fragt: 'Wie viele Personentage kalkulieren Sie fuer die Implementierung auf unserer Seite? Und welche Ressourcen muessen wir intern abstellen?'",
+      "customer_context": "Industrieunternehmen, 280 Mitarbeiter. Controlling-Leiter will exakte Planung und moechte den internen Aufwand praezise kalkulieren.",
+      "correct_response": "Gute Frage, Herr Fischer. Hier die genauen Zahlen: Auf Ihrer Seite benoetigen wir einen Projektansprechpartner fuer insgesamt 8 Stunden ueber 3 Wochen - also unter einem halben Tag pro Woche. Die Stammdatenerfassung dauert 4 Stunden, die Key-User-Schulung 2 Stunden, die Abnahme 2 Stunden. Alles andere uebernehmen wir. Ich schicke Ihnen unseren detaillierten Implementierungsplan mit Meilensteinen und Aufwandsschaetzung pro Phase.",
+      "wrong_responses": [
+        "Der Aufwand ist wirklich minimal, das spueren Sie kaum.",
+        "Das haengt von verschiedenen Faktoren ab - wir muessen das im Detail besprechen.",
+        "Unsere Erfahrung zeigt, dass die meisten Kunden ueberrascht sind, wie einfach es geht."
+      ],
+      "explanation": "G-Typen brauchen exakte Zahlen und strukturierte Plaene. Vage Aussagen wie 'minimal' sind Gift. Konkrete Stunden, klare Phasen und ein schriftlicher Plan schaffen Vertrauen.",
+      "key_technique": "Exakte Aufwandsquantifizierung mit Meilensteinplan"
+    },
+    {
+      "id": "P087_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der IT-Leiter prueft seine Notizen: 'In Ihrer Broschuere steht 3-4 Wochen Implementierung. Aber Sie kennen unsere Systemlandschaft noch gar nicht. Auf welcher Basis koennen Sie das versprechen?'",
+      "customer_context": "Mittelstaendischer Konzern, 500 Mitarbeiter, komplexe IT-Landschaft mit SAP und eigenem ERP. IT-Leiter ist methodisch und misstraut pauschalen Versprechen.",
+      "correct_response": "Berechtigter Einwand, Herr Dr. Lehmann. Die 3-4 Wochen basieren auf 147 abgeschlossenen Implementierungen, davon 23 mit SAP-Integration. Unsere Standardschnittstelle deckt 85% der Faelle ab. Fuer Ihre spezifische Landschaft mache ich Ihnen folgenden Vorschlag: Wir fuehren ein kostenloses 2-stuendiges Technical Assessment durch. Danach bekommen Sie einen verbindlichen Implementierungsplan mit exaktem Zeitrahmen, Risikobewertung und Eskalationsstufen. Darf ich das Assessment naechste Woche einplanen?",
+      "wrong_responses": [
+        "Vertrauen Sie uns, wir haben schon viel komplexere Umgebungen implementiert.",
+        "Wir passen den Zeitrahmen natuerlich an Ihre individuellen Beduerfnisse an.",
+        "Die 3-4 Wochen sind ein Durchschnittswert - bei Ihnen koennte es etwas laenger dauern."
+      ],
+      "explanation": "G-Typen hinterfragen pauschale Aussagen methodisch. Statistiken mit Stichprobenbasis, konkretes Assessment-Angebot und verbindlicher Plan mit Risikoanalyse sind die richtige Antwort.",
+      "key_technique": "Statistisch fundierte Aussage + Technical Assessment"
+    },
+    {
+      "id": "P087_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der CTO legt ein Dokument auf den Tisch: 'Ich habe Ihre API-Dokumentation gelesen. Die REST-Endpunkte fuer die SAP-Integration sind unvollstaendig dokumentiert. Ausserdem fehlt mir ein SLA fuer die Implementierung mit definierten Abnahmekriterien und Poenalregelung.'",
+      "customer_context": "Grosskonzern, 3.000 Mitarbeiter, technisch versierter CTO mit eigener IT-Abteilung. Hat bereits Due Diligence gemacht und kennt technische Details.",
+      "correct_response": "Herr Dr. Weber, Respekt fuer die gruendliche Analyse. Sie haben recht - die oeffentliche Doku deckt die SAP-HR-Endpunkte noch nicht vollstaendig ab. Ich sende Ihnen heute die erweiterte technische Dokumentation inklusive der BAPI-Mappings und IDocs-Spezifikation. Zum SLA: Wir bieten standardmaessig eine Implementierungsgarantie mit definierten Meilensteinen und Poenale von 2% pro Woche Verzoegerung, gedeckelt bei 15%. Die Abnahmekriterien definieren wir gemeinsam im Technical Assessment. Darf ich Ihnen den SLA-Entwurf zur Pruefung schicken?",
+      "wrong_responses": [
+        "Unsere API-Dokumentation wird laufend aktualisiert - die fehlenden Endpunkte kommen bald.",
+        "Die meisten Kunden brauchen die SAP-Integration gar nicht so detailliert.",
+        "Wir koennen das alles im Implementierungsprojekt klaeren - da gehen wir ins Detail."
+      ],
+      "explanation": "Expert-Level bei G-Typen: Technische Kritik anerkennen, konkrete Loesung anbieten, SLA mit messbaren Parametern. Der CTO will auf Augenhoehe kommunizieren - jede Ausrede zerstoert die Glaubwuerdigkeit.",
+      "key_technique": "Technische Augenhoehe mit messbarem SLA"
+    }
+  ]
+}

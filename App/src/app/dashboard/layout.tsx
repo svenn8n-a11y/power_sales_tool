@@ -4,6 +4,7 @@ import Link from 'next/link'
 import { LayoutDashboard, BookOpen, Trophy, Settings, LogOut, LifeBuoy, Users, Brain, Book, Shield } from 'lucide-react'
 import LevelProgress from '@/components/dashboard/LevelProgress'
 import SidebarLinks from '@/components/dashboard/SidebarLinks'
+import ThemeToggle from '@/components/ThemeToggle'
 
 export default async function DashboardLayout({
     children,
@@ -70,6 +71,7 @@ export default async function DashboardLayout({
                             </Link>
                         )}
                     </nav>
+                    <ThemeToggle />
                     <form action="/auth/signout" method="post">
                         <button className="flex items-center gap-3 px-4 py-3 w-full text-zinc-600 hover:bg-zinc-100 rounded-xl dark:text-zinc-400 dark:hover:bg-zinc-900 transition-colors">
                             <LogOut className="w-5 h-5" />

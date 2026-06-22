@@ -1,0 +1,124 @@
+{
+  "slug": "l1_k12_preis",
+  "title": "Einwand: Andere sind billiger",
+  "level": 1,
+  "tile_group": "7-12",
+  "category": "Preis & ROI",
+  "industry": "branchenneutral",
+  "product": "Kleidungsmanagement-System",
+  "source_objection": "P003",
+  "items": [
+    {
+      "id": "l1_k12_D",
+      "correct_type": "D",
+      "context": "Der Einkaufsleiter legt Wettbewerbsangebote auf den Tisch und wartet auf Ihre Reaktion.",
+      "core": {
+        "customer_quote": "Ihr Wettbewerber X ist 20 Prozent billiger. Warum sollte ich mehr zahlen?",
+        "tone": "Schnell, knapp, fallende Melodie, fordernd.",
+        "body_language": [
+          "Legt Wettbewerbsangebote demonstrativ hin",
+          "Verschränkt die Arme",
+          "Direkter Blick",
+          "Wartet"
+        ],
+        "signal_words": ["20 Prozent billiger", "warum mehr zahlen"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, knapp, direkte Herausforderung 'Warum sollte ich mehr zahlen?', Zahl als Druckmittel, nicht als Analyse.",
+          "body": "Demonstratives Hinlegen der Angebote, verschränkte Arme bei direktem Blick - Dominanz und Test.",
+          "question_type": "Fordert die sofortige Rechtfertigung, kein Rechenweg."
+        },
+        "hidden_psychology": "Kontrolle; klassische Verhandlungstaktik - er muss günstige Preise durchsetzen und testet, ob Sie einknicken; weiß, dass günstig nicht gleich gut ist."
+      },
+      "wrong_type_hints": {
+        "G": "Auch hier fällt eine Prozentzahl, aber D nutzt sie als Druckhebel mit verschränkten Armen und fallender Melodie - G legte eine markierte Vergleichstabelle vor und wollte den Aufpreis ruhig erklärt (siehe 12-G).",
+        "S": "Kein entschuldigender Ton, keine Rat-Frage; er fordert und testet.",
+        "I": "Keine Freundin-Anekdote, keine Wärme; reine Forderung."
+      }
+    },
+    {
+      "id": "l1_k12_I",
+      "correct_type": "I",
+      "context": "Gleicher Preiseinwand. Der Gesprächspartner beruft sich auf eine persönliche Empfehlung.",
+      "core": {
+        "customer_quote": "Eine Freundin von mir nutzt einen anderen Anbieter und die ist total happy damit - und zahlt viel weniger. Warum sollte ich dann mehr ausgeben?",
+        "tone": "Schnell, lebhaft, melodisch schwankend; freundlich.",
+        "body_language": [
+          "Lächelt freundlich",
+          "Erwähnt die Freundin mehrfach",
+          "Will keinen Konflikt"
+        ],
+        "signal_words": ["eine Freundin", "total happy", "viel weniger"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, Anekdote mit Bezugsperson 'eine Freundin', emotionales 'total happy'.",
+          "body": "Freundliches Lächeln, konfliktscheu, wiederholter Personenbezug.",
+          "question_type": "Keine harte Preisfrage; sie stützt sich auf soziale Empfehlung statt Zahlen."
+        },
+        "hidden_psychology": "Anerkennung; vertraut der Empfehlung der Freundin mehr als Fakten, will nicht das Gefühl haben, übers Ohr gehauen zu werden - braucht emotionale Sicherheit."
+      },
+      "wrong_type_hints": {
+        "S": "Sie sucht Sicherheit, aber über eine begeisterte Anekdote (schnell, melodisch) statt über vorsichtiges, entschuldigendes Abwägen - S führte ruhig und bäte um Rat (siehe 12-S).",
+        "D": "Keine Forderung, kein Druck; sie erzählt warm von der Freundin.",
+        "G": "Keine Tabelle, keine Prozentzahl; soziale Empfehlung statt Datenvergleich."
+      }
+    },
+    {
+      "id": "l1_k12_S",
+      "correct_type": "S",
+      "context": "Gleicher Preiseinwand. Der Gesprächspartner bringt ihn entschuldigend vor und bittet um Rat.",
+      "core": {
+        "customer_quote": "Ich möchte fair sein: Wir haben ein günstigeres Angebot bekommen. Ich finde Ihr System toll, aber ich muss auch aufs Budget achten. Was würden Sie an meiner Stelle tun?",
+        "tone": "Ruhig, leise, entschuldigend; betont Fairness.",
+        "body_language": [
+          "Zurückhaltend, will keine Konfrontation",
+          "Sucht Ihren Rat"
+        ],
+        "signal_words": ["fair sein", "aufs Budget achten", "an meiner Stelle"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, entschuldigend, weiche Bitte 'Was würden Sie tun?', Harmoniewort 'fair'.",
+          "body": "Zurückhaltend, konfliktvermeidend.",
+          "question_type": "Bittet um Rat statt zu fordern; sucht Erlaubnis, die teurere Option zu wählen."
+        },
+        "hidden_psychology": "Sicherheit; will, dass jemand ihm die Entscheidung leichter macht - die Fairness-Frage ist eine Einladung, keine Verhandlung."
+      },
+      "wrong_type_hints": {
+        "I": "Beide vermeiden Konflikt, aber S spricht langsam, entschuldigend und bittet um Rat, während I schnell und begeistert von einer Empfehlung erzählt - S sucht Erlaubnis, I sucht emotionale Bestätigung.",
+        "D": "Kein Druck, keine Forderung; er entschuldigt sich fast.",
+        "G": "Keine Zahlen, keine Tabelle; emotionale Rat-Frage statt Aufpreis-Analyse."
+      }
+    },
+    {
+      "id": "l1_k12_G",
+      "correct_type": "G",
+      "context": "Gleicher Preiseinwand. Der Gesprächspartner dreht seinen Laptop mit einem Vergleich zu Ihnen.",
+      "core": {
+        "customer_quote": "Anbieter Y: 27 Prozent unter Ihrem Preis. Vergleichbare Features. Erklären Sie mir den Aufpreis.",
+        "tone": "Ruhig, präzise, monoton; sachlich.",
+        "body_language": [
+          "Dreht den Laptop mit Excel-Vergleich zu Ihnen",
+          "Hat jede Zeile farblich markiert",
+          "Wartet auf datenbasierte Antwort"
+        ],
+        "signal_words": ["27 Prozent", "vergleichbare Features", "Aufpreis erklären"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, exakte Zahl '27 Prozent', nüchterne Aufforderung 'Erklären Sie mir den Aufpreis'.",
+          "body": "Vorbereiteter, farblich markierter Vergleich, ruhiges Warten auf Daten.",
+          "question_type": "Verlangt die logische Begründung des Preisunterschieds."
+        },
+        "hidden_psychology": "Logik und Qualität; echte Analyse, keine Taktik - er akzeptiert den Aufpreis, wenn die Erklärung schlüssig ist."
+      },
+      "wrong_type_hints": {
+        "D": "Beide nennen eine Prozentzahl und fordern eine Antwort, aber G ist ruhig, monoton und legt eine markierte Tabelle vor, statt mit verschränkten Armen Druck aufzubauen - D will einknicken sehen, G will verstehen.",
+        "S": "Kein entschuldigender Ton, keine Rat-Bitte; er fordert eine sachliche Erklärung.",
+        "I": "Keine Empfehlungs-Anekdote, keine Wärme; reiner Datenvergleich."
+      }
+    }
+  ]
+}

@@ -1,0 +1,108 @@
+{
+  "slug": "l1_k05_email",
+  "title": "E-Mail-Anfrage (Wortlaut der Nachricht)",
+  "level": 1,
+  "tile_group": "1-6",
+  "category": "Erstkontakt",
+  "industry": "Workwear",
+  "product": "Kleidungsmanagement-System",
+  "channel_note": "E-Mail-Kachel: Der geschriebene Stil ersetzt den Tonfall (Tempo/Modulation sind hier Satzlänge, Interpunktion, Wortwahl). Körpersprache fehlt naturgemäß - die Diagnose stützt sich auf Sprache + Fragetyp.",
+  "items": [
+    {
+      "id": "l1_k05_D",
+      "correct_type": "D",
+      "context": "Eine Erstanfrage über das Kontaktformular, Betreff: 'Angebot'.",
+      "core": {
+        "customer_quote": "Brauche bis Freitag ein Angebot für 200 Mitarbeiter. Nur Eckdaten und Preis. Keine Broschüren.",
+        "tone": "Schriftstil statt Tonfall: Ellipsen und Imperative, kein Gruß-Vorlauf, kurze Sätze.",
+        "body_language": [],
+        "signal_words": ["bis Freitag", "nur Eckdaten und Preis", "keine Broschüren"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Verkürzte Imperativ-Sätze, klare Deadline, 'nur ... Preis'.",
+          "body": "Nicht beobachtbar (E-Mail) - Diagnose ohne Körperkanal.",
+          "question_type": "Will Ergebnis und Preis unter Zeitvorgabe, weist Beiwerk ab."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; die Deadline steuert das Tempo."
+      },
+      "wrong_type_hints": {
+        "I": "Kein Beziehungs-Vorlauf, keine Begeisterung; rein ergebnisorientiert und knapp.",
+        "S": "Keine Absicherung, kein Team-Verweis; klare einseitige Vorgabe statt Zögern.",
+        "G": "Will Preis und Eckdaten schnell, nicht den vollständigen Datennachweis; lehnt Detailmaterial sogar ab."
+      }
+    },
+    {
+      "id": "l1_k05_I",
+      "correct_type": "I",
+      "context": "Eine Erstanfrage per E-Mail, Betreff: 'Hallo aus [Stadt]!' (in der Anfrage; UI bleibt emojifrei).",
+      "core": {
+        "customer_quote": "Hallo zusammen, wir haben tolle Sachen über Sie gehört! Wir wollen uns moderner aufstellen und vorne mit dabei sein. Mit wem aus der Branche arbeiten Sie denn schon - sind da bekannte Namen dabei?",
+        "tone": "Schriftstil: lange, verkettete Sätze, emotionale Adjektive, Ausrufe.",
+        "body_language": [],
+        "signal_words": ["tolle Sachen gehört", "vorne mit dabei", "bekannte Namen"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Überschwänglicher, assoziativer Stil, emotionale Adjektive.",
+          "body": "Nicht beobachtbar (E-Mail).",
+          "question_type": "Fragt nach bekannten Referenzen - Status und sozialer Beweis."
+        },
+        "hidden_psychology": "Anerkennung und Neuheit; 'modern aufstellen', 'vorne dabei' ist Status."
+      },
+      "wrong_type_hints": {
+        "D": "Keine Deadline, keine Verknappung; warm und ausführlich statt knapp.",
+        "S": "'bekannte Namen' zielt auf Status, nicht auf Sicherheit; expressiver statt vorsichtiger Stil.",
+        "G": "Keine Daten- oder Detailfrage; Begeisterung und Referenzen statt Kennzahlen."
+      }
+    },
+    {
+      "id": "l1_k05_S",
+      "correct_type": "S",
+      "context": "Eine Erstanfrage per E-Mail, höflich und ausführlich formuliert.",
+      "core": {
+        "customer_quote": "Sehr geehrte Damen und Herren, wir überlegen, ob ein Wechsel für uns sinnvoll wäre. Allerdings sind wir mit unserer jetzigen Lösung recht zufrieden und möchten nichts überstürzen. Könnten Sie mir sagen, ob auch Betriebe wie unserer damit gute Erfahrungen gemacht haben?",
+        "tone": "Schriftstil: Konjunktiv, Absicherungsformeln, vollständige höfliche Sätze.",
+        "body_language": [],
+        "signal_words": ["nichts überstürzen", "recht zufrieden", "gute Erfahrungen", "Betriebe wie unserer"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Konjunktiv 'wäre'/'könnten', absichernde Formeln.",
+          "body": "Nicht beobachtbar (E-Mail).",
+          "question_type": "Fragt nach Erfahrungen Vergleichbarer - Rückendeckung."
+        },
+        "hidden_psychology": "Sicherheit und Risikominimierung; will nicht überstürzen."
+      },
+      "wrong_type_hints": {
+        "D": "Keine Deadline, kein Druck; betont sogar 'nichts überstürzen'.",
+        "I": "Kein Status, keine Begeisterung; 'gute Erfahrungen anderer' sucht Sicherheit, nicht Glanz.",
+        "G": "Fragt nach Erfahrungen, nicht nach Daten/Studie; kein Kennzahl-Anspruch, sondern emotionale Absicherung."
+      }
+    },
+    {
+      "id": "l1_k05_G",
+      "correct_type": "G",
+      "context": "Eine Erstanfrage per E-Mail mit nummerierten Punkten und einer angehängten Tabelle.",
+      "core": {
+        "customer_quote": "Anbei unsere Mengenstruktur. Bitte beantworten Sie: 1) Fehlerquote im laufenden Betrieb, 2) Datengrundlage Ihrer Einsparungsangaben, 3) Referenz-Kennzahlen. Ohne belastbare Zahlen kann ich intern nichts vorlegen.",
+        "tone": "Schriftstil: Hypotaxen, nummerierte Struktur, Fachterminologie.",
+        "body_language": [],
+        "signal_words": ["Fehlerquote", "Datengrundlage", "Kennzahlen", "belastbare Zahlen"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Strukturiert nummeriert, präzise, Fachbegriffe.",
+          "body": "Nicht beobachtbar (E-Mail).",
+          "question_type": "Fordert Datengrundlage und Kennzahlen vor jeder internen Vorlage."
+        },
+        "hidden_psychology": "Logik und Qualität; ohne Beleg keine Entscheidung."
+      },
+      "wrong_type_hints": {
+        "D": "Keine Deadline-Verknappung; verlangt Vollständigkeit statt Tempo.",
+        "I": "Keine Wärme, kein Status; rein faktenorientiert.",
+        "S": "Fragt nach Daten, nicht nach Erfahrungen anderer; prüft selbst statt sich abzusichern."
+      }
+    }
+  ]
+}

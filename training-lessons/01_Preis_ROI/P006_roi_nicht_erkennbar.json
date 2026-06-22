@@ -1,0 +1,296 @@
+{
+  "objection_id": "P006",
+  "objection_text": "Der ROI ist fuer mich nicht erkennbar.",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P006_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Geschaeftsfuehrer eines Bauunternehmens (110 MA). Er hat die Praesentation gesehen und ist ungeduldig.",
+      "customer_says": "Schoene Folien. Aber wo ist der ROI? Zeigen Sie mir Zahlen die ich meinem Controller geben kann.",
+      "customer_behavior": ["Schiebt Praesentation beiseite", "Lehnt sich vor", "Will konkrete Zahlen", "Gibt Ihnen 3 Minuten"],
+      "hidden_psychology": "D-Typ will keine Marketing-Versprechen sondern harte Fakten. Er muss den ROI intern vertreten koennen. Wenn die Zahlen stimmen, entscheidet er schnell.",
+      "correct_approach": {
+        "module": "ROI-Schnellkalkulation",
+        "strategy": "Sofort mit SEINEN Zahlen rechnen - live, transparent, in 3 Minuten",
+        "sample_response": "Zahlen, sofort. Drei Fragen: Wie viele MA tragen Workwear? [110] Stunden pro Monat fuer Verwaltung? [Schaetzung: 15h] Stundensatz? [25 Euro] Rechnung: 15h x 25 Euro x 12 = 4.500 Euro nur Verwaltung. Plus Fehlerkosten bei 12% Quote: 6.600 Euro. Plus Reklamationen: 1.925 Euro. Gesamt: 13.025 Euro pro Jahr versteckte Kosten. Unser System: 8.400 Euro. Einsparung ab Jahr 1: 4.625 Euro. Payback: 9 Monate. Reicht das fuer den Controller?",
+        "key_techniques": ["Live-Kalkulation mit seinen Zahlen", "3-Minuten-ROI", "Controller-taugliche Sprache", "Konkreter Payback"]
+      },
+      "wrong_responses": [
+        {"text": "Der ROI zeigt sich langfristig in vielen Bereichen...", "why_wrong": "Zu vage. D-Typ will JETZT eine Zahl, nicht 'langfristig'."},
+        {"text": "Andere Kunden berichten von 30-40% Einsparung.", "why_wrong": "Andere Kunden interessieren nicht. Er will SEINE Zahlen."},
+        {"text": "Lassen Sie mich Ihnen eine detaillierte Analyse schicken.", "why_wrong": "D-Typ will keine Analyse naechste Woche. Er will die Zahl JETZT."}
+      ],
+      "success_signals": ["Nickt bei den Zahlen", "Fragt 'Wie kommen Sie auf 12% Fehlerquote?'", "Greift zum Telefon um Controller anzurufen"],
+      "fail_signals": ["Sagt 'Die Zahlen sind geschoent'", "Steht auf", "Sagt 'Nicht ueberzeugend'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem COO eines Industriekonzerns (280 MA). Er hat Ihre ROI-Berechnung vom ersten Termin seinem Controlling gegeben. Das Controlling hat die Zahlen geprueft und Einwaende.",
+      "customer_says": "Mein Controlling sagt Ihre Zahlen sind optimistisch. Fehlerquote 12% - bei uns sind es maximal 5%. Und Verwaltungsaufwand 15h/Monat stimmt auch nicht, wir haben nur 8h. Damit bricht Ihr ROI zusammen.",
+      "customer_behavior": ["Hat Controlling-Feedback ausgedruckt", "Wirft Ihnen die Zahlen vor", "Enttaeuscht dass die erste Berechnung nicht stimmte", "Will schnelle Korrektur"],
+      "hidden_psychology": "Er war nach Termin 1 ueberzeugt und hat sich intern exponiert. Jetzt fuehlt er sich von Ihren Zahlen im Stich gelassen. Er braucht eine korrigierte Berechnung die trotzdem funktioniert.",
+      "correct_approach": {
+        "module": "Transparenz-Korrektur + Hidden-Cost-Expansion",
+        "strategy": "Die korrigierten Zahlen akzeptieren UND zusaetzliche Kostenkategorien aufdecken die das Controlling uebersehen hat",
+        "sample_response": "Fair - nehmen wir IHRE Zahlen. 5% Fehler, 8h Verwaltung. Neuer Basis-ROI: 3.200 Euro Einsparung. Sieht duenn aus, ich weiss. Aber Ihr Controlling hat drei Positionen NICHT berechnet: Erstens - Opportunitaetskosten: 8h Verwaltung x 35 Euro Fachkraft-Stundensatz = 3.360 Euro pro Jahr die Ihr Controller in Workwear steckt statt in Controlling. Zweitens - Budget-Ueberschreitungen: Durchschnitt 8% bei Unternehmen ohne Echtzeit-Kontrolle = 5.600 Euro. Drittens - Compliance-Risiko: Fehlende PSA-Dokumentation, Bussgeld bis 25.000 Euro. Korrigiert: 12.160 Euro Einsparung bei 8.400 Euro Kosten. Payback: 8,3 Monate. Auch mit IHREN Zahlen.",
+        "key_techniques": ["Ihre Zahlen als Basis akzeptieren", "Neue Kostenkategorien aufdecken", "Opportunitaetskosten einbeziehen", "Compliance-Risiko quantifizieren"]
+      },
+      "wrong_responses": [
+        {"text": "Vielleicht sollte ich nochmal mit dem Controlling sprechen.", "why_wrong": "Schwaeche. Sie muessen die Zahlen JETZT korrigieren, nicht delegieren."},
+        {"text": "Unsere Erfahrungswerte zeigen trotzdem 12%...", "why_wrong": "Widerspricht seinem Controlling. Er vertraut seinem Team mehr als Ihnen."},
+        {"text": "Der ROI kommt langfristig, im ersten Jahr ist er knapp.", "why_wrong": "D-Typ will keinen 'langfristigen knappen' ROI. Er will klare Rendite."}
+      ],
+      "success_signals": ["Sagt 'Die drei Positionen hat Controlling tatsaechlich nicht drin'", "Will die korrigierte Berechnung", "Ruft Controlling an"],
+      "fail_signals": ["Sagt 'Immer neue Zahlen...'", "Verliert Vertrauen", "Sagt 'Lassen wir das'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Praesentation vor dem gesamten Vorstand eines Baukonzerns (500 MA). Der Finanzvorstand (G-Typ) hat Ihren ROI-Case komplett zerlegt. Der Vorstandsvorsitzende (D-Typ) sitzt daneben und will eine schnelle Entscheidung. Die Situation ist angespannt - der Finanzvorstand hat gerade 10 Minuten lang Loecher in Ihre Kalkulation geschossen.",
+      "customer_says": "[Vorsitzender zum Finanzvorstand] 'Das war deutlich.' [Zu Ihnen] 'Der CFO ist nicht ueberzeugt. Ich ueblicherweise auch nicht wenn mein CFO Nein sagt. Aber unser Betriebsleiter hat sich fuer Sie eingesetzt. Letzter Versuch. 2 Minuten.'",
+      "customer_behavior": ["Vorsitzender gibt letzte Chance", "CFO hat Arme verschraenkt", "Betriebsleiter schaut hoffnungsvoll", "Rest des Vorstands neutral"],
+      "hidden_psychology": "Der Vorsitzende WILL seinem Betriebsleiter vertrauen, aber kann nicht gegen den CFO entscheiden ohne Gesichtsverlust. Sie muessen den CFO in 2 Minuten umdrehen - oder zumindest einen Kompromiss finden den beide akzeptieren.",
+      "correct_approach": {
+        "module": "2-Minuten-Pivot + Kompromiss",
+        "strategy": "Nicht die alte Kalkulation verteidigen, sondern einen neuen Ansatz in 2 Minuten: Messbare Garantie die das CFO-Risiko eliminiert",
+        "sample_response": "2 Minuten, fair. Herr [CFO], Sie haben recht - meine Kalkulation hatte Schwaechen. Deshalb aendere ich den Ansatz: Kein ROI-Versprechen mehr. Stattdessen eine Garantie. Wir starten mit einer Abteilung, 50 MA, 90 Tage. Der CFO definiert die KPIs. Wenn nach 90 Tagen die KPIs nicht erreicht sind: volle Erstattung plus 5.000 Euro Kompensation fuer Ihren Aufwand. Wir bezahlen Sie fuer das Scheitern. Das Risiko liegt komplett bei uns. Herr [CFO] - welche KPIs wuerden SIE setzen?",
+        "key_techniques": ["Fehler eingestehen statt verteidigen", "Garantie statt Versprechen", "CFO definiert die KPIs = Kontrolle", "Kompensation bei Scheitern = Null-Risiko"]
+      },
+      "wrong_responses": [
+        {"text": "Wenn ich nochmal die Zahlen erklaeren darf...", "why_wrong": "Die Zahlen sind zerlegt. Nochmal erklaeren aendert nichts. 2 Minuten verschwendet."},
+        {"text": "Der Betriebsleiter kann bestaetigen dass die Praxis-Erfahrung besser ist.", "why_wrong": "Setzt den Betriebsleiter gegen den CFO. Spaltung im Vorstand."},
+        {"text": "Vielleicht brauchen wir einen separaten Termin mit dem CFO.", "why_wrong": "'Letzter Versuch' heisst: Jetzt oder nie. Kein weiterer Termin."}
+      ],
+      "success_signals": ["CFO entfaltet die Arme", "Fragt nach KPI-Definitionen", "Vorsitzender sagt 'Das klingt fair'"],
+      "fail_signals": ["Vorsitzender sagt 'Danke, wir melden uns'", "CFO schuettelt den Kopf", "Meeting endet sofort"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Lockeres Gespraech mit dem Marketingleiter eines Handwerksbetriebs (45 MA). Er findet das System cool, versteht aber den ROI nicht wirklich.",
+      "customer_says": "Klingt alles super, aber ehrlich gesagt blick ich bei den Zahlen nicht durch. Rechnet sich das wirklich? Fuer uns?",
+      "customer_behavior": ["Laechelt unsicher", "Kratzt sich am Kopf", "Will keine dummen Fragen stellen", "Hofft auf einfache Erklaerung"],
+      "hidden_psychology": "I-Typ versteht ROI-Kalkulationen nicht intuitiv. Er braucht eine Geschichte statt einer Tabelle. Will das Gefuehl haben die richtige Entscheidung zu treffen.",
+      "correct_approach": {
+        "module": "Story-ROI",
+        "strategy": "Den ROI als Geschichte erzaehlen, nicht als Rechnung. Emotional verstaendlich machen.",
+        "sample_response": "Ganz einfach, ohne Tabellen: Stellen Sie sich vor, jeden Monat liegen 1.800 Euro auf dem Flur Ihres Bueros. Keiner hebt sie auf weil keiner sie sieht. Das sind Ihre versteckten Workwear-Kosten - Fehler, Verwaltung, Reklamationen. Unser System ist wie eine Kamera die auf den Flur zeigt: Ploetzlich sehen Sie das Geld und koennen es aufheben. In einem Jahr sind das 21.600 Euro. Unser System kostet 5.400 Euro. Sie machen also 16.200 Euro Gewinn. Das ist wie einen Mitarbeiter bezahlen der nichts anderes tut als Geld vom Boden aufzuheben.",
+        "key_techniques": ["Metapher statt Tabelle", "Visuelles Bild", "Einfache Rechnung", "Emotional ansprechend"]
+      },
+      "wrong_responses": [
+        {"text": "Hier ist die detaillierte ROI-Berechnung mit allen Variablen...", "why_wrong": "I-Typ schaltet bei Tabellen ab. Er hat gerade gesagt er blickt nicht durch."},
+        {"text": "Der ROI liegt bei 238% ueber 36 Monate.", "why_wrong": "Abstrakte Prozentzahlen. I-Typ braucht ein Bild, keine Prozente."},
+        {"text": "Vertrauen Sie mir, das rechnet sich.", "why_wrong": "Zu pauschal. Er will VERSTEHEN, nicht blind vertrauen."}
+      ],
+      "success_signals": ["Lacht bei der Geld-auf-dem-Flur Metapher", "Sagt 'DAS versteh ich!'", "Erzaehlt Kollegen davon"],
+      "fail_signals": ["Nickt aber schaut verwirrt", "Wechselt das Thema", "Sagt 'Ich muss das nochmal durchdenken'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem Vertriebsleiter eines Bauunternehmens (160 MA). Er hat das System seinem GF vorgestellt und wurde gefragt 'Wo ist der ROI?' Er konnte nicht antworten und fuehlt sich unwohl.",
+      "customer_says": "Mein Chef hat mich gefragt wo der ROI ist und ich stand da wie ein Schuljunge. Ehrlich gesagt - ich FUEHLE dass es sich lohnt, aber ich kann es nicht in Zahlen ausdruecken. Koennen Sie mir helfen das so zu erklaeren dass mein Chef begeistert ist?",
+      "customer_behavior": ["Etwas beschaemt", "Will es gut machen", "Sucht einen Mentor", "Aufgeregt und nervoes zugleich"],
+      "hidden_psychology": "Sein Status beim GF hat gelitten. Er braucht nicht nur die Zahlen sondern ein 'Pitch-Script' das er dem Chef praesentieren kann - in seiner eigenen Sprache.",
+      "correct_approach": {
+        "module": "Champion-Coaching + Pitch-Script",
+        "strategy": "Ihm ein einfaches 3-Satz-Pitch geben das er dem GF praesentieren kann, plus gemeinsame Uebung",
+        "sample_response": "Kein Problem - und es ist total normal! Ihr Job ist Vertrieb, nicht Controlling. Hier Ihr 3-Satz-Pitch fuer den Chef: Satz 1: 'Chef, wir verlieren 25.000 Euro im Jahr weil unsere Workwear-Verwaltung aus dem letzten Jahrhundert stammt.' Satz 2: 'Fuer 8.400 Euro pro Jahr beseitigen wir das Problem und sparen ab Monat 5.' Satz 3: 'Garantie: Wenn es sich in 12 Monaten nicht rechnet, bekommen wir das Geld zurueck.' Das wars. Wollen wir das einmal zusammen durchspielen? Ich bin der Chef, Sie pitchen.",
+        "key_techniques": ["3-Satz-Pitch", "In seiner Sprache", "Gemeinsames Rollenspiel", "Garantie als Sicherheitsnetz"]
+      },
+      "wrong_responses": [
+        {"text": "Hier ist eine Praesentation die Sie dem Chef zeigen koennen.", "why_wrong": "Eine Praesentation lesen ist nicht sein Stil. Er braucht WORTE, nicht Folien."},
+        {"text": "Ich komme einfach mit zum naechsten Termin mit dem Chef.", "why_wrong": "Nimmt ihm die Chance selbst gut dazustehen. I-Typ will der Held sein."},
+        {"text": "Die Zahlen stehen doch alle in unserem Angebot.", "why_wrong": "Er hat das Angebot nicht verstanden. Nochmal lesen hilft nicht."}
+      ],
+      "success_signals": ["Uebt den 3-Satz-Pitch laut", "Lacht erleichtert", "Sagt 'Das kann ich!'", "Fragt nach dem Rollenspiel"],
+      "fail_signals": ["Sagt 'Das kann ich nicht'", "Wird leiser", "Bittet Sie mitzukommen statt selbst zu pitchen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Grosses Meeting mit 8 Personen bei einem Baukonzern (350 MA). Der Personalleiter (I-Typ) hat Sie eingeladen. Auch dabei: CFO, COO, IT-Leiter, 2 Teamleiter, HR-Assistentin. Der CFO hat gerade Ihre ROI-Praesentation kritisiert. Der Personalleiter schwitzt.",
+      "customer_says": "[Personalleiter, nervoes] 'Also, aehm, der ROI ist vielleicht nicht auf den ersten Blick... aber die Mitarbeiter wuerden das System lieben! Oder? [Schaut hilfesuchend zu Ihnen] Vielleicht koennen Sie das nochmal erklaeren?'",
+      "customer_behavior": ["Personalleiter zittert fast", "CFO schaut skeptisch", "COO neutral", "Teamleiter interessiert"],
+      "hidden_psychology": "Der Personalleiter hat sein Prestige aufs Spiel gesetzt. Er kann den ROI nicht verteidigen und braucht SOFORT Rettung - aber so dass ER danach gut dasteht, nicht Sie.",
+      "correct_approach": {
+        "module": "Champion-Rettung + Multi-Stakeholder-ROI",
+        "strategy": "Den Personalleiter retten indem Sie den ROI so praesentieren dass JEDER Stakeholder seinen persoenlichen Nutzen sieht - und der Personalleiter als derjenige dasteht der das erkannt hat",
+        "sample_response": "[Zum Personalleiter] Herr [Name] hat genau das Richtige getan - dieses Meeting einzuberufen. Denn der ROI dieses Systems ist nicht EINE Zahl, er ist FUENF. [An jeden gewandt] Herr [CFO]: 16.900 Euro Kostenreduktion pro Jahr. Herr [COO]: 144 Stunden weniger Verwaltung - das sind 18 Arbeitstage zurueck in der Produktion. Herr [IT]: Cloud-basiert, null Maintenance, API-fertig. [Teamleiter]: Ihre Teams bestellen selbst in 3 Klicks statt 15 Minuten Telefon. [HR-Assistentin]: Sie sind raus aus der Excel-Hoelle. Herr [Personalleiter] hat das als Erster erkannt: Das ist kein HR-Projekt, das ist ein Unternehmensprojekt. Deshalb sitzen wir alle hier.",
+        "key_techniques": ["Personalleiter als Visionaer positionieren", "Individueller ROI pro Stakeholder", "Jeden persoenlich ansprechen", "Unternehmensprojekt statt HR-Projekt"]
+      },
+      "wrong_responses": [
+        {"text": "Lassen Sie mich die ROI-Folie nochmal zeigen...", "why_wrong": "Die Folie hat gerade nicht funktioniert. Nochmal zeigen aendert nichts."},
+        {"text": "Der Personalleiter hat mir die Daten gegeben, ich rechne nochmal...", "why_wrong": "Macht den Personalleiter zum Schuldigen fuer falsche Daten."},
+        {"text": "Vielleicht sollten wir das in kleinerem Kreis besprechen.", "why_wrong": "Sieht aus wie Flucht. Der Moment ist JETZT."}
+      ],
+      "success_signals": ["Jeder Stakeholder nickt bei seinem persoenlichen ROI", "Personalleiter entspannt sich sichtbar", "CFO fragt nach Details zu den 16.900 Euro"],
+      "fail_signals": ["CFO steht auf", "Personalleiter senkt den Kopf", "Meeting loest sich auf"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefonat mit dem Verwaltungsleiter eines Handwerksbetriebs (60 MA). Er ist vorsichtig und will sichergehen dass sich die Investition lohnt.",
+      "customer_says": "Ich bin mir einfach nicht sicher ob sich das fuer uns lohnt. Wir sind ja kein grosser Konzern. Rechnet sich das bei unserer Groesse ueberhaupt?",
+      "customer_behavior": ["Spricht langsam und nachdenklich", "Stellt viele Rueckfragen", "Will keine Fehler machen", "Vergleicht mit aehnlichen Betrieben"],
+      "hidden_psychology": "Echte Unsicherheit. S-Typ braucht die Sicherheit dass andere aehnliche Betriebe positive Erfahrungen gemacht haben. Zahlen allein reichen nicht - er braucht Bestaetigung.",
+      "correct_approach": {
+        "module": "Szenario-Methode + Peer-Referenz",
+        "strategy": "Drei Szenarien durchrechnen (Best/Real/Worst) und eine Referenz eines aehnlichen Betriebs anbieten",
+        "sample_response": "Gute Frage, Herr [Name]. Lassen Sie uns das fuer 60 MA in drei Szenarien rechnen: Bestes Szenario: 60% Einsparung = 12.500 Euro, Payback 5 Monate. Realistisch: 40% = 8.300 Euro, Payback 9 Monate. Schlimmster Fall: 20% = 4.100 Euro, Payback 18 Monate. Alle drei Szenarien sind positiv ueber 24 Monate. Und wissen Sie was? Wir haben einen Kunden in Ihrer Groesse - Handwerksbetrieb, 55 MA, aehnliche Struktur. Der hat nach 12 Monaten 9.200 Euro gespart. Wollen Sie mit ihm sprechen? Er erzaehlt Ihnen gern wie es WIRKLICH war.",
+        "key_techniques": ["Drei Szenarien fuer Sicherheit", "Auch Worst Case positiv", "Peer-Referenz anbieten", "Ehrlichkeit: 'wie es WIRKLICH war'"]
+      },
+      "wrong_responses": [
+        {"text": "Natuerlich rechnet sich das! Bei JEDEM Unternehmen!", "why_wrong": "Zu pauschal und enthusiastisch. S-Typ misstraut Verkaufseifer."},
+        {"text": "Bei 60 MA sind die Einsparungen beachtlich, glauben Sie mir.", "why_wrong": "'Glauben Sie mir' ist keine Sicherheit fuer S-Typ."},
+        {"text": "Hier ist der ROI-Rechner, tragen Sie Ihre Zahlen ein.", "why_wrong": "S-Typ will nicht allein rechnen. Er will Begleitung und Bestaetigung."}
+      ],
+      "success_signals": ["Fragt nach der Referenz", "Sagt 'Auch im schlechtesten Fall positiv?'", "Will den Handwerksbetrieb-Kontakt"],
+      "fail_signals": ["Sagt 'Ich muss darueber schlafen'", "Fragt 'Und was wenn es GAR nicht klappt?'", "Wird stiller"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Vor-Ort-Termin mit dem Betriebsleiter und der Buchhalterin eines Familienbetriebs (90 MA). Die Buchhalterin (S-Typ) hat den ROI nachgerechnet und kommt auf andere Zahlen. Sie ist verunsichert und der Betriebsleiter vertraut ihr.",
+      "customer_says": "[Buchhalterin] 'Ich hab das nachgerechnet und komme auf ganz andere Zahlen. Entweder ich rechne falsch oder Sie. Und ehrlich gesagt verunsichert mich das sehr. Wenn schon die Grundzahlen nicht stimmen, wie soll ich dann der Investition vertrauen?'",
+      "customer_behavior": ["Hat eigene Excel dabei", "Zeigt auf Abweichungen", "Stimme wird unsicher", "Schaut hilfesuchend zum Betriebsleiter"],
+      "hidden_psychology": "Die Buchhalterin fuehlt sich in ihrer Kompetenz angegriffen. Ihre Zahlen MUESSEN gewuerdigt werden. Wenn Sie sie als falsch darstellen, verlieren Sie beide - sie UND den Betriebsleiter der ihr vertraut.",
+      "correct_approach": {
+        "module": "Gemeinsame Validierung",
+        "strategy": "Beide Rechnungen nebeneinanderlegen und GEMEINSAM die Abweichung finden - nicht 'Sie haben falsch gerechnet' sondern 'Wo liegt der Unterschied?'",
+        "sample_response": "Frau [Name], dass Sie das nachgerechnet haben zeigt wie gewissenhaft Sie arbeiten. Das ist genau was wir brauchen. Darf ich vorschlagen: Legen wir beide Rechnungen nebeneinander und schauen wo die Unterschiede liegen? [Vergleich] Ah, ich sehe - Sie haben die Verwaltungskosten nur mit 18 Euro Stundensatz berechnet, wir mit 25 Euro. Was ist bei Ihnen realistisch? [Gemeinsam korrigieren] Und hier haben Sie die Fehlerkosten anders bewertet - Ihre Zahl koennte sogar realistischer sein. Lassen Sie uns IHRE Zahlen nehmen und trotzdem pruefen ob sich das rechnet.",
+        "key_techniques": ["Ihre Arbeit wertschaetzen", "Gemeinsam vergleichen", "IHRE Zahlen als Basis", "Nicht korrigieren sondern validieren"]
+      },
+      "wrong_responses": [
+        {"text": "Unsere Zahlen basieren auf Branchendurchschnitten, die stimmen.", "why_wrong": "Impliziert dass IHRE Zahlen falsch sind. S-Typ-Buchhalterin fuehlt sich angegriffen."},
+        {"text": "Vielleicht hat sich ein Rechenfehler eingeschlichen?", "why_wrong": "Unterstellt ihr einen Fehler. Beleidigend und kontraproduktiv."},
+        {"text": "Die genauen Zahlen koennen wir spaeter klaeren, der Trend stimmt.", "why_wrong": "S-Typ braucht Klarheit JETZT, nicht spaeter. Und 'der Trend stimmt' ist keine Beruhigung."}
+      ],
+      "success_signals": ["Oeffnet ihre Excel", "Vergleicht gemeinsam", "Sagt 'OK, mit meinen Zahlen funktioniert es auch'"],
+      "fail_signals": ["Klappt Excel zu", "Sagt 'Ich bin nicht ueberzeugt'", "Betriebsleiter sagt 'Wir klaeren das intern'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Grossmeeting bei einem Bauunternehmen (250 MA). Der Geschaeftsfuehrer hat externe Berater engagiert die den ROI verschiedener Projekte pruefen. Ihr Projekt steht auf der Liste zusammen mit 4 anderen. Die S-Typ-Personalleiterin ist Ihre Championin, aber der Berater hat Ihren ROI als 'nicht ausreichend belegt' eingestuft.",
+      "customer_says": "[Personalleiterin, besorgt] 'Der Berater hat alle Projekte bewertet. Ihres ist auf Platz 4 von 5 gelandet weil der ROI nicht ausreichend belegt ist. Ich kaempfe fuer Sie, aber ohne bessere Zahlen wird unser GF das Projekt streichen. Und dann war alles umsonst.'",
+      "customer_behavior": ["Personalleiterin ruft Sie abends privat an", "Klingt muede und besorgt", "Hat offenbar lange intern gekaempft", "Braucht SOFORT Hilfe"],
+      "hidden_psychology": "Die Championin ist am Ende ihrer Kraefte. Sie hat ihr persoenliches Kapital aufgebraucht. Wenn Sie ihr jetzt nicht helfen, verliert sie nicht nur das Projekt sondern auch ihr Standing.",
+      "correct_approach": {
+        "module": "Berater-Gegenanalyse + Champion-Support-Paket",
+        "strategy": "Ein kompaktes, berater-taugliches ROI-Dokument erstellen das die Bewertungskriterien des Beraters adressiert, UND der Championin ein Erfolgs-Script geben",
+        "sample_response": "Frau [Name], danke dass Sie mich anrufen. Ich lasse Sie nicht haengen. Hier mein Plan fuer morgen frueh: Erstens - ich erstelle heute Nacht ein 5-seitiges ROI-Dossier das GENAU die Bewertungskriterien des Beraters adressiert. Mit drei unabhaengigen Referenz-ROIs, konservativen Annahmen und einem Worst-Case-Szenario das trotzdem positiv ist. Zweitens - ich schicke Ihnen ein 2-Minuten-Statement das SIE im Meeting vorlesen koennen. Drittens - darf der Berater mich direkt anrufen? Ich stelle mich seinen Fragen. Morgen um 7 haben Sie alles. Koennen Sie mir seine Bewertungskriterien schicken?",
+        "key_techniques": ["Sofortige Hilfe versprechen und liefern", "Berater-taugliches Dossier", "Ihr Statement vorbereiten", "Direkten Kontakt mit Berater anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Der Berater hat unsere Zahlen nicht verstanden, ich rufe ihn an.", "why_wrong": "Arrogant. Und uebergeht die Championin die den Kontakt halten muss."},
+        {"text": "Vielleicht sollten wir das Projekt erstmal zurueckstellen.", "why_wrong": "Aufgeben wenn die Championin kaempft. Sie verliert allen Respekt."},
+        {"text": "Ich schicke Ihnen morgen nochmal unsere Standard-Praesentation.", "why_wrong": "Standard-Material hat schon nicht funktioniert. Sie braucht MASSGESCHNEIDERTES."}
+      ],
+      "success_signals": ["Sendet die Bewertungskriterien sofort", "Sagt 'Gott sei Dank'", "Klingt erleichtert und motiviert"],
+      "fail_signals": ["Sagt 'Ich glaub es ist zu spaet'", "Bedankt sich aber klingt resigniert", "Antwortet nicht mehr"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Controlling-Leiter eines Industrieunternehmens (85 MA). Er hat Ihre Broschuere gelesen und hat praezise Fragen.",
+      "customer_says": "Ihre Broschuere spricht von 'signifikanten Einsparungen'. Das ist mir zu vage. Ich brauche eine Berechnung mit unseren spezifischen Parametern. Stichprobengroesse Ihrer Referenzdaten? Konfidenzintervall?",
+      "customer_behavior": ["Hat Broschuere mit Post-its markiert", "Stift bereit", "Laptop offen fuer eigene Berechnung", "Kein Laecheln"],
+      "hidden_psychology": "G-Typ nimmt keine Marketing-Aussagen als Wahrheit. Er will die Methodik verstehen und mit eigenen Daten nachrechnen koennen. Wenn die Methodik stimmt, akzeptiert er das Ergebnis.",
+      "correct_approach": {
+        "module": "Methodischer ROI-Workshop",
+        "strategy": "Keine Praesentation sondern einen gemeinsamen Berechnungs-Workshop mit seinem Laptop, seinen Zahlen, seiner Methodik",
+        "sample_response": "Genau die richtigen Fragen. Unsere Referenzdaten: 47 Kunden, Baubranche 23 davon, Median 85 MA. Konfidenz bei 40% Einsparung: 82%. Aber ich schlage was Besseres vor: Vergessen Sie unsere Zahlen. Nehmen wir IHREN Laptop und rechnen mit IHREN Parametern. Ich gebe Ihnen unser Berechnungsmodell - jede Annahme transparent, jede Variable aenderbar. Dann sehen Sie exakt was bei 85 MA mit Ihren Stundensaetzen, Ihrer Fehlerquote und Ihren Prozessen rauskommt. Fair?",
+        "key_techniques": ["Referenzdaten offenlegen", "Stichprobe und Konfidenz nennen", "Sein Laptop, seine Zahlen", "Transparentes Modell"]
+      },
+      "wrong_responses": [
+        {"text": "Die Einsparungen sind branchenweit belegt.", "why_wrong": "Zu pauschal. G-Typ will SEINE Zahlen, nicht Branchenwerte."},
+        {"text": "Vertrauen Sie unserer Erfahrung aus 100+ Implementierungen.", "why_wrong": "'Vertrauen Sie uns' ist der schlimmste Satz fuer einen G-Typ."},
+        {"text": "Ich kann Ihnen gerne ein paar Fallstudien schicken.", "why_wrong": "Fallstudien sind Anekdoten. Er will Daten und Methodik."}
+      ],
+      "success_signals": ["Oeffnet Laptop sofort", "Fragt nach dem Berechnungsmodell", "Sagt 'Das ist der richtige Ansatz'"],
+      "fail_signals": ["Sagt 'Ihre Datenbasis ist zu klein'", "Klappt Laptop zu", "Fragt nach schriftlicher Dokumentation ohne Termin"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem IT-Leiter und CFO eines Mittelstaendlers (200 MA). Sie haben das Berechnungsmodell vom ersten Termin mitgenommen und eigene Anpassungen vorgenommen. Das Ergebnis ist deutlich schlechter als Ihre Prognose.",
+      "customer_says": "[CFO] 'Wir haben Ihr Modell durchgerechnet. Mit unseren realen Zahlen: Payback liegt bei 26 Monaten statt Ihrer prognostizierten 12. Die Fehlerquote bei uns ist 3%, nicht 12%. Und die Verwaltungszeit liegt bei 6h/Monat, nicht 15h. Ihr Modell ist fuer Worst-Case-Kunden optimiert, nicht fuer gut organisierte Unternehmen wie unseres.'",
+      "customer_behavior": ["Beide haben Laptops mit angepasstem Modell", "Sachlich aber bestimmt", "Erwarten Erklaerung", "Kein Feindseligkei sondern intellektuelle Herausforderung"],
+      "hidden_psychology": "Sie sind GUT organisiert und haben weniger offensichtliche Verschwendung. Aber sie uebersehen versteckte Kosten die in keinem Modell stehen: Opportunitaetskosten, Skalierungsrisiken, Compliance-Luecken.",
+      "correct_approach": {
+        "module": "Hidden-Layer-ROI",
+        "strategy": "Ihre gute Organisation anerkennen und dann die NAECHSTE Schicht an Kosten aufdecken die auch gut organisierte Unternehmen haben",
+        "sample_response": "Respekt - ein gut organisiertes Unternehmen. Ihre Zahlen stimmen fuer die SICHTBARE Schicht. Aber es gibt eine zweite Schicht die kein internes Modell erfasst: Erstens - Opportunitaetskosten: Ihre 6h Verwaltung macht WER? [CFO: 'Assistentin der GF'] Die kostet 45 Euro/Stunde und macht Workwear statt Geschaeftsfuehrung-Support. 72h x 45 = 3.240 Euro falsch allokiert. Zweitens - Skalierungs-Vorbereitung: Wenn Sie auf 300 MA wachsen, skaliert Ihr manueller Prozess nicht. Umstellungskosten dann: geschaetzt 18.000 Euro statt jetzt 8.400. Drittens - Compliance-Gap: Neue PSA-Richtlinie 2027 erfordert lueckenlose Dokumentation. Jetzt: 0 Euro. Spaeter unter Druck: 15.000+ Euro. Addieren wir das zu Ihren 26 Monaten: Payback sinkt auf 14 Monate.",
+        "key_techniques": ["Gute Organisation bestaetigen", "Versteckte Kosten-Schicht aufdecken", "Opportunitaetskosten von Fehlallokation", "Zukunftskosten einbeziehen"]
+      },
+      "wrong_responses": [
+        {"text": "3% Fehlerquote ist ungewoehnlich niedrig, sind Sie sicher?", "why_wrong": "Bezweifelt seine Daten. Er hat sie selbst gemessen."},
+        {"text": "Bei gut organisierten Unternehmen liegt der Wert eben woanders.", "why_wrong": "Zu vage. WO liegt er? Er will Zahlen."},
+        {"text": "Langfristig wird sich der ROI verbessern.", "why_wrong": "26 Monate ist langfristig. Er will wissen WARUM es sich trotzdem lohnt."}
+      ],
+      "success_signals": ["Tippen die neuen Variablen in ihr Modell", "CFO sagt 'Opportunitaetskosten hatten wir nicht drin'", "Fragen nach der PSA-Richtlinie"],
+      "fail_signals": ["Sagen 'Diese Kosten sind spekulativ'", "Beharren auf 26 Monaten", "Schliessen das Meeting"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P006_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Finales Meeting mit dem gesamten Fuehrungsteam eines Konzerns (500 MA). Der CFO (G-Typ) hat ein Team von 3 Analysten das Ihre Kalkulation ueber 2 Wochen geprueft hat. Sie haben einen 30-seitigen Gegenbericht erstellt der Ihren ROI systematisch widerlegt.",
+      "customer_says": "[CFO, ruhig] 'Meine Analysten haben 2 Wochen an diesem Report gearbeitet. 30 Seiten. Ergebnis: Ihr ROI-Modell hat 7 methodische Schwaechen. Die gravierendste: Sie rechnen Einsparungen linear hoch, aber die Implementierungsphase erzeugt einen J-Curve-Effekt. Real: Die ersten 6 Monate KOSTEN mehr als ohne System. Erst ab Monat 9 gibt es Einsparungen. Ihr 12-Monate-Payback ist de facto ein 21-Monate-Payback. Wir brauchen mindestens 18% mehr Einsparung oder 22% weniger Kosten damit das funktioniert.'",
+      "customer_behavior": ["30-Seiten-Report liegt auf dem Tisch", "3 Analysten sitzen mit im Raum", "CFO ist sachlich nicht feindselig", "Rest des Fuehrungsteams hoert zu"],
+      "hidden_psychology": "Der CFO hat maximalen Aufwand betrieben. Er WILL es verstehen - sonst haette er 2 Wochen nicht investiert. Die 7 Schwaechen sind real. Aber sein Report hat auch blinde Flecken. Die Challenge ist: Schwaechen eingestehen UND seinen Report ergaenzen.",
+      "correct_approach": {
+        "module": "Forensische Gegenanalyse + Ehrlichkeits-Kapital",
+        "strategy": "Jeden der 7 Punkte einzeln adressieren: Bei 4 zustimmen und korrigieren, bei 3 zeigen warum sein Modell falsch liegt - mit neuen Daten die sein Team nicht hatte",
+        "sample_response": "Herr [Name], dieser Report ist beeindruckend. 30 Seiten - das zeigt wie ernst Sie die Entscheidung nehmen. Lassen Sie mich die 7 Punkte adressieren: [Punkt 1-4] Sie haben recht. Der J-Curve-Effekt fehlt. Die Linearisierung war falsch. Implementierungskosten waren zu niedrig. Und die Skalierungsannahme war optimistisch. Ich korrigiere das. [Punkt 5-7] Hier hat Ihr Team allerdings drei Faktoren uebersehen - nicht weil sie schlecht gearbeitet haben, sondern weil diese Daten extern sind: [Punkt 5] Unsere 2025-Implementierungsdaten zeigen dass der J-Curve nur 3 Monate dauert, nicht 6 - wegen unserer neuen Parallel-Implementierung. [Punkt 6] Ihre Fehlerkosten-Berechnung nutzt Branchenschnitt, aber unsere Kunden-Daten aus 47 Implementierungen zeigen 28% hoehere Einsparungen als Branchenschnitt. [Punkt 7] Ab 2027 neue PSA-Dokumentationspflicht - Kosten bei manueller Compliance: 45.000 Euro bei 500 MA. Korrigierter Payback: 15,5 Monate. Soll ich Ihren Analysten unsere Rohdaten geben damit sie das selbst validieren koennen?",
+        "key_techniques": ["4 von 7 Punkten zustimmen = Glaubwuerdigkeit", "3 Punkte mit neuen Daten ergaenzen", "Analysten-Team einbinden", "Rohdaten zur eigenen Validierung anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "30 Seiten sind beeindruckend, aber in der Praxis sieht das anders aus.", "why_wrong": "2 Wochen Arbeit mit 'Praxis sieht anders aus' abzutun ist respektlos."},
+        {"text": "Unsere Methodik ist branchenerprobt und valide.", "why_wrong": "Er hat gerade 7 Schwaechen aufgezeigt. 'Branchenerprobt' ist keine Antwort darauf."},
+        {"text": "Lassen Sie uns einen Piloten machen statt ueber Modelle zu streiten.", "why_wrong": "G-Typ-CFO macht keinen Piloten wenn das Modell nicht stimmt. Modell MUSS erst passen."}
+      ],
+      "success_signals": ["CFO sagt 'Punkt 5-7 sind neu fuer uns'", "Analysten fragen nach den Rohdaten", "CFO oeffnet seinen Report zum Annotieren"],
+      "fail_signals": ["CFO sagt 'Wir bleiben bei unserem Ergebnis'", "Analysten schuetteln die Koepfe", "Meeting wird frueh beendet"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

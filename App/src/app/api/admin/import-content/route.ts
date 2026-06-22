@@ -7,7 +7,8 @@ import path from 'path'
 export const dynamic = 'force-dynamic'
 
 // CONFIG
-const DOCS_DIR = '/Users/sven/Documents/03 KI/SALESTOOL/Academy/Produkte_Dienstleistungen/Workwear';
+const DOCS_DIR = process.env.CONTENT_DOCS_DIR ??
+    path.join(process.cwd(), '..', 'Produkte_Dienstleistungen', 'Workwear');
 
 // HELPER: Extract Section
 function extractSection(content: string, headerName: string) {
@@ -120,35 +121,31 @@ export async function GET() {
                 source_file: file
             };
 
-            if (Object.keys(disgMatrix).length > 0 || psychology.length > 0) {
-                // Fetch current
-                const { data: current } = await supabase.from('lessons').select('content').eq('slug', slug).single();
-                const newContent = { ...(current?.content || {}), ...extendedContent };
+            // Always upsert — files use two different formats, both are valid
+            const { data: current } = await supabase.from('lessons').select('content').eq('slug', slug).single();
+            const newContent = { ...(current?.content || {}), ...extendedContent };
 
-                // Upsert (Insert or Update)
-                // Derive title from filename roughly (P123_foo_bar -> Foo Bar) or from first line of content?
-                // Markdown usually starts with # Title. Let's try to extract it.
-                let title = slug;
-                const titleMatch = content.match(/^# (.*)$/m);
-                if (titleMatch) {
-                    title = titleMatch[1].replace(/^#P\d+: "/, '').replace(/"$/, '').trim(); // Clean up "# #P010: "Title""
-                }
-
-                const { error } = await supabase
-                    .from('lessons')
-                    .upsert({
-                        slug: slug,
-                        title: title || slug,
-                        disg_matrix: disgMatrix,
-                        content: newContent,
-                        category: 'Workwear',
-                        level: 1, // Default to 1 (Intro) for new ones, can be overridden later
-                        stage: 'intro'
-                    }, { onConflict: 'slug' })
-
-                if (error) throw error;
-                updatedCount++;
+            let title = slug;
+            const titleMatch = content.match(/^# (.*)$/m);
+            if (titleMatch) {
+                title = titleMatch[1].replace(/^#P\d+: "/, '').replace(/"$/, '').trim();
             }
+
+            const { error } = await supabase
+                .from('lessons')
+                .upsert({
+                    slug: slug,
+                    title: title || slug,
+                    disg_matrix: Object.keys(disgMatrix).length > 0 ? disgMatrix : null,
+                    content: newContent,
+                    base_content: content.substring(0, 5000),
+                    category: 'Workwear',
+                    level: 3,
+                    stage: 'objection'
+                }, { onConflict: 'slug' })
+
+            if (error) throw error;
+            updatedCount++;
         } catch (err: any) {
             console.error('Import Error', file, err);
             errors.push({ file, msg: err.message });

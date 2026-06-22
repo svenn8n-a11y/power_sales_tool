@@ -1,0 +1,464 @@
+{
+  "objection_id": "P075",
+  "objection_text": "Evaluieren noch andere Anbieter.",
+  "category_id": 5,
+  "category": "Wettbewerb & Vergleich",
+  "scenarios": [
+    {
+      "id": "P075_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Geschaeftsfuehrer eines Tiefbauunternehmens (120 MA). Sie haben gerade Ihr Workwear-Management-System vorgestellt.",
+      "customer_says": "Wir evaluieren noch zwei andere Anbieter. Machen Sie Ihr bestes Angebot.",
+      "customer_behavior": ["Lehnt sich zurueck", "Verschraenkte Arme", "Blickt auf die Uhr", "Spricht schnell und bestimmt"],
+      "hidden_psychology": "50% Verhandlungstaktik, 30% Will Kontrolle ueber den Prozess, 20% Tatsaechlich im Vergleich",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Akzeptanz + Kriterien-Definition + Systempartner-Positionierung",
+        "sample_response": "Gut so. Smarte Entscheidung. Kurze Frage: Nach welchen Kriterien vergleichen Sie? Stueckpreis oder Gesamtkosten ueber 3 Jahre?",
+        "key_techniques": ["Kriterien-Definition", "TCO-Frame", "Differenzierung Systempartner"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Wir sind aber die Besten, das werden Sie sehen!",
+          "why_wrong": "Leere Behauptung ohne Substanz. D-Typ will Fakten, keine Prahlerei."
+        },
+        {
+          "text": "Ich kann Ihnen einen Sonderrabatt anbieten, wenn Sie sich jetzt entscheiden.",
+          "why_wrong": "Wirkt verzweifelt. Entwertet die eigene Position sofort."
+        },
+        {
+          "text": "Warum evaluieren Sie ueberhaupt andere? Wir haben alles was Sie brauchen.",
+          "why_wrong": "Anmassend. Ignoriert den Entscheidungsprozess des Kunden."
+        }
+      ],
+      "success_signals": ["Teilt Evaluierungskriterien mit", "Fragt nach TCO-Vergleich", "Will konkreten Fahrplan"],
+      "fail_signals": ["Sagt 'Wir melden uns'", "Beendet das Gespraech abrupt", "Gibt keine Kriterien preis"],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P075_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit dem COO eines Industrieunternehmens (300 MA). Er hat bereits zwei Wettbewerber-Praesentationen gesehen und nutzt den Vergleich aktiv als Druckmittel.",
+      "customer_says": "Ich habe drei Angebote auf dem Tisch. Alle aehnlich. Ueberzeugen Sie mich in 5 Minuten, warum Sie.",
+      "customer_behavior": ["Steht am Stehpult", "Tippt auf den Tisch", "Schaut fordernd", "Haelt drei Angebotsordner hoch"],
+      "hidden_psychology": "40% Will besten Deal erzwingen, 30% Testet Ihre Ueberzeugungskraft, 30% Genuiner Vergleich",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Direkter Challenge + Differenzierung System vs. Lieferant + TCO",
+        "sample_response": "Faire Forderung. Drei Fragen: Erstens, vergleichen die Angebote Stueckpreis oder Gesamtkosten? Zweitens, wer uebernimmt Bestandsmanagement, Logistik, Compliance? Drittens: 84% unserer Kunden kamen von 'guenstigeren' Anbietern. Warum wohl?",
+        "key_techniques": ["Challenge-Selling", "Differenzierungs-Matrix", "Social Proof"]
+      },
+      "wrong_responses": [
+        {
+          "text": "5 Minuten reichen nicht, unser System ist komplex.",
+          "why_wrong": "D-Typ sieht das als Inkompetenz. Wer nicht in 5 Minuten ueberzeugen kann, ueberzeugt gar nicht."
+        },
+        {
+          "text": "Wir sind seit 100 Jahren Familienunternehmen...",
+          "why_wrong": "D-Typ interessiert Tradition nicht. Er will Resultate, nicht Geschichte."
+        },
+        {
+          "text": "Darf ich fragen, wer die anderen Anbieter sind?",
+          "why_wrong": "Wirkt unsicher und informationssammelnd statt souveraen."
+        }
+      ],
+      "success_signals": ["Lehnt sich vor", "Sagt 'Guter Punkt'", "Fragt nach TCO-Details"],
+      "fail_signals": ["Sagt 'Zeit ist um'", "Wendet sich ab", "Greift zu anderem Angebot"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 30,
+        "roi_quantification": 25,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P075_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstandspraesentation bei einem Baukonzern (1.200 MA). Der CEO hat den Einkaufsleiter und den CFO dabei. Ein Wettbewerber hat bereits ein guenstigeres Angebot abgegeben und der CEO nutzt dies als Hebel. Gleichzeitig hat ein interner Befuerworter Sie empfohlen.",
+      "customer_says": "Ihr Wettbewerber bietet 18% weniger. Mein Einkauf sagt, wir waeren dumm, nicht dort zu unterschreiben. Ueberzeugen Sie mich vom Gegenteil.",
+      "customer_behavior": ["Lehnt sich zurueck mit verschraenkten Armen", "CFO blaettert demonstrativ im Wettbewerber-Angebot", "Einkaufsleiter schuettelt den Kopf"],
+      "hidden_psychology": "30% Genuiner Preisdruck, 30% Loyalitaetstest zum Empfehler, 40% Will beste Verhandlungsposition",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 21: Investment-Frame",
+        "strategy": "Preis-Anerkennung + TCO-Transparenz + Risiko-Quantifizierung + Entscheidungskriterien",
+        "sample_response": "18% guenstiger im Stueckpreis stimmt vermutlich. Lassen Sie mich eine Frage an Ihren CFO stellen: Wenn die versteckten Kosten fuer Bestandsmanagement, Fehlbestellungen und Compliance-Luecken den Stueckpreis-Vorteil um Faktor 3 uebersteigen - ist das dann noch guenstig? Genau das zeigen unsere TCO-Analysen bei vergleichbaren Unternehmen.",
+        "key_techniques": ["TCO-Reframe", "CFO-Adressierung", "Risiko-Quantifizierung", "Datenbasierte Argumentation"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Wir koennen beim Preis nachbessern.",
+          "why_wrong": "Sofortiger Wertverlust. CEO sieht: Da geht noch mehr. Spirale nach unten."
+        },
+        {
+          "text": "Qualitaet hat ihren Preis.",
+          "why_wrong": "Abgedroschene Phrase. CEO-Level erwartet Substanz, keine Floskeln."
+        },
+        {
+          "text": "Der Wettbewerber kann nicht halten, was er verspricht.",
+          "why_wrong": "Negativer Wettbewerber-Angriff. Wirkt unsouveraen und unprofessionell."
+        }
+      ],
+      "success_signals": ["CFO fragt nach TCO-Details", "CEO sagt 'Rechnen Sie das vor'", "Einkaufsleiter wird ruhiger"],
+      "fail_signals": ["CEO beendet Meeting", "CFO sagt 'Zahlen sprechen fuer sich'", "Kein Follow-up angeboten"],
+      "scoring": {
+        "framework_adherence": 30,
+        "disg_adaptation": 25,
+        "roi_quantification": 30,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P075_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit der Personalleiterin eines mittelstaendischen Bauunternehmens (90 MA). Sie ist sehr freundlich und gespraechig.",
+      "customer_says": "Das klingt wirklich spannend! Aber wir schauen uns gerade auch andere Anbieter an, wissen Sie. Wollen ja nichts ueberstuerzen.",
+      "customer_behavior": ["Laechelt freundlich", "Nickt haeufig", "Spricht ueber Teamharmonie", "Haelt Augenkontakt"],
+      "hidden_psychology": "40% Will niemanden vor den Kopf stossen, 40% Genuines Interesse aber Unsicherheit, 20% Hoefliche Ablehnung",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Bestaetigungs-Empathie + Vision-Painting + Beziehungsaufbau",
+        "sample_response": "Total verstaendlich! Genau so wuerde ich das auch machen. Darf ich fragen: Was ist Ihnen persoenlich am wichtigsten - fuer Ihr Team? Dann kann ich Ihnen zeigen, wie andere Unternehmen aehnlicher Groesse das geloest haben.",
+        "key_techniques": ["Empathie", "Persoenlicher Bezug", "Social Proof", "Vision-Building"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Andere Anbieter koennen das nicht was wir koennen.",
+          "why_wrong": "I-Typ empfindet Wettbewerber-Kritik als unangenehm. Harmoniebruch."
+        },
+        {
+          "text": "Lassen Sie uns jetzt direkt den ROI durchrechnen.",
+          "why_wrong": "Zu schnell, zu analytisch. I-Typ braucht Beziehung vor Zahlen."
+        },
+        {
+          "text": "Sie sollten sich beeilen, unser Angebot gilt nur diese Woche.",
+          "why_wrong": "Druck zerstoert die Beziehung. I-Typ fuehlt sich manipuliert."
+        }
+      ],
+      "success_signals": ["Erzaehlt von ihrem Team", "Fragt nach Referenzkunden", "Schlaegt Folgetermin vor"],
+      "fail_signals": ["Wird einsilbig", "Sagt 'Wir melden uns dann'", "Bricht Augenkontakt ab"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P075_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit dem HR-Leiter eines Industriebetriebs (200 MA). Er war beim Erstgespraech begeistert, hat aber seitdem mit einem befreundeten Geschaeftsfuehrer gesprochen, der einen anderen Anbieter nutzt.",
+      "customer_says": "Ich fand Ihr System toll, wirklich! Aber ein guter Freund von mir nutzt Anbieter X und ist total happy. Der hat mir geraten, die auch mal anzuschauen. Ich will einfach sicher sein, verstehen Sie?",
+      "customer_behavior": ["Wirkt etwas verlegen", "Gestikuliert viel", "Erwaehnt den Freund mehrfach", "Sucht Bestaetigung"],
+      "hidden_psychology": "50% Sozialer Einfluss durch Freund, 30% Unsicherheit bei Entscheidung, 20% Will Bestaetigung fuer urspruengliches Gefuehl",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 28: Social Proof",
+        "strategy": "Bestaetigung + Freund-Story validieren + Kriterien-Vergleich + Persoenliche Empfehlung",
+        "sample_response": "Das zeigt, dass Sie gruendlich sind - super! Darf ich fragen: Was genau macht Ihren Freund so happy mit dem Anbieter? Dann koennen wir gemeinsam schauen, ob das auch fuer IHR Unternehmen passt. Oft sind die Anforderungen ganz unterschiedlich.",
+        "key_techniques": ["Validierung", "Beziehungsorientierte Differenzierung", "Bedarfsanalyse", "Kriterien-Frame"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Anbieter X hat aber grosse Probleme bei der Lieferung.",
+          "why_wrong": "Greift indirekt den Freund an. I-Typ schuetzt Beziehungen."
+        },
+        {
+          "text": "Vertrauen Sie Ihrem ersten Gefuehl, das war richtig!",
+          "why_wrong": "Zu manipulativ. Ignoriert den legitimen Vergleichswunsch."
+        },
+        {
+          "text": "Hier ist eine Feature-Vergleichsliste.",
+          "why_wrong": "Zu sachlich fuer I-Typ. Er braucht Beziehung und Geschichten, nicht Listen."
+        }
+      ],
+      "success_signals": ["Erzaehlt Details vom Freund", "Sagt 'Stimmt, wir sind anders'", "Schlaegt vor, gemeinsam zu vergleichen"],
+      "fail_signals": ["Sagt 'Ich muss erst mit meinem Freund reden'", "Verschiebt Entscheidung", "Wird ausweichend"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P075_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Drittgespraech mit der Geschaeftsfuehrerin eines Familienunternehmens (180 MA, Hochbau). Sie hat bereits 4 Anbieter evaluiert und ist emotional erschoepft vom Prozess. Ihr Ehemann (Mitgeschaeftsfuehrer) bevorzugt einen anderen Anbieter. Sie muss intern vermitteln.",
+      "customer_says": "Wissen Sie was, ich finde Sie persoenlich am sympathischsten. Aber mein Mann will lieber Anbieter Y. Und die Mitarbeiter kennen schon Anbieter Z. Ich weiss gar nicht mehr, was richtig ist. Koennen wir nicht einfach alle zusammen an einen Tisch?",
+      "customer_behavior": ["Seufzt", "Reibt sich die Stirn", "Spricht schneller als sonst", "Sucht Verbindung und Rat"],
+      "hidden_psychology": "40% Entscheidungs-Ueberforderung, 30% Angst vor Familienkonflikt, 30% Sucht emotionale Unterstuetzung",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 35: Stakeholder-Navigation",
+        "strategy": "Emotionale Unterstuetzung + Strukturhilfe + Gemeinsamer Termin anbieten + Neutrale Kriterien",
+        "sample_response": "Das verstehe ich total - vier Anbieter, verschiedene Meinungen, das ist anstrengend. Wissen Sie was? Lassen Sie uns das GEMEINSAM loesen. Ich schlage vor: Wir definieren zusammen - Sie, Ihr Mann und ich - 5 neutrale Kriterien. Dann bewerten wir ALLE Anbieter fair. So gibt es keinen Verlierer, nur die beste Entscheidung fuer Ihr Unternehmen.",
+        "key_techniques": ["Emotionale Entlastung", "Prozess-Strukturierung", "Stakeholder-Einbindung", "Neutrale Bewertung"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihr Mann hat unrecht, Anbieter Y hat schlechte Bewertungen.",
+          "why_wrong": "Familienkonflikt befeuern ist der schlimmste Fehler. I-Typ schuetzt Beziehungen ueber alles."
+        },
+        {
+          "text": "Vertrauen Sie auf Ihr Bauchgefuehl und entscheiden Sie jetzt.",
+          "why_wrong": "Setzt Druck auf. Sie braucht Struktur und Unterstuetzung, nicht Druck."
+        },
+        {
+          "text": "Ich schicke Ihnen eine Excel-Vergleichstabelle.",
+          "why_wrong": "Zu unpersoenlich. Sie sucht menschliche Unterstuetzung, keine Tabelle."
+        }
+      ],
+      "success_signals": ["Sagt 'Ja, gemeinsamer Termin waere toll'", "Wirkt erleichtert", "Teilt Kontakt des Mannes"],
+      "fail_signals": ["Bricht in Frustration aus", "Sagt 'Wir verschieben alles'", "Zieht sich emotional zurueck"],
+      "scoring": {
+        "framework_adherence": 25,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 25
+      }
+    },
+    {
+      "id": "P075_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Betriebsleiter eines Bauunternehmens (70 MA). Er ist zurueckhaltend und vorsichtig.",
+      "customer_says": "Wir muessen da noch andere Anbieter anschauen. Das ist bei uns so ueblich. Wollen ja nichts uebers Knie brechen.",
+      "customer_behavior": ["Spricht leise und bedaechtig", "Vermeidet direkten Blickkontakt", "Macht sich Notizen", "Nickt langsam"],
+      "hidden_psychology": "50% Prozesstreue und Absicherung, 30% Angst vor Fehlentscheidung, 20% Hoefliche Zurueckhaltung",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Prozess-Validierung + Sicherheit bieten + Gemeinsame Kriterien + Schrittweises Vorgehen",
+        "sample_response": "Absolut richtig so. Gruendlichkeit ist wichtig bei so einer Entscheidung. Darf ich einen Vorschlag machen? Wir koennten gemeinsam Kriterien definieren, die fuer Ihr Team wirklich wichtig sind. So haben Sie einen klaren Vergleichsrahmen - ganz ohne Zeitdruck.",
+        "key_techniques": ["Prozess-Validierung", "Sicherheitsframe", "Kriterien-Definition", "Tempo-Anpassung"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Warum andere anschauen? Wir bieten alles!",
+          "why_wrong": "Ignoriert den Prozessbedarf des S-Typs. Wirkt uebergriffig."
+        },
+        {
+          "text": "Andere Kunden haben sich sofort entschieden und es nie bereut!",
+          "why_wrong": "Erzeugt Druck. S-Typ braucht Zeit und Sicherheit."
+        },
+        {
+          "text": "Bis wann muessen Sie entscheiden? Ich kann naechste Woche nachfassen.",
+          "why_wrong": "Zu aggressiv. S-Typ fuehlt sich bedraengt."
+        }
+      ],
+      "success_signals": ["Teilt interne Kriterien", "Fragt nach Referenzen aehnlicher Unternehmen", "Sagt 'Das klingt sinnvoll'"],
+      "fail_signals": ["Sagt 'Wir melden uns irgendwann'", "Wird noch zurueckhaltender", "Gibt keine Informationen preis"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P075_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit dem Abteilungsleiter Einkauf (Industrieunternehmen, 250 MA). Sein Vorgesetzter hat ihn beauftragt, drei Angebote einzuholen. Er persoenlich findet Ihr System gut, traut sich aber nicht, das zu sagen.",
+      "customer_says": "Mein Chef will drei Angebote sehen, das ist Vorschrift. Ich schau mir noch zwei andere an. Nichts Persoenliches, verstehen Sie?",
+      "customer_behavior": ["Entschuldigendes Laecheln", "Blickt zur Tuer", "Fluestert fast", "Faltet Haende"],
+      "hidden_psychology": "50% Folgt Anweisung des Vorgesetzten, 30% Will keine Verantwortung uebernehmen, 20% Hat bereits Praeferenz (fuer Sie)",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 34: Champion-Building",
+        "strategy": "Verstaendnis + Ihm Werkzeuge geben fuer interne Argumentation + Entscheidungshilfe",
+        "sample_response": "Natuerlich, das ist professionell und voellig richtig so. Darf ich Ihnen etwas anbieten, das Ihnen die Arbeit erleichtert? Ich erstelle eine neutrale Vergleichsmatrix mit den wichtigsten Kriterien. Die koennen Sie fuer ALLE Anbieter nutzen. So hat Ihr Chef eine klare Entscheidungsgrundlage.",
+        "key_techniques": ["Empathie", "Champion-Enabling", "Werkzeuge statt Druck", "Neutrale Hilfe"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Sagen Sie Ihrem Chef doch einfach, dass wir die Besten sind.",
+          "why_wrong": "Bringt ihn in Konflikt mit dem Vorgesetzten. S-Typ vermeidet Konflikte."
+        },
+        {
+          "text": "Die anderen Anbieter sind reine Zeitverschwendung.",
+          "why_wrong": "Respektlos gegenueber seinem Auftrag. S-Typ folgt Regeln."
+        },
+        {
+          "text": "Wollen Sie nicht lieber direkt Ihren Chef einladen?",
+          "why_wrong": "Uebergeht seine Rolle. S-Typ fuehlt sich uebergangen und unsicher."
+        }
+      ],
+      "success_signals": ["Nimmt Vergleichsmatrix dankbar an", "Fragt 'Koennen Sie das fuer meinen Chef aufbereiten?'", "Teilt den Namen des Chefs"],
+      "fail_signals": ["Sagt 'Ich leite nur weiter'", "Will keinen weiteren Kontakt", "Weicht allen konkreten Fragen aus"],
+      "scoring": {
+        "framework_adherence": 30,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 20
+      }
+    },
+    {
+      "id": "P075_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Verhandlung mit dem Bereichsleiter eines Konzerns (2.000 MA, Bau/Infrastruktur). Der bisherige Lieferant (5 Jahre Vertragsbeziehung) ist im Rennen. Das Team des Bereichsleiters will den Incumbent behalten, weil Umstellung Arbeit bedeutet. Gleichzeitig gibt es Qualitaetsprobleme, die niemand offen anspricht.",
+      "customer_says": "Wir evaluieren natuerlich auch andere. Aber ehrlich gesagt, unser aktueller Anbieter kennt uns gut, das Team ist eingespielt. Eine Umstellung waere fuer alle sehr belastend. Ich muss ans Team denken.",
+      "customer_behavior": ["Schaut besorgt", "Spricht ueber Team-Wohlbefinden", "Erwaehnt Veraenderungsmuedigkeit", "Vermeidet Kritik am Incumbent"],
+      "hidden_psychology": "40% Echte Sorge ums Team, 30% Eigene Angst vor Verantwortung bei Wechsel, 30% Verschwiegene Qualitaetsprobleme",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 33: Status-Quo-Kosten",
+        "strategy": "Team-Empathie + Sanfte Problem-Exploration + Schritt-fuer-Schritt-Wechsel + Pilot als Sicherheitsnetz",
+        "sample_response": "Ihr Team liegt Ihnen am Herzen, das merke ich. Und Stabilitaet ist wichtig - Respekt dafuer. Eine Frage aus ehrlichem Interesse: Wenn Sie in den letzten 12 Monaten an Ihr aktuelles System denken - gab es Momente, wo Ihr Team extra Arbeit hatte wegen Dingen, die nicht optimal liefen? Ich frage, weil: Manchmal belastet das Festhalten mehr als ein sanfter Wechsel.",
+        "key_techniques": ["Team-Empathie", "Sanfte Problem-Exploration", "Status-Quo-Kosten", "Pilot-Angebot"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihr aktueller Anbieter hat doch die Reklamationen XY verursacht!",
+          "why_wrong": "S-Typ schuetzt sein Team und den Incumbent. Direkter Angriff erzeugt Verteidigungshaltung."
+        },
+        {
+          "text": "Veraenderung ist immer gut, Ihr Team wird sich anpassen.",
+          "why_wrong": "Verharmlost echte Teambedenken. S-Typ fuehlt sich nicht ernst genommen."
+        },
+        {
+          "text": "Lassen Sie uns Ihren Vorstand ueberzeugen, dass ein Wechsel noetig ist.",
+          "why_wrong": "Uebergeht seine Autoritaet und sein Team. S-Typ will eingebunden werden."
+        }
+      ],
+      "success_signals": ["Erwaehnt erstmals Probleme mit Incumbent", "Sagt 'Stimmt, da gab es Situationen'", "Fragt nach Pilot-Moeglichkeit"],
+      "fail_signals": ["Verteidigt Incumbent staerker", "Sagt 'Wir bleiben beim Bewaeährten'", "Beendet Gespraech freundlich aber bestimmt"],
+      "scoring": {
+        "framework_adherence": 25,
+        "disg_adaptation": 35,
+        "roi_quantification": 20,
+        "closing_technique": 20
+      }
+    },
+    {
+      "id": "P075_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Controller eines Bauunternehmens (100 MA). Er hat bereits eine Vergleichstabelle mit 15 Kriterien erstellt.",
+      "customer_says": "Wir evaluieren systematisch drei Anbieter. Hier ist unsere Kriterienliste. Koennen Sie das ausfuellen?",
+      "customer_behavior": ["Zeigt Excel-Tabelle", "Spricht praezise", "Macht sich strukturierte Notizen", "Fragt nach Quellen"],
+      "hidden_psychology": "60% Genuiner systematischer Vergleich, 30% Will Kontrolle ueber Prozess, 10% Absicherung gegenueber Vorgesetzten",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Kriterien anerkennen + Fehlende Kriterien ergaenzen + TCO-Perspektive einbringen",
+        "sample_response": "Hervorragend strukturiert. Die fuellen wir gerne aus. Darf ich eine Frage zu Ihrer Liste stellen: Sind TCO-Faktoren wie Bestandsmanagement-Aufwand, Fehlbestellungsquote und Compliance-Kosten enthalten? Erfahrungsgemaess machen diese 40% der realen Kosten aus.",
+        "key_techniques": ["Kriterien-Erweiterung", "TCO-Frame", "Datenbasierte Argumentation", "Prozess-Respekt"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Eine Excel-Liste wird unserem System nicht gerecht.",
+          "why_wrong": "Beleidigt seine Arbeit. G-Typ ist stolz auf seine Systematik."
+        },
+        {
+          "text": "Vergessen Sie die Liste, lassen Sie mich Ihnen eine Demo zeigen!",
+          "why_wrong": "Ignoriert seinen Prozess. G-Typ braucht Struktur."
+        },
+        {
+          "text": "Vertrauen Sie mir, wir sind die Besten.",
+          "why_wrong": "Vertrauen ohne Daten ist fuer G-Typ wertlos."
+        }
+      ],
+      "success_signals": ["Ergaenzt TCO-Kriterien in seine Liste", "Fragt nach Datenquellen", "Will detaillierte Dokumentation"],
+      "fail_signals": ["Sagt 'Halten Sie sich bitte an meine Kriterien'", "Schliesst zusaetzliche Kriterien aus", "Beendet Gespraech formal"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 30,
+        "roi_quantification": 25,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P075_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit dem IT-Leiter eines Industrieunternehmens (350 MA). Er hat bereits zwei Wettbewerber-Demos gesehen und eine 30-seitige Vergleichsanalyse erstellt. Er hat technische Fragen, die bisherige Anbieter nicht beantworten konnten.",
+      "customer_says": "Ich habe 47 Kriterien verglichen. Bei 31 sind Sie vergleichbar, bei 8 besser, bei 8 schlechter. Warum sollte ich nicht den Guenstigsten nehmen, wenn die Leistung aehnlich ist?",
+      "customer_behavior": ["Zeigt Analyse auf Laptop", "Spricht monoton und faktenbasiert", "Wartet auf praezise Antworten", "Notiert jedes Wort"],
+      "hidden_psychology": "60% Genuiner analytischer Vergleich, 30% Herausforderung an Ihre Fachkompetenz, 10% Will Fehler in eigener Analyse finden",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 21: Investment-Frame",
+        "strategy": "Analyse respektieren + Gewichtung hinterfragen + Versteckte Differenzierungsfaktoren + TCO",
+        "sample_response": "Beeindruckende Analyse. Darf ich eine methodische Frage stellen? Wie haben Sie die 47 Kriterien gewichtet? Erfahrungsgemaess machen 5 Kriterien 80% des tatsaechlichen Nutzens aus. Und genau bei diesen 5 - Bestandsoptimierung, Compliance-Automatisierung, Prozessintegration, Reporting und Skalierbarkeit - liegen die relevanten Unterschiede. Darf ich Ihnen die Daten dazu zeigen?",
+        "key_techniques": ["Methodische Hinterfragung", "80/20-Prinzip", "Datenbasierte Differenzierung", "Gewichtungs-Analyse"]
+      },
+      "wrong_responses": [
+        {
+          "text": "47 Kriterien sind zu viele, fokussieren Sie sich auf die wichtigen.",
+          "why_wrong": "Kritisiert seine Arbeit direkt. G-Typ wird defensiv."
+        },
+        {
+          "text": "Die 8 Punkte, wo wir besser sind, sind die entscheidenden!",
+          "why_wrong": "Unbelegte Behauptung. G-Typ will Beweise, nicht Meinungen."
+        },
+        {
+          "text": "Preis ist nicht alles, denken Sie an die Partnerschaft.",
+          "why_wrong": "Zu emotional und vage fuer G-Typ. Er will Daten, keine Gefuehle."
+        }
+      ],
+      "success_signals": ["Ueberdenkt Gewichtung", "Fragt nach Daten zu den 5 Kern-Kriterien", "Oeffnet neue Spalte in seiner Analyse"],
+      "fail_signals": ["Sagt 'Meine Analyse ist vollstaendig'", "Verweigert Gewichtungs-Diskussion", "Besteht auf Stueckpreis-Vergleich"],
+      "scoring": {
+        "framework_adherence": 30,
+        "disg_adaptation": 30,
+        "roi_quantification": 30,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P075_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Finale Verhandlung bei einem Ingenieurbuero mit Bauabteilung (500 MA). Der technische Leiter hat eine detaillierte Nutzwertanalyse erstellt, in der Ihr System knapp hinter dem Wettbewerber liegt. Der Wettbewerber hat aggressiv nachgebessert und einen 24-Monats-Festpreis angeboten. Der technische Leiter ist fast ueberzeugt vom Wettbewerber, hat aber Zweifel an dessen Langzeit-Stabilitaet.",
+      "customer_says": "Meine Nutzwertanalyse zeigt: Wettbewerber A liegt bei 847 Punkten, Sie bei 823. Bei einem Delta von 24 Punkten und 14% Preisunterschied ist die Entscheidung fuer mich eigentlich klar. Es sei denn, Sie koennen mir methodisch nachweisen, warum meine Bewertung fehlerhaft ist.",
+      "customer_behavior": ["Zeigt detaillierte Nutzwertanalyse", "Herausfordernd aber fair", "Erwartet praezise Gegenargumente", "Hat Taschenrechner bereit"],
+      "hidden_psychology": "40% Will methodische Gegenargumente, 30% Sucht Bestaetigung fuer Zweifel am Wettbewerber, 30% Genuiner Datenspezialist",
+      "correct_approach": {
+        "module": "Modul 32: Wettbewerbs-Differenzierung + Modul 21: Investment-Frame",
+        "strategy": "Analyse respektieren + Bewertungsluecken aufzeigen + Langzeit-TCO einbringen + Methodische Gegenargumentation",
+        "sample_response": "847 zu 823 - respektable Analyse. Drei methodische Punkte: Erstens, sind Langzeit-Kosten ueber 36 Monate eingepreist? Deren 24-Monats-Festpreis endet, unserer laeuft. Zweitens, wie gewichten Sie Anbieter-Stabilitaet? Wir sind ein 100-Jahre-Familienunternehmen, das reduziert Ihr Wechselrisiko quantifizierbar. Drittens: Darf ich Ihnen unsere TCO-Analyse mit realen Kundendaten zeigen? Bei 3 vergleichbaren Unternehmen lag das reale Delta bei 12% - zu UNSEREN Gunsten.",
+        "key_techniques": ["Methodische Gegenargumentation", "Langzeit-TCO", "Stabilitaets-Argument", "Reale Kundendaten"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Nutzwertanalysen bilden nicht die ganze Wahrheit ab.",
+          "why_wrong": "Pauschalangriff auf seine Methodik. G-Typ wird sofort defensiv."
+        },
+        {
+          "text": "Der Wettbewerber wird seinen Festpreis nicht halten koennen.",
+          "why_wrong": "Unbelegte Behauptung. G-Typ will Beweise, keine Spekulationen."
+        },
+        {
+          "text": "Lassen Sie uns ueber die Beziehung und Partnerschaft sprechen.",
+          "why_wrong": "Irrelevant fuer G-Typ in dieser Phase. Er will harte Daten."
+        }
+      ],
+      "success_signals": ["Ueberarbeitet Gewichtungen", "Fragt nach 36-Monats-TCO-Daten", "Erstellt neue Berechnung vor Ort"],
+      "fail_signals": ["Sagt 'Meine Methodik ist wasserdicht'", "Besteht auf 24-Punkte-Delta", "Empfiehlt Wettbewerber intern"],
+      "scoring": {
+        "framework_adherence": 25,
+        "disg_adaptation": 25,
+        "roi_quantification": 35,
+        "closing_technique": 15
+      }
+    }
+  ]
+}

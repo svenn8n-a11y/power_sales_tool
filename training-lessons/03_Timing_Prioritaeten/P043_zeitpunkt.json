@@ -1,0 +1,296 @@
+{
+  "objection_id": "P043",
+  "objection_text": "Jetzt ist kein guter Zeitpunkt.",
+  "category": "Timing & Prioritaeten",
+  "category_id": 3,
+  "scenarios": [
+    {
+      "id": "P043_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Bauleiter eines mittelstaendischen Hochbauunternehmens mit 80 Mitarbeitern. Aktuell laeuft ein Grossprojekt, der Bauleiter ist unter Zeitdruck und will das Gespraech schnell beenden.",
+      "customer_says": "Hoeren Sie, jetzt ist kein guter Zeitpunkt. Wir stecken mitten in einem Grossprojekt. Rufen Sie in drei Monaten nochmal an.",
+      "customer_behavior": ["Schaut wiederholt auf die Uhr", "Kurze, abgehackte Saetze", "Steht bereits halb auf", "Blickkontakt minimal"],
+      "hidden_psychology": "Der Kunde hat tatsaechlich Zeitdruck, nutzt ihn aber auch als bequemen Vorwand. Er hat kein konkretes Gegenargument, will aber keine Entscheidung treffen.",
+      "correct_approach": {
+        "module": "Cost of Delay",
+        "strategy": "Bottom-Line-Argument mit konkretem Verlust pro Monat aufzeigen und Parallelitaet anbieten",
+        "sample_response": "Bottom Line: Jeder Monat Verzoegerung kostet Sie bei 80 Mitarbeitern rund 1.725 Euro an versteckten Kosten - Schwund, Fehlbestellungen, Verwaltungsaufwand. In drei Monaten sind das ueber 5.000 Euro. Mein Vorschlag: Wir machen die Vorbereitung jetzt in 20 Minuten, den Start legen wir nach Ihrem Grossprojekt. So verlieren Sie kein Geld und keinen Tag.",
+        "key_techniques": ["Cost of Delay quantifizieren", "Parallelitaets-Angebot", "Zeitinvestment minimieren"]
+      },
+      "wrong_responses": [
+        {"text": "Kein Problem, ich rufe dann in drei Monaten nochmal an.", "why_wrong": "Akzeptiert den Aufschub ohne Gegenwert. Verliert den Momentum und die Chance, Dringlichkeit aufzubauen."},
+        {"text": "Aber es dauert wirklich nur kurz, ich verspreche es!", "why_wrong": "Betteln wirkt bei D-Typen kontraproduktiv. Keine Substanz, kein Business-Argument."},
+        {"text": "Gerade weil Sie so beschaeftigt sind, brauchen Sie doch eine bessere Loesung!", "why_wrong": "Zu allgemein, kein konkreter Mehrwert genannt. D-Typen brauchen Zahlen, keine vagen Versprechen."}
+      ],
+      "success_signals": ["Kunde setzt sich wieder hin", "Fragt nach konkreten Zahlen", "Sagt 'Okay, 20 Minuten'"],
+      "fail_signals": ["Kunde steht auf und geht", "Sagt 'Schicken Sie mir was per Mail'", "Wird ungehalten"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Geschaeftsfuehrer eines Tiefbauunternehmens mit 150 Mitarbeitern. Hat gerade eine neue Niederlassung eroeffnet und fuehlt sich von Anbietern ueberlaufen. Der aktuelle Workwear-Vertrag laeuft noch 8 Monate.",
+      "customer_says": "Wir haben gerade eine neue Niederlassung aufgemacht, da habe ich andere Prioritaeten. Ausserdem laeuft unser Vertrag noch. Kommen Sie wieder, wenn der auslaeuft.",
+      "customer_behavior": ["Verschraenkte Arme", "Spricht schnell und bestimmt", "Nennt gezielt den laufenden Vertrag als Barriere", "Prueft nebenbei sein Handy"],
+      "hidden_psychology": "Der Kunde nutzt den laufenden Vertrag als Schutzschild. Die neue Niederlassung ist tatsaechlich eine Chance, weil dort noch keine Prozesse etabliert sind. Er will Kontrolle behalten.",
+      "correct_approach": {
+        "module": "Parallelitaet + Boomerang",
+        "strategy": "Die neue Niederlassung als idealen Startpunkt positionieren - gerade WEIL dort noch nichts festgelegt ist",
+        "sample_response": "Resultat: Ihre neue Niederlassung ist genau der richtige Einstieg. Dort haben Sie noch keine eingefahrenen Prozesse - wir koennen von Tag eins sauber aufsetzen. Parallel dazu analysieren wir Ihre bestehenden Standorte, und wenn Ihr Vertrag auslaeuft, haben Sie bereits belastbare Vergleichszahlen. Bei 150 Mitarbeitern reden wir ueber 25.875 Euro Einsparpotenzial pro Jahr. Die Frage ist: Wollen Sie diese Zahlen haben, BEVOR Ihr Vertrag auslaeuft - oder erst danach anfangen zu suchen?",
+        "key_techniques": ["Boomerang-Technik", "Neue Niederlassung als Pilotprojekt", "Vertragslaufzeit als Vorbereitungszeit nutzen", "Alternative-Close"]
+      },
+      "wrong_responses": [
+        {"text": "Wir koennen auch die neue Niederlassung mitbetreuen, das waere doch praktisch.", "why_wrong": "Zu weich, kein konkreter Vorteil. D-Typ braucht messbare Ergebnisse, nicht 'praktisch'."},
+        {"text": "Sind Sie denn zufrieden mit Ihrem aktuellen Anbieter?", "why_wrong": "Oeffentliche Kritik am bestehenden Partner fordert D-Typen heraus, ihre Entscheidung zu verteidigen."},
+        {"text": "In 8 Monaten ist es zu spaet fuer eine saubere Umstellung.", "why_wrong": "Drohung ohne Substanz. D-Typen reagieren auf Druck mit Gegendruck."}
+      ],
+      "success_signals": ["Fragt nach dem Pilotprojekt-Konzept", "Will die Vergleichszahlen sehen", "Nennt einen konkreten Ansprechpartner fuer die neue Niederlassung"],
+      "fail_signals": ["Wiederholt 'Kommen Sie wieder'", "Beendet das Gespraech abrupt", "Verweist auf den Einkauf"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstand eines boersennotierten Baukonzerns mit 2.000 Mitarbeitern. Mehrere Stakeholder sind involviert. Der Vorstand hat den Termin nur aus Gefaelligkeit einem Aufsichtsratsmitglied gegenueber wahrgenommen. Er haelt Workwear-Management fuer operatives Kleinkram.",
+      "customer_says": "Ich habe diesen Termin nur als Gefaelligkeit angenommen. Ehrlich gesagt, Arbeitskleidung ist nicht auf meinem Radar. Wir haben gerade eine Digitalisierungsoffensive, ESG-Reporting und drei Uebernahmen parallel. Sprechen Sie mit meinem COO, irgendwann.",
+      "customer_behavior": ["Demonstrativ desinteressiert", "Signalisiert hierarchische Ueberlegenheit", "Delegiert sofort nach unten", "Schaut auf die Tuer"],
+      "hidden_psychology": "Der Vorstand sieht Workwear als C-Level-unwuerdig. Er muss verstehen, dass es um strategische Themen geht: ESG-Compliance, Risikominimierung, Digitalisierung der Supply Chain. Sein Ego braucht ein strategisches Narrativ.",
+      "correct_approach": {
+        "module": "Strategic Reframing + Cost of Delay",
+        "strategy": "Workwear-Management auf strategische Ebene heben - ESG, Digitalisierung, Risiko. Dann konkreten naechsten Schritt mit COO vorschlagen, aber mit Vorstands-Mandat",
+        "sample_response": "Verstehe. Dann direkt auf den Punkt: Bei 2.000 Mitarbeitern binden Sie aktuell geschaetzt 517.500 Euro pro Jahr in einem nicht-digitalisierten Prozess. Das betrifft Ihre Digitalisierungsoffensive direkt - und Ihr ESG-Reporting uebrigens auch, weil textile Lieferketten ab 2025 berichtspflichtig sind. Mein Vorschlag: Ich erarbeite mit Ihrem COO eine Analyse, die genau diese drei Punkte abdeckt - Digitalisierung, ESG-Compliance und Kostenreduktion. In vier Wochen liegt ein Executive Summary auf Ihrem Tisch. Wenn die Zahlen nicht ueberzeugen, war es ein Gespraech mit Ihrem COO. Wenn doch, haben Sie ein Problem weniger auf der Liste. Wen darf ich dort kontaktieren?",
+        "key_techniques": ["C-Level-Reframing", "ESG-Compliance als strategischer Hebel", "Risiko-Narrativ", "Delegation mit Mandat", "Executive Summary als naechster Schritt"]
+      },
+      "wrong_responses": [
+        {"text": "Vielleicht koennen wir ja trotzdem kurz sprechen, es geht auch um Digitalisierung.", "why_wrong": "Zu unterwuerfig. Das 'vielleicht' und 'trotzdem' signalisieren Unsicherheit. C-Level respektiert keine Bittsteller."},
+        {"text": "Arbeitskleidung ist wichtiger als Sie denken - Ihre Mitarbeiter brauchen das.", "why_wrong": "Belehrt den Vorstand. Operatives Argument auf strategischer Ebene. Voellig falsche Flughoehe."},
+        {"text": "Gut, dann spreche ich mit Ihrem COO. Haben Sie eine Kontaktdaten?", "why_wrong": "Akzeptiert die Degradierung ohne Gegenwert. Ohne Vorstands-Mandat wird der COO das Thema ignorieren."}
+      ],
+      "success_signals": ["Nickt bei ESG-Argument", "Greift zum Telefon um COO zu informieren", "Fragt nach der ESG-Relevanz", "Gibt direkten Kontakt zum COO"],
+      "fail_signals": ["Sagt 'Schicken Sie eine Mail an mein Sekretariat'", "Beendet Meeting vorzeitig", "Delegiert ohne eigenes Commitment"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Personalleiter eines Malerbetriebs mit 40 Mitarbeitern. Sehr gespraechig und freundlich, aber weicht konkreten Entscheidungen gerne aus. Erzaehlt lieber von seinem letzten Betriebsausflug.",
+      "customer_says": "Ach, das ist ja alles spannend, aber jetzt ist wirklich kein guter Moment. Wir haben gerade den Betriebsausflug hinter uns und naechste Woche kommt die Betriebsversammlung. Danach reden wir nochmal, ja?",
+      "customer_behavior": ["Laechelt viel", "Erzaehlt Anekdoten", "Nickt haeufig, ohne sich festzulegen", "Sucht persoenliche Verbindung"],
+      "hidden_psychology": "Der Kunde mag den Verkaeufer und will die Beziehung nicht gefaehrden. Er hat Angst vor einer falschen Entscheidung und versteckt das hinter seiner Freundlichkeit. Die Betriebsversammlung ist ein Vorwand.",
+      "correct_approach": {
+        "module": "Beziehung + Betriebsversammlung als Hebel",
+        "strategy": "Die Betriebsversammlung als perfekte Buehne positionieren und emotionale Vision aufbauen",
+        "sample_response": "Stell dir vor, du gehst in die Betriebsversammlung naechste Woche und kannst den Leuten sagen: 'Wir kuemmern uns um euch - neue Arbeitskleidung, die richtig passt und die ihr euch selbst aussuchen koennt.' Weisst du, was das fuer die Stimmung macht? Eure Maler-Teams werden begeistert sein! Und das Beste: Wir bereiten alles so vor, dass du in der Versammlung schon was Konkretes zeigen kannst. Was haeltst du davon - sollen wir das zusammen fuer naechste Woche fertig machen?",
+        "key_techniques": ["Vision-Technik", "Team-Begeisterung als Motivator", "Betriebsversammlung als natuerliche Deadline", "Gemeinsam-Formulierung"]
+      },
+      "wrong_responses": [
+        {"text": "Klar, melden Sie sich einfach nach der Betriebsversammlung.", "why_wrong": "I-Typen 'melden sich' nie von selbst. Der Kontakt versandet ohne konkreten Anker."},
+        {"text": "Die Zahlen sprechen aber eine klare Sprache - jeder Monat kostet Sie Geld.", "why_wrong": "Zu sachlich und konfrontativ fuer I-Typ. Zerstoert die Beziehungsebene."},
+        {"text": "Wir sollten das nicht aufschieben, die Konkurrenz schlaeft nicht.", "why_wrong": "Druckaufbau durch Wettbewerb verunsichert I-Typen und fuehrt zu Rueckzug."}
+      ],
+      "success_signals": ["Wird enthusiastisch bei der Vorstellung", "Fragt 'Meinst du, das klappt bis naechste Woche?'", "Erzaehlt von Mitarbeiter-Wuenschen"],
+      "fail_signals": ["Sagt 'Ja, mal schauen'", "Wechselt das Thema", "Wird vage bei Terminvorschlaegen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "HR-Direktorin eines Industrieunternehmens mit 200 Mitarbeitern. Netzwerkerin, kennt viele Leute in der Branche. Hat kuerzlich auf einer Messe mit einem Wettbewerber gesprochen und ist verunsichert. Verschiebt Entscheidungen gerne auf 'nach dem naechsten Event'.",
+      "customer_says": "Ich habe letzte Woche auf der BAU-Messe noch mit jemandem gesprochen, die hatten auch interessante Ansaetze. Ich will mir erst mal ein Gesamtbild machen. Lassen Sie uns nach der naechsten HR-Konferenz im Maerz nochmal telefonieren, da bekomme ich bestimmt noch mehr Input.",
+      "customer_behavior": ["Name-Dropping", "Vergleicht staendig", "Sucht Bestaetigung von aussen", "Ist begeisterungsfaehig, aber sprunghaft"],
+      "hidden_psychology": "Die HR-Direktorin hat FOMO (Fear of Missing Out) und will die beste Loesung, hat aber Angst, sich festzulegen. Sie sammelt Input, um die Entscheidung hinauszuzoegern. Die Messe und Konferenz sind Ausreden.",
+      "correct_approach": {
+        "module": "Social Proof + FOMO-Umkehr",
+        "strategy": "Andere Unternehmen als Referenz nutzen, FOMO umkehren - nicht 'was verpasse ich' sondern 'was verliere ich durch Warten'",
+        "sample_response": "Stell dir vor, du gehst im Maerz zur HR-Konferenz und kannst dort schon von deinen eigenen Erfahrungen berichten, statt nur zuzuhoeren. Die STRABAG und drei andere Bauunternehmen in eurer Groesse haben letztes Jahr umgestellt - die erzaehlen auf solchen Events bereits von 30% weniger Verwaltungsaufwand. Wenn du jetzt startest, bist du im Maerz die Expertin im Raum. Und mal unter uns: Jeder Monat, den du wartest, kostet euch bei 200 Mitarbeitern rund 4.300 Euro an versteckten Kosten. Sollen wir zusammen einen Quick-Check machen, damit du auf der Konferenz schon mit echten Zahlen glaenzen kannst?",
+        "key_techniques": ["Social Proof durch Branchenreferenzen", "FOMO-Umkehr", "Status-Argument", "Cost of Delay personalisiert", "Quick-Win anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Unser Angebot ist besser als das der Konkurrenz, das kann ich Ihnen beweisen.", "why_wrong": "Direkter Wettbewerbsangriff wirkt bei I-Typen unsympathisch und unkollegial."},
+        {"text": "Gerne, melden Sie sich nach der HR-Konferenz.", "why_wrong": "Kein Anker, kein Commitment. I-Typen brauchen einen emotionalen Grund, aktiv zu werden."},
+        {"text": "Wenn Sie zu lange warten, haben Sie am Ende gar keine Loesung.", "why_wrong": "Negative Drohung veraengstigt I-Typen statt sie zu motivieren."}
+      ],
+      "success_signals": ["Fragt nach den Referenzkunden", "Wird enthusiastisch bei 'Expertin im Raum'", "Will den Quick-Check machen"],
+      "fail_signals": ["Sammelt nur weitere Visitenkarten", "Sagt 'Ich hoer mich mal um'", "Nennt weitere Events als Zeitpunkt"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Inhaberin eines wachsenden Bauunternehmens mit 300 Mitarbeitern an 5 Standorten. Charismatisch, aber von allen Seiten beraten. Ihr CFO ist skeptisch, ihr Operations-Leiter will Veraenderung, und sie selbst ist emotional hin- und hergerissen. Hat bereits zweimal verschoben.",
+      "customer_says": "Ich finde das alles toll, wirklich! Aber mein CFO sagt, jetzt ist nicht der richtige Zeitpunkt, und der Operations-Leiter draengt mich gleichzeitig. Ich weiss gar nicht mehr, wem ich zuhoeren soll. Lassen Sie mich das intern erstmal sortieren, ja? Ich melde mich, versprochen!",
+      "customer_behavior": ["Emotional ueberfordert", "Sucht Harmonie zwischen Stakeholdern", "Verspricht Dinge, die sie nicht haelt", "Laechelt unsicher"],
+      "hidden_psychology": "Die Inhaberin hat Entscheidungsangst, verstaerkt durch widersprüchliche interne Meinungen. Sie braucht jemanden, der ihr einen sicheren Weg zeigt, der alle Stakeholder zufriedenstellt. Das zweimalige Verschieben zeigt ein Muster.",
+      "correct_approach": {
+        "module": "Stakeholder-Alignment + Sicherheitsnetz",
+        "strategy": "Sich als Moderator zwischen den Stakeholdern positionieren und einen Weg zeigen, der CFO UND Operations-Leiter zufriedenstellt",
+        "sample_response": "Ich verstehe das total - wenn verschiedene Stimmen verschiedene Dinge sagen, ist das anstrengend. Stell dir vor, wir loesen das fuer dich auf: Wir setzen uns zu dritt zusammen - du, dein CFO und dein Operations-Leiter. Ich bringe die Zahlen mit, die deinen CFO ueberzeugen: 25.875 Euro Einsparung pro Jahr bei eurer Groesse, mit einem ROI-Modell, das er pruefen kann. Und deinem Operations-Leiter zeige ich den konkreten Rollout-Plan, Standort fuer Standort, ohne sein Tagesgeschaeft zu stoeren. So bekommt jeder, was er braucht, und du hast endlich Klarheit statt noch eine Runde Diskussion. Wann passt ein gemeinsamer Termin diese Woche?",
+        "key_techniques": ["Moderator-Rolle einnehmen", "Stakeholder-spezifische Argumente vorbereiten", "Gemeinsamen Termin als Loesung positionieren", "Entscheidungslast von der Inhaberin nehmen", "Konkreter Terminvorschlag"]
+      },
+      "wrong_responses": [
+        {"text": "Ihr CFO hat Unrecht - die Zahlen sprechen klar fuer eine sofortige Umstellung.", "why_wrong": "Stellt sich gegen einen Stakeholder. I-Typen wollen Harmonie, nicht Konfrontation."},
+        {"text": "Sie haben ja schon zweimal verschoben. Irgendwann muessen Sie sich entscheiden.", "why_wrong": "Konfrontiert mit dem Aufschiebe-Muster. I-Typen reagieren auf Vorwuerfe mit noch mehr Vermeidung."},
+        {"text": "Soll ich Ihnen erstmal Unterlagen schicken, die Sie intern verteilen koennen?", "why_wrong": "Fuettert das Aufschiebe-Muster. Unterlagen werden weitergereicht, aber nie besprochen."}
+      ],
+      "success_signals": ["Sagt 'Das waere wirklich hilfreich!'", "Greift zum Kalender", "Nennt Verfuegbarkeit von CFO und Operations-Leiter", "Wirkt erleichtert"],
+      "fail_signals": ["Sagt 'Ich frage mal, ob die Zeit haben'", "Verschiebt auf 'naechste Woche, vielleicht'", "Will erstmal selbst mit dem Team sprechen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Lagerleiter eines Handwerksbetriebs mit 30 Mitarbeitern. Zustaendig fuer die Arbeitskleidung, aber nicht entscheidungsbefugt. Moechte nichts falsch machen und hat Angst vor Veraenderung.",
+      "customer_says": "Das ist sicher alles gut und schoen, aber jetzt ist wirklich kein guter Zeitpunkt. Wir haben uns gerade erst an das neue Lagersystem gewoehnt, und die Kollegen sind schon genervt von den ganzen Aenderungen. Vielleicht spaeter mal.",
+      "customer_behavior": ["Spricht leise und zoegerlich", "Verweist auf das Team", "Vermeidet direkten Blickkontakt", "Nickt hoeflich, aber unverbindlich"],
+      "hidden_psychology": "Der Lagerleiter hat Angst vor weiterer Veraenderung, weil die letzte Umstellung stressig war. Er will sein Team schuetzen und selbst nicht als Stoerfaktor wahrgenommen werden. Sein Hauptbeduernis ist Sicherheit und Stabilitaet.",
+      "correct_approach": {
+        "module": "Sanfte Ueberleitung + Teamschutz",
+        "strategy": "Verstaendnis zeigen, Schritt-fuer-Schritt-Ansatz betonen und die Entlastung des Teams in den Vordergrund stellen",
+        "sample_response": "Das verstehe ich sehr gut - nach einer Umstellung braucht das Team erstmal Ruhe. Gemeinsam koennen wir das so angehen, dass niemand ueberfordert wird. Schritt fuer Schritt: Zuerst schauen wir uns nur an, was bei euch aktuell wie laeuft - ganz ohne Veraenderung. Dann sehen wir zusammen, wo wir eurem Team sogar Arbeit abnehmen koennen, zum Beispiel bei der Bestellung und Ausgabe. Das Ziel ist ja, dass es fuer die Kollegen einfacher wird, nicht komplizierter. Darf ich Ihnen zeigen, wie das bei einem aehnlichen Betrieb gelaufen ist - ganz entspannt?",
+        "key_techniques": ["Empathie zeigen", "Schritt-fuer-Schritt-Formulierung", "Team-Entlastung betonen", "Referenz als Sicherheit", "Unverbindlicher erster Schritt"]
+      },
+      "wrong_responses": [
+        {"text": "Die Umstellung ist ganz einfach, das merken Ihre Leute kaum.", "why_wrong": "Bagatellisiert die Sorgen. S-Typen fuehlen sich nicht ernst genommen."},
+        {"text": "Gerade nach einer Umstellung sollten Sie die naechste angehen, solange alle im Aenderungsmodus sind.", "why_wrong": "Voellig kontraer zum Sicherheitsbeduerfnis. Mehr Veraenderung ist das Letzte, was ein S-Typ hoeren will."},
+        {"text": "Ihr Chef hat aber gesagt, wir sollen das zeitnah umsetzen.", "why_wrong": "Druckaufbau ueber Hierarchie veraengstigt S-Typen und zerstoert das Vertrauen."}
+      ],
+      "success_signals": ["Entspannt sich sichtbar", "Fragt nach dem Referenzbeispiel", "Sagt 'Wenn das wirklich so einfach ist...'"],
+      "fail_signals": ["Sagt 'Ich muss erstmal mit dem Chef reden'", "Wird noch zurueckhaltender", "Nickt nur und sagt nichts mehr"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Betriebsleiterin eines Industrieunternehmens mit 120 Mitarbeitern. Seit 15 Jahren im Unternehmen, kennt jeden Mitarbeiter persoenlich. Hat kuerzlich einen Mitarbeiter durch einen Arbeitsunfall verloren und ist seither besonders vorsichtig bei allen Entscheidungen.",
+      "customer_says": "Wissen Sie, nach dem, was bei uns passiert ist... jetzt ist kein guter Zeitpunkt fuer Veraenderungen. Die Leute brauchen Stabilitaet. Und ich muss sichergehen, dass jeder Schritt, den wir machen, auch wirklich sicher ist. Fuer mein Team.",
+      "customer_behavior": ["Stimme wird leiser bei Erwaehnung des Unfalls", "Haelt inne", "Sehr ernst und nachdenklich", "Haende gefaltet"],
+      "hidden_psychology": "Der Verlust hat ein Trauma hinterlassen. Jede Veraenderung wird unbewusst als potenzielles Risiko bewertet. Die Betriebsleiterin braucht absolute Sicherheit, dass eine Aenderung das Team SCHUETZT, nicht gefaehrdet. Sicherheit ist hier woertlich zu nehmen.",
+      "correct_approach": {
+        "module": "Sicherheitsargument + Behutsame Fuehrung",
+        "strategy": "Das Sicherheitsthema ernst nehmen und Workwear-Management als Beitrag zur Mitarbeitersicherheit positionieren - nicht als Veraenderung, sondern als Schutz",
+        "sample_response": "Das tut mir aufrichtig leid. Und ich verstehe, dass Sie Ihr Team schuetzen wollen - das ist genau das Richtige. Gemeinsam koennen wir dafuer sorgen, dass jeder Mitarbeiter genau die Schutzkleidung hat, die er braucht - geprueft, dokumentiert und nachvollziehbar. Schritt fuer Schritt, ohne Hektik. Wir haben bei aehnlichen Unternehmen die Sicherheitsdokumentation so aufgesetzt, dass bei jeder Pruefung lueckenlos nachgewiesen werden kann, wer wann welche PSA erhalten hat. Das schuetzt Ihr Team - und es schuetzt auch Sie. Darf ich Ihnen zeigen, wie das aussieht, ganz in Ruhe?",
+        "key_techniques": ["Echtes Mitgefuehl zeigen", "Sicherheit als Kernargument", "PSA-Dokumentation als Schutz positionieren", "Persoenlichen Schutz der Betriebsleiterin ansprechen", "Behutsames Tempo"]
+      },
+      "wrong_responses": [
+        {"text": "Gerade nach einem Unfall muessen Sie schnell handeln, bevor der naechste passiert.", "why_wrong": "Instrumentalisiert den Unfall als Druckmittel. Moralisch verwerflich und vertrauenszerstoerend."},
+        {"text": "Unsere Loesung haette den Unfall vielleicht verhindern koennen.", "why_wrong": "Impliziert Schuld der Betriebsleiterin. Absolut tabu und respektlos."},
+        {"text": "Ich verstehe. Lassen Sie sich Zeit, melden Sie sich wenn Sie bereit sind.", "why_wrong": "Laesst die Betriebsleiterin mit ihrer Last allein. Verpasst die Chance, echte Hilfe anzubieten."}
+      ],
+      "success_signals": ["Augen werden feucht, aber nickt", "Fragt nach der PSA-Dokumentation", "Sagt 'Das waere wichtig fuer uns'"],
+      "fail_signals": ["Schliesst sich emotional ab", "Sagt 'Das kann warten'", "Wird einsilbig"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Betriebsratsvorsitzender eines Konzern-Standorts mit 500 Mitarbeitern. Misstraut generell Management-Entscheidungen und externen Beratern. Sieht sich als Schutzpatron der Belegschaft. Die Geschaeftsfuehrung hat den Kontakt eingefaedelt, der Betriebsrat ist aber dagegen.",
+      "customer_says": "Die Geschaeftsfuehrung hat Sie hergeschickt, oder? Jetzt ist dafuer kein guter Zeitpunkt. Wir haben gerade Tarifverhandlungen, und jede Veraenderung, die von oben kommt, sehen meine Leute erstmal kritisch. Ich kann meiner Belegschaft nicht noch eine Aenderung zumuten, die sie nicht wollen.",
+      "customer_behavior": ["Arme verschraenkt", "Mustert den Verkaeufer misstrauisch", "Spricht langsam und bedacht", "Betont seine Rolle als Vertreter der Belegschaft"],
+      "hidden_psychology": "Der Betriebsratsvorsitzende fuehlt sich uebergangen, weil die Geschaeftsfuehrung den Kontakt ohne sein Wissen initiiert hat. Sein Widerstand ist primaer politisch - er will zeigen, dass ohne den Betriebsrat nichts laeuft. Inhaltlich koennte Workwear-Verbesserung sogar sein Thema sein.",
+      "correct_approach": {
+        "module": "Betriebsrat-Einbindung + Umkehr der Rollenverteilung",
+        "strategy": "Den Betriebsrat nicht als Hindernis, sondern als Treiber positionieren. Die Verbesserung der Arbeitskleidung als SEINE Initiative reframen",
+        "sample_response": "Nein, ich bin nicht hier, weil die Geschaeftsfuehrung mich geschickt hat. Ich bin hier, weil bessere Arbeitskleidung ein Arbeitnehmer-Thema ist - und damit Ihr Thema. Gemeinsam koennten wir das so aufsetzen, dass Ihre Belegschaft sich die Kleidung selbst aussuchen kann, in einem Budget-Rahmen, den Sie mitbestimmen. Schritt fuer Schritt und mit voller Mitbestimmung. Bei anderen Standorten mit Betriebsrat haben wir eine Pilotgruppe aus Mitarbeitern gebildet, die den Prozess mitgestaltet hat. Das kam aus dem Betriebsrat - nicht von der Geschaeftsfuehrung. Stellen Sie sich vor, Sie gehen in die naechste Betriebsversammlung und praesentieren DAS als Ihre Initiative. Sollen wir uns anschauen, wie das funktioniert hat?",
+        "key_techniques": ["Reframing als Arbeitnehmer-Initiative", "Mitbestimmung betonen", "Pilotgruppe mit BR-Beteiligung", "Status des BR-Vorsitzenden staerken", "Referenz mit BR-Erfolg"]
+      },
+      "wrong_responses": [
+        {"text": "Die Geschaeftsfuehrung steht aber voll dahinter, das ist beschlossene Sache.", "why_wrong": "Bestaetigt den Verdacht der Top-Down-Entscheidung. Provoziert sofortigen Widerstand."},
+        {"text": "Wir koennen den Betriebsrat natuerlich einbinden, wenn Sie das wuenschen.", "why_wrong": "'Wenn Sie das wuenschen' klingt wie ein Zugestaendnis, nicht wie ein Grundrecht. Betriebsrat-Beteiligung ist Pflicht, nicht Gefaelligkeit."},
+        {"text": "Nach den Tarifverhandlungen ist dann ein besserer Zeitpunkt, klar.", "why_wrong": "Akzeptiert den politischen Aufschub. Nach den Tarifverhandlungen wird es eine neue Ausrede geben."}
+      ],
+      "success_signals": ["Entschraenkt die Arme", "Fragt nach dem Pilotgruppen-Modell", "Sagt 'Das waere tatsaechlich ein Thema fuer uns'", "Wird konkreter in seinen Fragen"],
+      "fail_signals": ["Sagt 'Das muss durch den Betriebsrat'", "Verweist auf die Tarifverhandlungen", "Droht mit Blockade"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Controller eines mittelstaendischen Bauunternehmens mit 60 Mitarbeitern. Hat alle Zahlen im Kopf und bewertet jedes Gespraech nach Kosten-Nutzen. Aktuell im Quartalsabschluss.",
+      "customer_says": "Wir sind mitten im Quartalsabschluss. Ich habe fuer sowas jetzt keine Kapazitaet. Schicken Sie mir Unterlagen, ich schaue mir das an, wenn ich Zeit habe.",
+      "customer_behavior": ["Blickt staendig auf seinen Monitor", "Tippt nebenbei", "Antwortet praezise und kurz", "Kein Small Talk"],
+      "hidden_psychology": "Der Controller hat tatsaechlich wenig Zeit, aber 'Unterlagen schicken' ist sein Standardabwimmel-Mechanismus. Er wird die Unterlagen nie lesen, es sei denn, eine Zahl springt ihm sofort ins Auge.",
+      "correct_approach": {
+        "module": "Zahlen-Trigger + Minimal-Zeitinvestment",
+        "strategy": "Eine einzige, ueberraschende Zahl platzieren und einen Mini-Aufwand anbieten, der in seinen Arbeitsablauf passt",
+        "sample_response": "Die Daten zeigen: Bei 60 Mitarbeitern liegen Ihre versteckten Kosten fuer Arbeitskleidung bei circa 12.900 Euro pro Jahr - Schwund, Fehlbestellungen, manuelle Verwaltung. Das sind Kosten, die in keinem Quartalsabschluss auftauchen, aber trotzdem anfallen. Mein Vorschlag: Ich schicke Ihnen keine Hochglanzbroschuere, sondern eine einseitige Kostenanalyse mit genau drei Kennzahlen, die Sie in zwei Minuten pruefen koennen. Wenn die Zahlen stimmen, sprechen wir nach dem Quartalsabschluss 30 Minuten. Wenn nicht, haben Sie zwei Minuten investiert. Fair?",
+        "key_techniques": ["Versteckte Kosten quantifizieren", "Eine-Seite-Analyse statt Broschuere", "Zeitinvestment minimieren", "Fairness-Close", "Spricht seine Sprache: Kennzahlen"]
+      },
+      "wrong_responses": [
+        {"text": "Die Unterlagen erklaeren alles, nehmen Sie sich die Zeit.", "why_wrong": "G-Typen wollen keine umfangreichen Unterlagen durcharbeiten. Zu unspezifisch und zeitraubend."},
+        {"text": "Es geht um eine grosse Verbesserung fuer Ihr Unternehmen!", "why_wrong": "Zu emotional und vage. G-Typen reagieren auf Zahlen, nicht auf Begeisterung."},
+        {"text": "Der Quartalsabschluss ist doch bald durch, oder?", "why_wrong": "Bagatellisiert seine aktuelle Arbeitslast. Wirkt respektlos gegenueber seiner Arbeitsweise."}
+      ],
+      "success_signals": ["Hoert auf zu tippen", "Fragt 'Wie kommen Sie auf die 12.900?'", "Sagt 'Schicken Sie mir die Analyse'"],
+      "fail_signals": ["Sagt 'Ja, schicken Sie mal'", "Tippt weiter", "Antwortet einsilbig mit 'Mhm'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Technischer Leiter eines Industriebetriebs mit 180 Mitarbeitern. Ingenieur, denkt in Prozessen und Systemen. Hat gerade ein neues ERP-System eingefuehrt und will keine weiteren Systemaenderungen.",
+      "customer_says": "Wir haben gerade unser ERP-System umgestellt, das hat ein Jahr gedauert und 200.000 Euro gekostet. Ich fuehre jetzt kein weiteres System ein. Der Zeitpunkt ist falsch, und die Systemlandschaft ist gerade erst stabil.",
+      "customer_behavior": ["Zeigt auf seinen Monitor mit dem neuen ERP", "Argumentiert strukturiert", "Hat Fakten parat", "Lehnt sich zurueck und wartet auf Gegenargumente"],
+      "hidden_psychology": "Der technische Leiter hat ERP-Trauma. Die letzte Einfuehrung war schmerzhaft und er will kein zweites Projekt dieser Art. Er unterscheidet nicht zwischen einer ERP-Einfuehrung und einer SaaS-Loesung. Integration ist sein groesstes Angstthema.",
+      "correct_approach": {
+        "module": "Systemintegration + Prozessoptimierung",
+        "strategy": "Klar differenzieren zwischen ERP-Projekt und schlanker Integration. Das neue ERP als Enabler positionieren, nicht als Konfliktpunkt",
+        "sample_response": "Die Daten zeigen: Eine Workwear-Management-Loesung ist kein zweites ERP-Projekt. Wir reden ueber eine Standard-Schnittstelle, die sich in Ihr bestehendes System einhaengt - vergleichbar mit einem Plugin, nicht mit einer Neuinstallation. Bei einem Industriebetrieb mit SAP-Umstellung haben wir die Integration in 3 Tagen umgesetzt, nicht in 12 Monaten. Konkreter Vergleich: Ihr ERP-Projekt - 200.000 Euro, 12 Monate, 50 Prozessaenderungen. Unsere Integration - unter 5.000 Euro Setup, 3 Tage, null Prozessaenderungen in Ihrem ERP. Darf ich Ihnen die technische Architektur zeigen? Eine Seite, ein Diagramm.",
+        "key_techniques": ["Klare Differenzierung ERP vs. Integration", "Technische Vergleichszahlen", "Architektur-Diagramm als Beweis", "Ingenieur-Sprache", "Minimalinvasive Positionierung"]
+      },
+      "wrong_responses": [
+        {"text": "Unsere Loesung laesst sich in jedes ERP integrieren, kein Problem.", "why_wrong": "Zu allgemein. G-Typen misstrauen pauschalen Integrationsversprechen nach leidvoller Erfahrung."},
+        {"text": "Sie koennen unsere Loesung auch ohne ERP-Integration nutzen.", "why_wrong": "Fuer einen Prozessdenker ist eine nicht-integrierte Loesung ein Rueckschritt, keine Loesung."},
+        {"text": "Das ERP-Projekt ist doch durch, jetzt koennen Sie sich neuen Themen widmen.", "why_wrong": "Ignoriert das Trauma. Fuer den Techniker ist die Stabilisierung noch nicht abgeschlossen."}
+      ],
+      "success_signals": ["Fragt nach dem Architektur-Diagramm", "Will die Schnittstellen-Spezifikation sehen", "Sagt '3 Tage? Wie genau?'"],
+      "fail_signals": ["Sagt 'Trotzdem nicht jetzt'", "Verweist auf den IT-Leiter", "Fordert ein Pflichtenheft an"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P043_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Kaufmaennischer Leiter eines internationalen Baukonzerns mit 800 Mitarbeitern in DACH. Verantwortet ein Budget von 50 Mio Euro und hat ein Procurement-Team von 8 Personen. Jede Beschaffungsentscheidung ueber 10.000 Euro geht durch einen formalen Prozess. Hat aktuell einen Beschaffungsstopp verhaengt.",
+      "customer_says": "Wir haben aktuell einen generellen Beschaffungsstopp, ausser fuer geschaeftskritische Investitionen. Arbeitskleidung faellt da nicht drunter. Unser Procurement-Prozess erfordert ausserdem eine formale Ausschreibung ab 10.000 Euro. Jetzt ist weder der Zeitpunkt noch der Prozess dafuer gegeben. Kommen Sie im Q3 wieder, dann planen wir das Budget fuer naechstes Jahr.",
+      "customer_behavior": ["Spricht in Prozessen und Regularien", "Hat ein Organigramm an der Wand", "Verweist auf formale Ablaeufe", "Sehr sachlich und distanziert"],
+      "hidden_psychology": "Der kaufmaennische Leiter versteckt sich hinter Prozessen. Der Beschaffungsstopp ist real, aber es gibt immer Ausnahmen fuer geschaeftskritische Themen. Er muss verstehen, dass Workwear-Management unter Compliance und Risikominimierung faellt - und damit geschaeftskritisch ist.",
+      "correct_approach": {
+        "module": "Compliance-Risiko + Prozess-Konformitaet",
+        "strategy": "Workwear als geschaeftskritisch qualifizieren (PSA-Compliance, Haftungsrisiko) und den formalen Prozess als Vorteil nutzen, nicht als Hindernis",
+        "sample_response": "Die Daten zeigen: PSA-Versorgung ist keine Beschaffung - es ist Compliance. Paragraph 618 BGB, DGUV Vorschrift 1: Der Arbeitgeber haftet persoenlich fuer die korrekte Bereitstellung und Dokumentation von Schutzausruestung. Bei 800 Mitarbeitern ohne lueckenlose PSA-Dokumentation reden wir ueber ein Haftungsrisiko im sechsstelligen Bereich. Das qualifiziert unter 'geschaeftskritisch', unabhaengig vom Beschaffungsstopp. Zum Prozess: Eine formale Ausschreibung koennen wir parallel vorbereiten. Ich liefere Ihrem Procurement-Team ein Lastenheft nach Ihrem Standard, das die Ausschreibung in Q3 beschleunigt. So nutzen Sie die jetzige Zeit produktiv und sind in Q3 entscheidungsreif. Soll ich das Lastenheft mit Ihrer Procurement-Leiterin abstimmen?",
+        "key_techniques": ["Compliance-Argument fuer Geschaeftskritikalitaet", "Rechtliche Grundlagen zitieren", "Haftungsrisiko quantifizieren", "Formalen Prozess als Vorteil nutzen", "Procurement als Partner einbinden"]
+      },
+      "wrong_responses": [
+        {"text": "Arbeitskleidung ist unter 10.000 Euro machbar, das geht am Procurement vorbei.", "why_wrong": "Suggeriert Prozessumgehung. Fuer einen G-Typ ist das ein sofortiges Ausschlusskriterium."},
+        {"text": "Der Beschaffungsstopp ist nachvollziehbar. Wir kommen in Q3 wieder.", "why_wrong": "Akzeptiert die Einordnung als nicht-geschaeftskritisch. Verpasst die Compliance-Argumentation."},
+        {"text": "Vielleicht koennen wir eine Ausnahme beantragen?", "why_wrong": "Zu vage und unsicher. G-Typen wollen keine 'vielleicht'-Loesungen, sondern klare Prozesse."}
+      ],
+      "success_signals": ["Fragt nach dem Paragraphen", "Prueft die Compliance-Einordnung", "Nennt seine Procurement-Leiterin namentlich", "Will das Lastenheft-Format sehen"],
+      "fail_signals": ["Sagt 'Trotzdem Q3'", "Verweist auf die Rechtsabteilung ohne Aktion", "Fordert ein schriftliches Angebot an die Zentrale"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

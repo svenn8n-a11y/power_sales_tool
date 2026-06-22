@@ -1,0 +1,296 @@
+{
+  "objection_id": "P102",
+  "objection_text": "Kennen Sie/Ihr Unternehmen nicht.",
+  "category": "Vertrauen & Risiko",
+  "category_id": 7,
+  "scenarios": [
+    {
+      "id": "P102_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein Bauleiter eines mittelstaendischen Bauunternehmens mit 80 Mitarbeitern erhaelt einen Kaltakquise-Anruf. Er ist direkt und hat wenig Zeit.",
+      "customer_says": "Nie von Ihnen gehoert. Wir arbeiten seit Jahren mit unserem Lieferanten. Warum sollte ich meine Zeit mit einem Unbekannten verschwenden?",
+      "customer_behavior": ["Kurze, abweisende Saetze", "Schaut auf die Uhr", "Will das Gespraech schnell beenden", "Fordert sofortige Ergebnisse"],
+      "hidden_psychology": "Als D-Typ respektiert er Staerke und Ergebnisse. Er will wissen, ob sich die Investition seiner Zeit lohnt. Hinter der Abweisung steckt die Frage: Bringt mir das einen Vorteil?",
+      "correct_approach": {
+        "module": "Vertrauensaufbau durch Ergebnisse",
+        "strategy": "Direkt mit messbaren Ergebnissen fuehren, keine langen Vorstellungen. Referenzkunden aus der Baubranche nennen, ROI-Zahlen liefern.",
+        "sample_response": "Verstehe ich. Kurz und knapp: Wir managen die Arbeitskleidung fuer ueber 3.000 Unternehmen in der Baubranche. Unser letzter Kunde Ihrer Groesse spart 25.000 Euro jaehrlich und hat null Ausfallzeiten wegen fehlender PSA. Darf ich Ihnen in 3 Minuten zeigen, wie das funktioniert?",
+        "key_techniques": ["Ergebnis-Fuehrung", "Zeitlimit setzen", "Branchenreferenz", "ROI-Quantifizierung"]
+      },
+      "wrong_responses": [
+        {"text": "Lassen Sie mich Ihnen erstmal unser Unternehmen vorstellen. Wir sind ein Familienunternehmen mit ueber 100 Jahren Geschichte...", "why_wrong": "D-Typen hassen lange Vorstellungen. Sie wollen Ergebnisse, keine Geschichte."},
+        {"text": "Das hoere ich oefter. Aber wenn Sie uns mal eine Chance geben wuerden...", "why_wrong": "Betteln um eine Chance zeigt Schwaeche. D-Typen respektieren nur Staerke und klare Wertversprechen."},
+        {"text": "Vielleicht kennen Sie ja unseren Wettbewerber XY? Wir sind aehnlich, nur besser.", "why_wrong": "Sich ueber den Wettbewerb zu definieren positioniert uns als Follower, nicht als Leader."}
+      ],
+      "success_signals": ["Kunde fragt nach konkreten Zahlen", "Kunde gibt mehr als 30 Sekunden Zeit", "Kunde erwaehnt eigene Probleme mit aktueller Loesung"],
+      "fail_signals": ["Kunde legt auf", "Kunde verweist an Assistenz", "Kunde sagt explizit kein Interesse"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Der Geschaeftsfuehrer eines Industrieunternehmens mit 200 Mitarbeitern wurde von einem Branchenkollegen auf Ihr Unternehmen angesprochen, ist aber skeptisch. Er hat bereits schlechte Erfahrungen mit Anbieterwechseln gemacht.",
+      "customer_says": "Mein Kollege hat Sie erwaehnt, aber ehrlich gesagt: Ich kenne Ihr Unternehmen nicht und wir haben schon zweimal den Anbieter gewechselt. Jedes Mal ein Desaster. Ueberzeugen Sie mich in einer Minute.",
+      "customer_behavior": ["Verschraenkte Arme", "Pruefender Blick", "Stellt Fangfragen", "Testet Kompetenz des Vertrieblers"],
+      "hidden_psychology": "Der D-Typ wurde schon enttaeuscht und schuetzt sich durch aggressive Abwehr. Er sucht jemanden, der ihm auf Augenhoehe begegnet und Verantwortung uebernimmt.",
+      "correct_approach": {
+        "module": "Vertrauensaufbau durch Garantien",
+        "strategy": "Die schlechten Erfahrungen anerkennen, konkrete Garantien bieten, Verantwortung uebernehmen. Den Referenzkunden als Bruecke nutzen.",
+        "sample_response": "Zwei gescheiterte Wechsel - das kostet Nerven und Geld. Genau deshalb bieten wir eine 90-Tage-Testphase mit voller Ruecktrittsgarantie. Ihr Kollege Herr Mueller hat uns genau aus diesem Grund gewaehlt. Nach 6 Monaten hat er seine Verwaltungskosten um 40% gesenkt. Ich schlage vor: Ein 30-minuetiges Gespraech, in dem ich Ihnen zeige, wie wir die Umstellung risikofrei gestalten. Wenn Sie nicht ueberzeugt sind, war es ein kurzes Meeting.",
+        "key_techniques": ["Schmerz anerkennen", "Garantie-Angebot", "Referenz-Bruecke", "Risiko-Umkehr"]
+      },
+      "wrong_responses": [
+        {"text": "Das wird bei uns anders laufen, versprochen. Wir sind viel besser als die anderen.", "why_wrong": "Leere Versprechen ohne Substanz. D-Typen brauchen Fakten und Garantien, keine Floskeln."},
+        {"text": "Verstehe ich. Vielleicht sollten wir erstmal klein anfangen und schauen, wie es laeuft?", "why_wrong": "Zu zaghaft fuer einen D-Typ. Er will klare Zusagen und Verantwortungsuebernahme."},
+        {"text": "Ihre schlechten Erfahrungen haben nichts mit uns zu tun. Wir sind ein ganz anderes Unternehmen.", "why_wrong": "Abwertung seiner Erfahrung. Das ignoriert seine berechtigten Bedenken und wirkt arrogant."}
+      ],
+      "success_signals": ["Kunde fragt nach Details der Garantie", "Kunde erwaehnt spezifische Probleme", "Kunde bittet um Referenzkontakt"],
+      "fail_signals": ["Kunde bleibt bei Eine Minute", "Kunde wird aggressiver", "Kunde bricht Gespraech ab"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstandsmitglied eines Konzerns mit 2.000 Mitarbeitern. Hat gerade einen Rahmenvertrag mit einem grossen Wettbewerber verlaengert. Ihr Unternehmen ist ihm voellig unbekannt. Ein interner Champion hat das Meeting arrangiert.",
+      "customer_says": "Ich habe 15 Minuten. Wir haben gerade unseren Vertrag mit MarktfuehrerXY verlaengert. Unser interner Einkauf hat Sie ins Spiel gebracht, aber ich sehe ehrlich gesagt keinen Grund, ein Unternehmen zu evaluieren, das ich nicht kenne. Ueberzeugen Sie mich, warum ich meinen Vorstand mit einem No-Name beschaeftigen sollte.",
+      "customer_behavior": ["Lehnt sich zurueck", "Schaut bewusst gelangweilt", "Prueft parallel E-Mails", "Erwartet C-Level-Kommunikation"],
+      "hidden_psychology": "Als D-Typ im Vorstand geht es ihm um Kontrolle und Reputation. Er will sicher sein, dass er keine Fehlentscheidung trifft, die auf ihn zurueckfaellt. Der interne Champion gibt eine Oeffnung.",
+      "correct_approach": {
+        "module": "C-Level Vertrauensaufbau",
+        "strategy": "Auf Augenhoehe kommunizieren. Den internen Champion als strategische Ressource nutzen. Wettbewerbsluecken adressieren, ohne den Wettbewerber schlecht zu machen. Exklusivitaet und strategischen Vorteil betonen.",
+        "sample_response": "Herr Vorstand, Ihr Einkauf hat uns ins Spiel gebracht, weil er eine Luecke in Ihrer aktuellen Loesung identifiziert hat - naemlich die dezentrale Verwaltung Ihrer 2.000 Mitarbeiter ueber 12 Standorte. MarktfuehrerXY deckt die Basisversorgung ab. Wir loesen das Problem, das die nicht loesen: volldigitale Bestandsoptimierung mit durchschnittlich 31% Kostensenkung. Drei DAX-Unternehmen in der Industriebranche nutzen unser System bereits. Ich schlage vor: Lassen Sie Ihren Einkauf eine 4-Wochen-Pilotierung an einem Standort machen. Kein Risiko fuer Ihren Vorstand, aber ein konkreter Business Case auf dem Tisch.",
+        "key_techniques": ["C-Level-Sprache", "Interner Champion als Hebel", "Wettbewerbs-Koexistenz", "Pilot-Strategie", "Risiko-Minimierung"]
+      },
+      "wrong_responses": [
+        {"text": "Wir sind zwar kleiner als MarktfuehrerXY, aber dafuer viel persoenlicher und flexibler.", "why_wrong": "Im C-Level-Kontext wirkt 'klein aber fein' wie eine Entschuldigung. Er braucht strategische Argumente."},
+        {"text": "Ihr Einkauf hat bestimmt gute Gruende, uns vorzuschlagen. Vielleicht sollten Sie mal mit ihm sprechen.", "why_wrong": "Verantwortung abwaelzen auf den Einkauf untergreabt die eigene Autoritaet und nervt den D-Typ."},
+        {"text": "Lassen Sie mich Ihnen unsere 100-jaehrige Firmengeschichte erzaehlen, dann verstehen Sie unseren Wert.", "why_wrong": "15 Minuten mit Geschichte verschwenden ist der schnellste Weg, einen D-Typ-Vorstand zu verlieren."}
+      ],
+      "success_signals": ["Kunde legt Handy weg", "Kunde fragt nach den DAX-Referenzen", "Kunde involviert weitere Entscheider", "Kunde gibt mehr als 15 Minuten"],
+      "fail_signals": ["Kunde beendet Meeting vorzeitig", "Kunde verweist nur an Einkauf ohne Mandat", "Kunde sagt ab ohne Folgetermin"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein Personalleiter eines Handwerksbetriebs mit 50 Mitarbeitern trifft Sie auf einer regionalen Baumesse. Er ist offen und gespraechig, kennt Ihr Unternehmen aber nicht.",
+      "customer_says": "Oh, von Ihnen habe ich noch nie gehoert! Wir machen unsere Arbeitskleidung eigentlich immer ueber unseren lokalen Haendler. Der kennt uns schon ewig. Aber erzaehlen Sie mal, was machen Sie so?",
+      "customer_behavior": ["Offene Koerpersprache", "Laechelt freundlich", "Stellt viele Fragen", "Erwaehnt persoenliche Beziehung zum aktuellen Lieferanten"],
+      "hidden_psychology": "Der I-Typ ist beziehungsorientiert. Er hat eine emotionale Bindung an seinen Haendler und braucht das Gefuehl, dass ein Wechsel keine Beziehung zerstoert, sondern eine neue, bessere schafft.",
+      "correct_approach": {
+        "module": "Beziehungsbasierter Vertrauensaufbau",
+        "strategy": "Persoenliche Verbindung aufbauen, Storytelling nutzen, die Beziehung zum lokalen Haendler wertschaetzen und zeigen, wie Ihr Angebot diese ergaenzt.",
+        "sample_response": "Wie schoen, dass Sie einen so guten Draht zu Ihrem Haendler haben - das zeigt, dass Ihnen Ihre Leute wichtig sind! Wir sind uebrigens auch ein Familienunternehmen, seit ueber 100 Jahren. Viele unserer Kunden in der Baubranche haben uns genau so kennengelernt wie Sie gerade - auf einer Messe. Was die besonders schaetzen: Ihre Mitarbeiter koennen sich ihre Kleidung selbst aussuchen, wie in einem Online-Shop, und Sie behalten trotzdem die volle Kontrolle ueber Budgets. Soll ich Ihnen mal zeigen, wie das aussieht? Dauert nur 5 Minuten.",
+        "key_techniques": ["Wertschaetzung bestehender Beziehung", "Familienunternehmen-Bruecke", "Storytelling", "Erlebnis-Orientierung"]
+      },
+      "wrong_responses": [
+        {"text": "Ihr lokaler Haendler kann Ihnen nicht das bieten, was wir koennen. Wir sind viel professioneller.", "why_wrong": "Den bestehenden Haendler abzuwerten verletzt die emotionale Bindung des I-Typs und erzeugt Widerstand."},
+        {"text": "Hier sind unsere Kennzahlen: 3.000 Kunden, 25.000 Euro Ersparnis, 40% weniger Verwaltung.", "why_wrong": "Reiner Zahlen-Pitch verfehlt den I-Typ komplett. Er braucht Emotionen und Beziehung, nicht Daten."},
+        {"text": "Wir sind Marktfuehrer in der Region. Sie sollten uns eigentlich kennen.", "why_wrong": "Klingt ueberheblich und gibt dem I-Typ das Gefuehl, uninformiert zu sein."}
+      ],
+      "success_signals": ["Kunde erzaehlt von seinen Mitarbeitern", "Kunde fragt nach persoenlichen Erfahrungen anderer Kunden", "Kunde tauscht Kontaktdaten"],
+      "fail_signals": ["Kunde beendet Gespraech hoeflich aber ohne Interesse", "Kunde verweist staendig auf lokalen Haendler", "Keine Kontaktdaten getauscht"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Eine HR-Managerin eines Baukonzerns mit 300 Mitarbeitern wurde von einer Kollegin empfohlen. Sie ist enthusiastisch aber gleichzeitig unsicher, weil sie die Entscheidung vor ihrem Chef rechtfertigen muss.",
+      "customer_says": "Meine Kollegin Maria hat so von Ihnen geschwaermt! Aber ich kenne Sie ja gar nicht und mein Chef ist da sehr kritisch. Der fragt sofort: Wer sind die ueberhaupt? Koennen Sie mir helfen, das gut zu verkaufen?",
+      "customer_behavior": ["Begeistert aber nervoes", "Sucht Bestaetigung", "Erwaehnt haeufig den Chef", "Will es allen recht machen"],
+      "hidden_psychology": "Der I-Typ will begeistern und gemocht werden. Sie braucht Material, um als Heldin dazustehen, die eine tolle Loesung gefunden hat. Die Angst vor Ablehnung durch den Chef ist der Hauptblocker.",
+      "correct_approach": {
+        "module": "Empfehlungs-Vertrauenstransfer",
+        "strategy": "Die Begeisterung verstaerken, konkretes Material fuer den Chef liefern, die HR-Managerin als interne Championin aufbauen und ihr Sicherheit geben.",
+        "sample_response": "Maria ist eine tolle Kundin - und dass sie uns empfiehlt, freut mich riesig! Ich verstehe, dass Ihr Chef Fakten braucht. Was halten Sie davon: Ich stelle Ihnen eine kurze Praesentation zusammen, die genau die Fragen beantwortet, die Ihr Chef stellen wird - inklusive Referenzen aus der Baubranche und einer konkreten ROI-Berechnung fuer Ihr Unternehmen. Damit gehen Sie super vorbereitet ins Gespraech. Maria hat uebrigens angeboten, dass Ihr Chef sie gerne anrufen kann. Sollen wir die Praesentation gemeinsam durchgehen?",
+        "key_techniques": ["Empfehlungs-Verstaerkung", "Championin-Aufbau", "Material-Support", "Gemeinsames Arbeiten"]
+      },
+      "wrong_responses": [
+        {"text": "Ihr Chef wird schon sehen, dass wir gut sind, wenn er unsere Zahlen sieht.", "why_wrong": "Laesst die HR-Managerin allein mit der Aufgabe. I-Typen brauchen Unterstuetzung und Zusammenarbeit."},
+        {"text": "Wenn Ihr Chef kritisch ist, sollten wir vielleicht direkt mit ihm sprechen.", "why_wrong": "Uebergeht die HR-Managerin und nimmt ihr die Moeglichkeit, als Heldin dazustehen."},
+        {"text": "Wir sind seit 100 Jahren am Markt. Das sollte Ihrem Chef reichen.", "why_wrong": "Zu abweisend gegenueber den berechtigten Bedenken. I-Typen brauchen emotionale Sicherheit."}
+      ],
+      "success_signals": ["Kundin wird noch begeisterter", "Kundin fragt nach konkretem Termin mit Chef", "Kundin teilt interne Informationen ueber Entscheidungsprozess"],
+      "fail_signals": ["Kundin bleibt nervoes", "Kundin verschiebt alles auf spaeter", "Kundin verliert Begeisterung"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Ein Bereichsleiter eines internationalen Baukonzerns trifft Sie bei einem Branchenevent. Er ist sehr beliebt in der Branche und koennte als Multiplikator wirken. Er kennt alle Wettbewerber persoenlich, aber nicht Ihr Unternehmen.",
+      "customer_says": "Interessant, noch ein Anbieter! Ich kenne eigentlich jeden in der Branche - Jochen von FirmaA, Sabine von FirmaB. Von Ihnen hoere ich zum ersten Mal. Was unterscheidet Sie von meinen Freunden im Wettbewerb? Die machen das auch gut, wissen Sie.",
+      "customer_behavior": ["Name-Dropping", "Netzwerker-Habitus", "Testet soziale Kompetenz", "Will beeindruckt werden", "Sucht exklusive Insider-Informationen"],
+      "hidden_psychology": "Als I-Typ-Netzwerker definiert er sich ueber Beziehungen. Dass er Sie nicht kennt, verunsichert ihn. Er will wissen, ob Sie in sein Netzwerk passen und ob Sie ihm exklusiven Mehrwert bieten koennen.",
+      "correct_approach": {
+        "module": "Netzwerk-Integration und Exklusivitaet",
+        "strategy": "Ihn als Branchen-Insider wertschaetzen, Exklusivitaet bieten, zeigen dass die Unbekanntheit ein Vorteil ist (First-Mover), und eine persoenliche Beziehung auf Augenhoehe aufbauen.",
+        "sample_response": "Jochen und Sabine kenne ich natuerlich auch - starke Leute! Dass Sie uns noch nicht kennen, hat einen Grund: Wir haben bisher sehr selektiv mit Unternehmen gearbeitet, die echte Innovation wollen, nicht nur Kleidung auf die Baustelle liefern. Unsere digitale Plattform ist etwas, das FirmaA und FirmaB so nicht bieten - und ehrlich gesagt kommen gerade einige von deren Kunden zu uns. Ich wuerde Ihnen gerne mal exklusiv zeigen, was wir bei einem Ihrer Branchenkollegen umgesetzt haben - da staunen selbst Branchenkenner wie Sie. Haben Sie Lust auf einen Kaffee naechste Woche, ganz informell?",
+        "key_techniques": ["Netzwerk-Anerkennung", "Exklusivitaets-Positionierung", "First-Mover-Vorteil", "Informeller Beziehungsaufbau", "Peer-Level-Kommunikation"]
+      },
+      "wrong_responses": [
+        {"text": "Wir brauchen kein grosses Netzwerk. Unsere Ergebnisse sprechen fuer sich.", "why_wrong": "Entwertet das Netzwerk des I-Typs, das fuer ihn zentrale Identitaet ist."},
+        {"text": "FirmaA und FirmaB sind gut, aber wir sind besser. Lassen Sie mich Ihnen zeigen warum.", "why_wrong": "Seine Freunde abzuwerten ist der schnellste Weg, einen I-Typ-Netzwerker zu verlieren."},
+        {"text": "Hier ist unsere Broschuere mit allen Fakten. Schauen Sie sich das mal in Ruhe an.", "why_wrong": "I-Typen wollen persoenliche Interaktion, keine Broschueren. Das toetet die Beziehungsdynamik."}
+      ],
+      "success_signals": ["Kunde schlaegt selbst ein Treffen vor", "Kunde will Sie seinen Kontakten vorstellen", "Kunde teilt persoenliche Handy-Nummer"],
+      "fail_signals": ["Kunde bleibt bei Small Talk ohne Substanz", "Kunde verweist auf seine bestehenden Kontakte", "Kein konkreter Follow-up"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein Teamleiter Einkauf eines regionalen Bauunternehmens mit 60 Mitarbeitern hat Ihren Flyer auf einer Messe mitgenommen. Er ruft zurueck, ist aber sehr vorsichtig.",
+      "customer_says": "Ich habe Ihren Flyer von der Messe. Klingt interessant, aber wir kennen Ihr Unternehmen nicht wirklich. Wir haben uns noch nie mit so einem System beschaeftigt. Koennen Sie mir erstmal allgemein erklaeren, wie sowas funktioniert?",
+      "customer_behavior": ["Spricht leise und bedaechtig", "Stellt vorsichtige Fragen", "Will niemanden uebergehen", "Braucht Sicherheit durch Informationen"],
+      "hidden_psychology": "Der S-Typ fuerchtet Veraenderung und moechte sicherstellen, dass eine Entscheidung das Team nicht belastet. Er braucht Vertrauen durch Geduld und schrittweises Heranfuehren.",
+      "correct_approach": {
+        "module": "Schrittweiser Vertrauensaufbau",
+        "strategy": "Geduldig erklaeren, keine Eile zeigen, Team-Aspekte betonen, Sicherheit durch schrittweises Vorgehen vermitteln.",
+        "sample_response": "Schoen, dass Sie sich melden! Gerne erklaere ich Ihnen alles in Ruhe. Im Kern funktioniert unser System so: Ihre Mitarbeiter bekommen einen persoenlichen Zugang und koennen ihre Arbeitskleidung selbst bestellen - natuerlich innerhalb der Budgets, die Sie festlegen. Das entlastet Ihr ganzes Team. Viele unserer Kunden starten erstmal mit einer kleinen Gruppe, zum Beispiel einer Abteilung, und weiten es dann aus. So kann sich jeder in Ruhe daran gewoehnen. Soll ich Ihnen mal ein kurzes Video schicken, das zeigt, wie das im Alltag aussieht?",
+        "key_techniques": ["Geduld zeigen", "Schrittweiser Ansatz", "Team-Entlastung betonen", "Niedrigschwelliges Angebot"]
+      },
+      "wrong_responses": [
+        {"text": "Am besten entscheiden Sie sich schnell, unser Messeangebot gilt nur noch diese Woche!", "why_wrong": "Zeitdruck ist Gift fuer S-Typen. Sie brauchen Zeit und fuehlen sich unter Druck manipuliert."},
+        {"text": "Das ist ganz einfach - Sie unterschreiben den Vertrag und wir kuemmern uns um alles.", "why_wrong": "Zu schnell, zu unklar. S-Typen muessen jeden Schritt verstehen, bevor sie weitergehen."},
+        {"text": "Vertrauen Sie mir einfach, wir machen das seit 100 Jahren.", "why_wrong": "Vertrauen muss fuer S-Typen schrittweise aufgebaut werden. Ein pauschales Vertrau mir reicht nicht."}
+      ],
+      "success_signals": ["Kunde stellt detaillierte Fragen", "Kunde erwaehnt Kollegen, die er einbeziehen moechte", "Kunde fragt nach naechsten Schritten"],
+      "fail_signals": ["Kunde wird einsilbig", "Kunde sagt er muss erstmal drueber nachdenken ohne Termin", "Kunde wirkt ueberfordert"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Ein Verwaltungsleiter eines Bauunternehmens mit 150 Mitarbeitern wurde von seinem Geschaeftsfuehrer gebeten, Alternativen zum aktuellen Kleidungslieferanten zu pruefen. Er fuehlt sich unwohl mit der Aufgabe und fuerchtet, eine falsche Empfehlung zu geben.",
+      "customer_says": "Mein Chef hat mich gebeten, mich umzuschauen. Ehrlich gesagt kenne ich mich mit digitalen Systemen nicht so aus, und Ihr Unternehmen sagt mir auch nichts. Was ist, wenn ich das meinem Chef empfehle und es funktioniert nicht? Das waere mir sehr unangenehm.",
+      "customer_behavior": ["Unsicher in der Stimme", "Sucht Rueckversicherung", "Fragt mehrfach nach Garantien", "Erwaehnt Risiken und Worst-Case-Szenarien"],
+      "hidden_psychology": "Der S-Typ fuerchtet persoenliches Versagen und Gesichtsverlust. Er braucht das Gefuehl, dass er eine sichere Empfehlung gibt und im Notfall nicht allein dasteht.",
+      "correct_approach": {
+        "module": "Sicherheitsnetz-Strategie",
+        "strategy": "Angst vor Fehlentscheidung adressieren, persoenliche Unterstuetzung anbieten, Sicherheitsnetze aufzeigen, gemeinsamen Plan entwickeln.",
+        "sample_response": "Das verstehe ich total. Niemand moechte eine Empfehlung geben, hinter der er nicht stehen kann. Deshalb machen wir Folgendes: Ich erstelle Ihnen eine Entscheidungsvorlage, die alle Fakten enthaelt - Kosten, Nutzen, Risiken und Garantien. Die koennen Sie Ihrem Chef praesentieren, und sie zeigt, dass Sie gruendlich recherchiert haben. Ausserdem bieten wir eine Pilotphase mit 3 Monaten Kuendigungsrecht - wenn es nicht passt, gehen Sie kein Risiko ein. Und ich begleite Sie persoenlich durch den ganzen Prozess. Wollen wir mal gemeinsam schauen, was fuer Ihren Chef am wichtigsten waere?",
+        "key_techniques": ["Angst validieren", "Entscheidungsvorlage anbieten", "Persoenliche Begleitung", "Pilotphase mit Ausstieg", "Gemeinsames Erarbeiten"]
+      },
+      "wrong_responses": [
+        {"text": "Machen Sie sich keine Sorgen, das wird schon klappen. Wir sind Profis.", "why_wrong": "Pauschalaussagen beruhigen S-Typen nicht. Sie brauchen konkrete Sicherheitsmassnahmen."},
+        {"text": "Vielleicht sollte ich lieber direkt mit Ihrem Chef sprechen.", "why_wrong": "Uebergeht den S-Typ und verstaerkt seine Angst, nicht kompetent genug zu sein."},
+        {"text": "Wenn Sie sich nicht trauen, eine Empfehlung zu geben, kann ich Ihnen auch nicht helfen.", "why_wrong": "Absolut unsensibel. Zerstoert jedes Vertrauen und bestaetigt die Aengste des S-Typs."}
+      ],
+      "success_signals": ["Kunde atmet hoerbar auf", "Kunde fragt nach konkretem Zeitplan", "Kunde erzaehlt mehr ueber die Anforderungen des Chefs"],
+      "fail_signals": ["Kunde wird stiller", "Kunde verschiebt auf unbestimmte Zeit", "Kunde fragt ob es nicht doch zu riskant ist"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Ein langgedienter Betriebsrat eines grossen Baukonzerns mit 800 Mitarbeitern soll die Arbeitnehmerseite bei der Evaluation eines neuen Kleidungsmanagementsystems vertreten. Er kennt Ihr Unternehmen nicht und hat Angst, die Belegschaft einem unbekannten Anbieter auszusetzen.",
+      "customer_says": "Ich vertrete hier 800 Kolleginnen und Kollegen. Die vertrauen mir, dass ich ihre Interessen schuetze. Wenn ich einem Anbieter zustimme, den niemand kennt, und es geht schief - dann stehe ich da. Wie kann ich meinen Leuten guten Gewissens sagen, dass das sicher ist?",
+      "customer_behavior": ["Spricht fuer die Gemeinschaft", "Hohe moralische Verantwortung", "Sehr gruendlich und detailorientiert", "Braucht Konsens-Faehigkeit"],
+      "hidden_psychology": "Der S-Typ-Betriebsrat traegt die Last der Verantwortung fuer 800 Menschen. Er muss sicher sein, dass er die Belegschaft nicht enttaeuscht. Vertrauen kann nur durch maximale Transparenz und Mitbestimmung entstehen.",
+      "correct_approach": {
+        "module": "Gemeinschafts-Vertrauensaufbau",
+        "strategy": "Die Verantwortung gegenueber der Belegschaft anerkennen, maximale Transparenz bieten, Mitbestimmung ermoeglichen, Referenzen von anderen Betriebsraeten anbieten.",
+        "sample_response": "Diese Verantwortung nehme ich sehr ernst. 800 Kolleginnen und Kollegen - das ist eine grosse Verpflichtung. Deshalb moechte ich Ihnen drei Dinge anbieten: Erstens, ein Gespraech mit dem Betriebsrat der Firma Musterbau, die unser System seit 4 Jahren nutzt - die hatten genau die gleichen Bedenken. Zweitens, eine Mitarbeiter-Befragung nach einer 3-monatigen Pilotphase, bevor eine endgueltige Entscheidung faellt. Und drittens, ein persoenliches Vetorecht fuer Sie als Betriebsrat bei jedem Schritt der Einfuehrung. Ihre Leute sollen die Veraenderung mitgestalten, nicht erdulden. Wollen wir mit dem Gespraech mit dem Betriebsrat bei Musterbau anfangen?",
+        "key_techniques": ["Verantwortung anerkennen", "Betriebsrats-Referenz", "Mitarbeiter-Beteiligung", "Vetorecht anbieten", "Transparenz-Maximum"]
+      },
+      "wrong_responses": [
+        {"text": "Die Mitarbeiter werden begeistert sein! Unser System ist total benutzerfreundlich.", "why_wrong": "Ueberspringt die berechtigten Bedenken. Der S-Typ braucht Sicherheit, nicht Begeisterung."},
+        {"text": "Das entscheidet am Ende sowieso die Geschaeftsleitung, nicht der Betriebsrat.", "why_wrong": "Entwertet die Rolle des Betriebsrats und ist ein absoluter Deal-Breaker."},
+        {"text": "Andere Betriebsraete haben auch zugestimmt, also koennen Sie das auch.", "why_wrong": "Peer-Pressure ohne Kontext wirkt manipulativ. S-Typen brauchen echte, nachvollziehbare Referenzen."}
+      ],
+      "success_signals": ["Kunde fragt nach dem Kontakt des anderen Betriebsrats", "Kunde diskutiert Details der Pilotphase", "Kunde schlaegt interne Informationsveranstaltung vor"],
+      "fail_signals": ["Kunde bleibt bei grundsaetzlichen Bedenken", "Kunde verweist auf rechtliche Pruefung ohne Zeitrahmen", "Kunde kommuniziert nur noch schriftlich"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein IT-Leiter eines Bauunternehmens mit 70 Mitarbeitern recherchiert eigenstaendig nach Kleidungsmanagementsystemen. Er hat Ihre Website gefunden, findet aber zu wenig technische Informationen.",
+      "customer_says": "Ich habe Ihre Website angeschaut, aber finde kaum technische Details. Keine API-Dokumentation, keine Systemanforderungen, keine Uptime-Statistiken. Wie soll ich ein Unternehmen evaluieren, das so wenig preisgbit?",
+      "customer_behavior": ["Hat Notizen vorbereitet", "Stellt strukturierte Fragen", "Vergleicht mit Checkliste", "Erwartet praezise Antworten"],
+      "hidden_psychology": "Der G-Typ braucht Daten, um Vertrauen aufzubauen. Fehlende Informationen sind fuer ihn ein Warnsignal. Er interpretiert mangelnde Transparenz als mangelnde Qualitaet.",
+      "correct_approach": {
+        "module": "Datenbasierter Vertrauensaufbau",
+        "strategy": "Detaillierte technische Informationen liefern, Transparenz demonstrieren, strukturierte Evaluierung ermoeglichen.",
+        "sample_response": "Guter Punkt, und danke fuer das Feedback zur Website. Hier die Fakten: Unsere Plattform laeuft auf einer Cloud-Infrastruktur mit 99,7% Uptime in den letzten 24 Monaten. Wir haben eine REST-API mit vollstaendiger Dokumentation, die ich Ihnen sofort zusenden kann. Systemanforderungen: Browser-basiert, keine lokale Installation noetig. Ich schicke Ihnen unser technisches Whitepaper mit Architektur-Diagramm, Sicherheitszertifizierungen und Performance-Benchmarks. Ausserdem haben wir eine Sandbox-Umgebung, in der Sie das System selbst testen koennen. Welche technischen Anforderungen stehen bei Ihnen ganz oben auf der Liste?",
+        "key_techniques": ["Daten sofort liefern", "Technische Transparenz", "Strukturierte Dokumentation", "Selbst-Evaluierung ermoeglichen"]
+      },
+      "wrong_responses": [
+        {"text": "Die technischen Details klaeren wir spaeter. Lassen Sie uns erstmal ueber den Business Case sprechen.", "why_wrong": "G-Typen brauchen zuerst die technische Basis. Ohne Daten gibt es keinen Business Case fuer sie."},
+        {"text": "Vertrauen Sie uns einfach, unsere Kunden sind sehr zufrieden.", "why_wrong": "G-Typen vertrauen Daten, nicht Aussagen. Kundenzufriedenheit ohne Zahlen ist wertlos."},
+        {"text": "Unsere Website wird gerade ueberarbeitet. Die Details kommen bald.", "why_wrong": "Klingt nach Ausrede. G-Typen werten das als Inkompetenz oder Intransparenz."}
+      ],
+      "success_signals": ["Kunde stellt Folgefragen zu spezifischen technischen Details", "Kunde fragt nach Sandbox-Zugang", "Kunde teilt seine Checkliste"],
+      "fail_signals": ["Kunde sagt Informationen reichen nicht", "Kunde evaluiert nur den Wettbewerb weiter", "Kunde antwortet nicht auf Follow-up"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Ein Controlling-Leiter eines Industrieunternehmens mit 250 Mitarbeitern hat drei Anbieter in der engeren Wahl. Ihr Unternehmen ist der einzige, den er nicht kennt. Er erstellt eine Vergleichsmatrix.",
+      "customer_says": "Ich habe eine Evaluierungsmatrix mit 40 Kriterien. FirmaA und FirmaB kenne ich aus der Branche. Sie sind der Wildcard-Kandidat. Ich brauche fuer jedes Kriterium eine belastbare Antwort. Und erklaeren Sie mir, warum ich das Risiko eingehen soll, einen unbekannten Anbieter zu nehmen.",
+      "customer_behavior": ["Hat Spreadsheet vorbereitet", "Arbeitet Kriterien systematisch ab", "Bewertet objektiv", "Keine emotionale Bindung zu Anbietern"],
+      "hidden_psychology": "Der G-Typ will die beste objektive Entscheidung treffen. Er ist offen fuer einen unbekannten Anbieter, wenn die Daten stimmen. Die Unbekanntheit ist ein Risikofaktor in seiner Matrix, der kompensiert werden muss.",
+      "correct_approach": {
+        "module": "Systematische Risiko-Kompensation",
+        "strategy": "Die Evaluierungsmatrix als Werkzeug annehmen, alle 40 Kriterien systematisch beantworten, das Risiko 'Unbekanntheit' mit messbaren Garantien kompensieren.",
+        "sample_response": "Ihre Evaluierungsmatrix - genau der richtige Ansatz. Ich schlage vor: Schicken Sie mir die 40 Kriterien, und ich liefere Ihnen innerhalb von 48 Stunden fuer jedes eine belegte Antwort mit Quellen. Zum Thema Risiko-Kompensation: Wir bieten Ihnen drei messbare Garantien: Erstens, eine vertraglich zugesicherte Uptime von 99,5%. Zweitens, eine 90-Tage-Exit-Klausel ohne Kosten. Drittens, einen quartalsweisen Performance-Report mit KPIs, die Sie definieren. So wird aus dem Risikofaktor Unbekanntheit ein messbarer Vorteil: Sie bekommen einen Anbieter, der sich beweisen muss und deshalb haerter fuer Sie arbeitet. Darf ich die Matrix als Grundlage fuer unser naechstes Gespraech nutzen?",
+        "key_techniques": ["Matrix akzeptieren", "48h-Commitment", "Messbare Garantien", "Risiko in Vorteil umdeuten", "Strukturierte Nachbereitung"]
+      },
+      "wrong_responses": [
+        {"text": "40 Kriterien sind doch uebertrieben. Die wichtigsten 5 reichen doch.", "why_wrong": "Die Gruendlichkeit des G-Typs abzuwerten ist ein fundamentaler Fehler. Seine Methodik ist seine Staerke."},
+        {"text": "Lassen Sie die Matrix mal beiseite und schauen wir uns das System einfach mal an.", "why_wrong": "G-Typen arbeiten systematisch. Die Matrix zu ignorieren bedeutet, seinen Prozess nicht zu respektieren."},
+        {"text": "Bei unserer Erfahrung brauchen wir keine Garantien. Unsere Qualitaet spricht fuer sich.", "why_wrong": "G-Typen brauchen messbare Sicherheit. Ohne Garantien bleibt Unbekanntheit ein Risiko."}
+      ],
+      "success_signals": ["Kunde schickt die Matrix zu", "Kunde akzeptiert den 48h-Zeitrahmen", "Kunde bewertet die Garantien positiv in seiner Matrix"],
+      "fail_signals": ["Kunde schliesst Sie aus der Matrix aus", "Kunde haelt die Antworten fuer unzureichend", "Kunde priorisiert bekannte Anbieter ohne weitere Pruefung"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P102_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Der CTO eines internationalen Industriekonzerns mit 5.000 Mitarbeitern fuehrt eine umfassende Due Diligence durch. Er hat Ihr Unternehmen ueber eine Marktanalyse eines Beratungshauses entdeckt. Er will jedes Risiko ausschliessen.",
+      "customer_says": "McKinsey hat Sie in ihrem Marktbericht erwaehnt, aber als Nischenanbieter klassifiziert. Wir haben normalerweise Enterprise-Anforderungen: SOC2-Zertifizierung, SLA mit 99,9% Uptime, Mandantenfaehigkeit, globaler Support. Koennen Sie das nachweisen? Und wie garantieren Sie Geschaeftskontinuitaet als kleineres Unternehmen?",
+      "customer_behavior": ["Extrem detaillierte Fragen", "Prueft Audit-Berichte", "Vergleicht mit Enterprise-Standards", "Kein Spielraum fuer Ungenauigkeiten"],
+      "hidden_psychology": "Der G-Typ-CTO muss eine Entscheidung gegenueber dem Board verteidigen koennen. Jede Luecke in der Dokumentation ist ein potenzielles Karriererisiko. Er ist aber auch fasziniert von Nischenloesungen, die besser sein koennten als Enterprise-Standard.",
+      "correct_approach": {
+        "module": "Enterprise Due Diligence",
+        "strategy": "Jede Anforderung praezise beantworten, ehrlich sein bei Luecken, Roadmap zeigen, Nischenvorteil in Enterprise-Kontext uebersetzen.",
+        "sample_response": "Danke fuer die praezise Anforderungsliste. Punkt fuer Punkt: SOC2 Type II - Zertifizierung liegt vor, aktueller Bericht von 2025. Uptime-SLA: Wir bieten vertraglich 99,7%, unsere faktische Uptime der letzten 18 Monate lag bei 99,92%. Mandantenfaehigkeit: Ja, vollstaendig, mit separater Datenhaltung pro Mandant. Globaler Support: Aktuell DACH mit englischsprachigem Support. Fuer internationale Rollouts bieten wir ein Partner-Modell mit lokalen Implementierungspartnern. Zur Geschaeftskontinuitaet: Wir sind ein schuldenfreies Familienunternehmen mit 100 Jahren Geschichte. Unsere Bilanz und ein unabhaengiges Rating von Creditreform kann ich Ihnen vertraulich zur Verfuegung stellen. McKinsey nennt uns Nische - wir nennen es Spezialisierung mit 31% hoeherem ROI gegenueber Generalist-Loesungen. Darf ich Ihnen unser Due-Diligence-Paket mit allen Zertifikaten und Audit-Berichten zusammenstellen?",
+        "key_techniques": ["Punkt-fuer-Punkt-Antwort", "Ehrlichkeit bei Luecken", "Daten und Nachweise", "Nische als Staerke framen", "Due-Diligence-Paket"]
+      },
+      "wrong_responses": [
+        {"text": "Wir erfuellen alle Enterprise-Anforderungen, keine Sorge. Details klaeren wir spaeter.", "why_wrong": "Keine Details bei einem G-Typ-CTO ist ein sofortiges Ausschlusskriterium."},
+        {"text": "McKinsey versteht unseren Markt nicht richtig. Wir sind viel groesser als die denken.", "why_wrong": "Eine renommierte Quelle zu diskreditieren untegraebt die eigene Glaubwuerdigkeit beim G-Typ."},
+        {"text": "Als Familienunternehmen sind wir flexibler als jeder Konzern. Das ist unser Vorteil.", "why_wrong": "Zu vage fuer Enterprise-Due-Diligence. Der CTO braucht Nachweise, keine Werbeaussagen."}
+      ],
+      "success_signals": ["Kunde fordert das Due-Diligence-Paket an", "Kunde teilt interne Anforderungsspezifikation", "Kunde plant Technik-Workshop mit seinem Team"],
+      "fail_signals": ["Kunde klassifiziert Sie als nicht enterprise-faehig", "Kunde stellt Audit-Anforderungen die nicht erfuellbar sind", "Kunde beendet Evaluation"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

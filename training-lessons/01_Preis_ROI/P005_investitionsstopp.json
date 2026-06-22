@@ -1,0 +1,296 @@
+{
+  "objection_id": "P005",
+  "objection_text": "Wir haben dieses Jahr einen Investitionsstopp.",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P005_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Kaltakquise-Telefonat mit dem Geschaeftsfuehrer eines Bauunternehmens (100 MA). Er nimmt den Anruf an, hat aber wenig Zeit.",
+      "customer_says": "Investitionsstopp. Dieses Jahr wird nichts mehr angeschafft. Rufen Sie naechstes Jahr an.",
+      "customer_behavior": ["Kurz angebunden", "Will schnell auflegen", "Kein Interesse an Details", "Spricht schnell"],
+      "hidden_psychology": "70% Policy-Compliance, 30% Deflection. D-Typ haelt sich an die Unternehmenspolitik, ist aber offen fuer Ausnahmen wenn der ROI klar genug ist.",
+      "correct_approach": {
+        "module": "Label-Reframing",
+        "strategy": "Investment zu Kostensenkungsmassnahme umframen, die den Freeze unterstuetzt statt dagegen verstoesst",
+        "sample_response": "Verstehe - und den Stopp gibt es aus gutem Grund. Genau deshalb rufe ich an: Das hier ist kein Investment sondern eine Kostensenkung. Sie geben aktuell rund 25.000 Euro pro Jahr fuer versteckte Workwear-Ineffizienzen aus. Wenn ich Ihnen zeige wie Sie 16.000 davon sofort einsparen - ist das eine Investition oder eine Optimierung? 60 Sekunden Ihrer Zeit, mehr brauch ich nicht.",
+        "key_techniques": ["Label-Reframing: Investment zu Optimierung", "Konkrete Zahl in 60 Sekunden", "Respekt fuer die Policy", "Schnell auf den Punkt"]
+      },
+      "wrong_responses": [
+        {"text": "Wann genau hebt sich der Stopp auf?", "why_wrong": "Akzeptiert die Ablehnung. D-Typ respektiert Gegenargumente, nicht Rueckzug."},
+        {"text": "Auch bei einem Stopp gibt es doch sicher Ausnahmen?", "why_wrong": "Zu bittend. D-Typ will keine Bittstellerei."},
+        {"text": "Gut, dann melde ich mich im Januar.", "why_wrong": "Deal ist tot. Naechstes Jahr wird ein neuer Investitionsstopp kommen."}
+      ],
+      "success_signals": ["Gibt Ihnen die 60 Sekunden", "Fragt 'Wie kommen Sie auf 25.000?'", "Sagt 'Optimierung koennte gehen'"],
+      "fail_signals": ["Legt auf", "Sagt 'Trotzdem kein Interesse'", "Verweist an Sekretariat"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Meeting mit dem COO eines Industriekonzerns (350 MA). Der Vorstand hat einen firmweiten Investment-Freeze verhaengt. Der COO haelt das System fuer sinnvoll, darf aber nicht investieren.",
+      "customer_says": "Hoeren Sie, ich persoenlich finde das klasse. Aber der Vorstand hat alles eingefroren. Ich kann kein Investment genehmigen lassen - egal wie gut der ROI ist. Meine Haende sind gebunden.",
+      "customer_behavior": ["Frustriert aber ehrlich", "Lehnt sich zurueck", "Schaut aus dem Fenster", "Spricht ruhig fuer einen D-Typ"],
+      "hidden_psychology": "Er WILL aber KANN nicht. Sucht unbewusst nach einem Weg den Freeze legal zu umgehen. Braucht eine kreative Kategorisierung die kein 'Investment' ist.",
+      "correct_approach": {
+        "module": "Kategorisierungs-Hack + Analyse-Projekt",
+        "strategy": "Einen Weg finden der nicht unter 'Investment' faellt - z.B. als Analyse-Projekt, Beratungsleistung oder operativer Aufwand",
+        "sample_response": "Verstehe - und ich wuerde nie vorschlagen gegen den Vorstand zu arbeiten. Aber eine Frage: Gilt der Freeze auch fuer Analyse-Projekte? Oder fuer externe Beratung? Mein Vorschlag: Wir starten mit einer 'Workwear-Effizienz-Analyse' - technisch kein Investment, sondern Beratung. Kosten: 4.800 Euro, laeuft als operativer Aufwand. Ergebnis: Ein Report der dem Vorstand zeigt was der Freeze bei Workwear kostet. Wenn der Freeze aufgehoben wird, sind Sie ready. Und bis dahin haben Sie Daten die zeigen dass Sie strategisch denken.",
+        "key_techniques": ["Freeze respektieren", "Kategorisierungs-Alternative", "Beratung statt Investment", "Ihn als strategischen Denker positionieren"]
+      },
+      "wrong_responses": [
+        {"text": "Koennen Sie nicht eine Ausnahme beim Vorstand beantragen?", "why_wrong": "Fragt ihn seinen Vorstand zu uebergehen. Riskant fuer seine Karriere."},
+        {"text": "Der Freeze kostet Sie 2.157 Euro pro Monat, das sollte der Vorstand wissen.", "why_wrong": "Er WEISS das. Das Problem ist nicht die Erkenntnis sondern die Prozesse."},
+        {"text": "Wir koennen die Zahlung auf naechstes Jahr verschieben.", "why_wrong": "Buchungstrick. Wenn es rauskommt, hat er ein Problem."}
+      ],
+      "success_signals": ["Fragt 'Analyse-Projekte sind nicht betroffen...'", "Will wissen wie die Analyse aussieht", "Sagt 'Das koennte ich durchbekommen'"],
+      "fail_signals": ["Sagt 'Alles eingefroren, auch Beratung'", "Will bis naechstes Jahr warten", "Wird defensiv"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstandssitzung eines Baukonzerns (600 MA). Sie wurden eingeladen weil der Betriebsleiter eine Ausnahme vom Investitionsstopp beantragt hat. Der Vorstandsvorsitzende ist dagegen, der Finanzvorstand neutral, der Betriebsleiter dafuer. Sie haben 10 Minuten.",
+      "customer_says": "[Vorstandsvorsitzender] Ich habe den Investitionsstopp aus gutem Grund verhaengt. Wir sind in einer schwierigen Phase. Jede Ausnahme untergräbt die Disziplin im Unternehmen. Ueberzeugen Sie mich warum IHR Projekt die Ausnahme verdient die 50 andere nicht bekommen.",
+      "customer_behavior": ["Voller Konferenzraum mit 8 Personen", "Vorstandsvorsitzender am Kopfende", "Alle Augen auf Sie", "Betriebsleiter sitzt angespannt"],
+      "hidden_psychology": "Der Vorsitzende muss vor dem gesamten Vorstand konsistent sein. Er kann keine Ausnahme machen die als Schwaeche interpretiert wird. Die EINZIGE Chance: Zeigen dass Ihr Projekt den Freeze UNTERSTUETZT.",
+      "correct_approach": {
+        "module": "Strategische Vorstandskommunikation",
+        "strategy": "Nicht um Ausnahme bitten sondern zeigen dass das Projekt den Zweck des Freezes (Kostendisziplin) besser erfuellt ALS der Freeze selbst",
+        "sample_response": "Herr Vorsitzender, ich bitte nicht um eine Ausnahme vom Investitionsstopp. Im Gegenteil: Ich unterstuetze ihn. Der Freeze soll Kosten kontrollieren. Aber gerade durch den Freeze laufen bei 600 Mitarbeitern jeden Monat 12.900 Euro an vermeidbaren Workwear-Kosten weiter - unkontrolliert, unsichtbar, ausserhalb jeder Budgetdisziplin. Das Projekt das ich vorschlage ist KEIN Investment, es ist ein Kostenkontroll-Instrument. In 90 Tagen liefert es Ihnen die Transparenz die der Freeze nicht liefern kann. Und wenn es nicht mindestens 50.000 Euro im ersten Jahr einspart, kuendigen Sie kostenlos. Das ist kein Widerspruch zum Freeze - das IST Freeze-Logik konsequent zu Ende gedacht.",
+        "key_techniques": ["Freeze unterstuetzen statt umgehen", "Kosten des Freezes aufzeigen", "Kein Investment sondern Kontroll-Instrument", "Geld-zurueck-Garantie", "Freeze-Logik vervollstaendigen"]
+      },
+      "wrong_responses": [
+        {"text": "Der ROI rechtfertigt die Ausnahme...", "why_wrong": "Hat er gerade gesagt: Keine Ausnahmen. Jedes ROI-Argument ist eine Ausnahme-Bitte."},
+        {"text": "50 andere Projekte haben vielleicht nicht so einen klaren ROI.", "why_wrong": "Arrogant. Und er kennt die anderen 50 Projekte besser als Sie."},
+        {"text": "Ihr Betriebsleiter kann bestaetigen dass das dringend ist.", "why_wrong": "Zieht den Betriebsleiter in den Konflikt. Der hat schon genug riskiert."}
+      ],
+      "success_signals": ["Vorsitzender lehnt sich zurueck statt vor", "Finanzvorstand macht Notizen", "Jemand fragt 'Wie kommen Sie auf 12.900?'"],
+      "fail_signals": ["Vorsitzender unterbricht", "Sagt 'Naechster Punkt'", "Betriebsleiter senkt den Kopf"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Nettes Telefonat mit der HR-Managerin eines Handwerksbetriebs (65 MA). Sie ist begeistert vom System, aber der Chef hat einen generellen Stopp verhaengt.",
+      "customer_says": "Ach, das ist so aergerlich! Ich finde das System toll, aber unser Chef hat gesagt: dieses Jahr keine Neuanschaffungen. Da kann ich leider nichts machen... [seufzt]",
+      "customer_behavior": ["Klingt ehrlich enttaeuscht", "Seufzt viel", "Redet ueber den Chef", "Will die Beziehung halten"],
+      "hidden_psychology": "Sie ist emotional invested aber traut sich nicht gegen den Chef zu argumentieren. Braucht Ermutigung und ein einfaches Argument das sie dem Chef geben kann.",
+      "correct_approach": {
+        "module": "Ermutigungs-Coach + Chef-Argument",
+        "strategy": "Ihre Enttaeuschung validieren und ihr ein einfaches, chefkompatibles Argument mitgeben",
+        "sample_response": "Das verstehe ich total - und es zeigt dass Sie erkennen was das fuer Ihr Team bedeuten wuerde! Wissen Sie was? Oft meint der Chef mit 'keine Neuanschaffung' keine Kostensenkung. Was wenn Sie ihm einfach sagen: 'Chef, ich hab was gefunden das uns 1.300 Euro im Monat spart - kein neues System, eine Optimierung.' Ein Satz, mehr brauch er nicht. Und wenn er 5 Minuten hat, mache ich ihm die Rechnung am Telefon. Kein Druck, nur Zahlen.",
+        "key_techniques": ["Enttaeuschung validieren", "Einfaches Ein-Satz-Argument", "Chef direkt einbinden", "Kein Druck versprechen"]
+      },
+      "wrong_responses": [
+        {"text": "Dann warten wir einfach bis naechstes Jahr!", "why_wrong": "Gibt die Begeisterung der HR-Managerin auf. Deal stirbt."},
+        {"text": "Koennen Sie nicht mal mit Ihrem Chef reden?", "why_wrong": "Setzt sie unter Druck gegen ihren Chef zu argumentieren. I-Typ meidet Konflikte."},
+        {"text": "Der Stopp kostet Ihr Unternehmen monatlich Geld.", "why_wrong": "Zu sachlich und druckausuebend fuer I-Typ."}
+      ],
+      "success_signals": ["Sagt 'Ein Satz, das koennte ich versuchen'", "Fragt nach dem Telefonat mit dem Chef", "Wird wieder enthusiastisch"],
+      "fail_signals": ["Sagt 'Lieber nicht, der Chef wird sauer'", "Wechselt das Thema", "Verabschiedet sich freundlich aber endgueltig"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem Vertriebsleiter eines Bauunternehmens (150 MA). Er war begeistert und hat das intern vorgestellt, aber der Investitionsstopp kam dazwischen. Er fuehlt sich persoenlich frustriert und zweifelt ob er das Thema weiter verfolgen soll.",
+      "customer_says": "Ich war so begeistert und dann BAM - Investitionsstopp. Ehrlich gesagt hab ich keine Lust mehr intern zu kaempfen. Jedes Mal wenn ich was Neues vorschlage heisst es 'kein Budget'. Vielleicht naechstes Jahr... oder auch nicht.",
+      "customer_behavior": ["Lehnt sich resigniert zurueck", "Schaut auf sein Handy statt auf Sie", "Spricht leiser als beim ersten Termin", "Lacht bitter"],
+      "hidden_psychology": "Wiederholte Ablehnung hat seine Motivation zerstoert. Es geht nicht mehr ums Budget sondern um seine innere Aufgabe. Er braucht einen Motivations-Boost und eine neue Strategie die NICHT 'intern kaempfen' erfordert.",
+      "correct_approach": {
+        "module": "Motivations-Repair + Guerilla-Strategie",
+        "strategy": "Erst seine Frustration ernst nehmen, dann einen Weg zeigen der KEINEN internen Kampf erfordert",
+        "sample_response": "Das kann ich absolut verstehen - immer gegen Waende zu rennen ist muedmachend. Deshalb schlage ich was anderes vor: Vergessen Sie den internen Kampf. Wir machen einen kostenlosen Quick-Check - ich komme fuer 2 Stunden vorbei und zeige Ihrem Team live was moeglich waere. Kein Budget noetig, keine Genehmigung. Wenn das Team begeistert ist, tragen SIE das Thema nicht mehr allein - das Team traegt es mit. Und wenn der Investitionsstopp faellt, steht der Business Case schon. Sie muessen nicht kaempfen - Sie muessen nur die Tuer oeffnen.",
+        "key_techniques": ["Frustration validieren", "Keinen internen Kampf fordern", "Kostenlosen Quick-Check anbieten", "Team als Unterstuetzung mobilisieren"]
+      },
+      "wrong_responses": [
+        {"text": "Geben Sie nicht auf! Das ist es wert!", "why_wrong": "Durchhalteparole. Ignoriert seine echte Erschoepfung."},
+        {"text": "Der Investitionsstopp ist nur temporaer, halten Sie durch.", "why_wrong": "Bietet keine Loesung. 'Halten Sie durch' ist keine Strategie."},
+        {"text": "Soll ich direkt mit Ihrer Geschaeftsfuehrung sprechen?", "why_wrong": "Uebergeht ihn. I-Typ verliert seine Rolle und sein Gesicht."}
+      ],
+      "success_signals": ["Richtet sich auf", "Sagt 'Kostenlos? Das geht?'", "Wird wieder energischer", "Erzaehlt von Teammitgliedern die mitmachen wuerden"],
+      "fail_signals": ["Sagt 'Ach, lassen wir das'", "Schaut weiter aufs Handy", "Wird noch leiser"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Branchenevent. Der CEO eines grossen Bauunternehmens (400 MA) hat gerade auf der Buehne den Investitionsstopp fuer sein Unternehmen verkuendet. In der Kaffeepause kommen Sie mit ihm ins Gespraech. Er kennt Ihr System von einer frueheren Demo.",
+      "customer_says": "[Lacht] Sie haben meine Rede gehoert, oder? Investitionsstopp! [Wird ernster] Ehrlich, ich wuerde gerne, aber ich hab gerade vor 200 Leuten gesagt dass wir sparen. Da kann ich nicht als erstes was Neues kaufen.",
+      "customer_behavior": ["Oeffentlicher Kontext", "Lacht ueber die Ironie", "Trinkt Kaffee", "Schaut ob jemand zuhoert"],
+      "hidden_psychology": "Sein oeffentliches Versprechen bindet ihn. Aber als I-Typ ist er offen fuer kreative Loesungen die sein Image als konsistenter Fuehrer nicht gefaehrden.",
+      "correct_approach": {
+        "module": "Image-Kompatible Loesung",
+        "strategy": "Eine Loesung anbieten die zu seiner oeffentlichen Aussage PASST und ihn als konsequenten Sparer positioniert",
+        "sample_response": "[Laechelt] Gerade deshalb bin ich hier. Stellen Sie sich vor: Auf dem naechsten Event stehen Sie auf der Buehne und sagen: 'Wir haben den Investitionsstopp genutzt um 80.000 Euro versteckte Kosten aufzudecken.' Das waere eine Story! Mein Vorschlag: Kein Investment. Eine Spar-Initiative. Wir nennen es intern 'Effizienz-Audit Workwear'. Kostet nichts im ersten Monat, spart ab Monat 2. Ihr Investitionsstopp wird zur Erfolgsgeschichte statt zur Bremse. Wann trinken wir den naechsten Kaffee darueber?",
+        "key_techniques": ["Sein oeffentliches Image schuetzen", "Buehnen-Story fuer naechstes Event", "Spar-Initiative statt Investment", "Leichter naechster Schritt"]
+      },
+      "wrong_responses": [
+        {"text": "Naja, hinter verschlossenen Tueren kann man ja trotzdem...", "why_wrong": "Schlaegt Doppelmoral vor. Wenn das rauskommt, ist sein Ruf ruiniert."},
+        {"text": "Der Investitionsstopp ist strategisch falsch, Sie verlieren Geld.", "why_wrong": "Kritisiert seine oeffentliche Entscheidung. I-Typ-CEO fuehlt sich angegriffen."},
+        {"text": "Soll ich Ihnen eine E-Mail mit den Details schicken?", "why_wrong": "Zu kalt fuer den Moment. Kaffeepause ist fuer Beziehung, nicht fuer E-Mails."}
+      ],
+      "success_signals": ["Lacht und sagt 'Das waere tatsaechlich eine gute Story'", "Gibt Ihnen seine Handynummer", "Sagt 'Rufen Sie Montag an'"],
+      "fail_signals": ["Wird ernst und wechselt das Thema", "Entschuldigt sich und geht", "Sagt 'Reden wir naechstes Jahr'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefonat mit der Verwaltungsleiterin eines Familienbetriebs (55 MA). Sie hat die Firmenregel 'dieses Jahr keine Investitionen' verinnerlicht.",
+      "customer_says": "Unser Geschaeftsfuehrer hat gesagt keine Investitionen dieses Jahr. Und daran halte ich mich. So ist das bei uns.",
+      "customer_behavior": ["Spricht ruhig und bestimmt", "Verweist auf den GF", "Will keine Regeln brechen", "Klingt loyal"],
+      "hidden_psychology": "S-Typ folgt Regeln und Autoritaet. Sie wird nie gegen den GF handeln. Der Weg fuehrt nur DURCH den GF oder OHNE die Investitions-Kategorie.",
+      "correct_approach": {
+        "module": "Regel-Konformer Weg",
+        "strategy": "Die Regel respektieren und einen Weg finden der INNERHALB der Regel liegt",
+        "sample_response": "Das respektiere ich sehr, Frau [Name] - Loyalitaet und Disziplin sind wichtig. Darf ich eine Frage stellen: Gilt der Stopp auch fuer Massnahmen die bestehende Kosten SENKEN? Nicht Neues kaufen, sondern Bestehendes optimieren? Wenn ja, vergessen Sie es. Wenn nein, haette ich eine Idee die Ihrem GF gefallen koennte: Eine kostenlose Analyse die zeigt wo Ihr Betrieb bei Workwear Geld liegen laesst. Kein Risiko, keine Kosten, keine Regelverletzung.",
+      "key_techniques": ["Regel respektieren", "Kategorisierungs-Frage", "Kostensenkung vs. Investment", "Kostenlose Analyse als Einstieg"]
+      },
+      "wrong_responses": [
+        {"text": "Vielleicht koennen Sie den GF ja ueberzeugen?", "why_wrong": "S-Typ wird NIEMALS gegen den Chef argumentieren. Undenkbar."},
+        {"text": "Regeln sind da um gebrochen zu werden!", "why_wrong": "Genau das Gegenteil von dem was ein S-Typ hoeren will."},
+        {"text": "Der Investitionsstopp kostet Sie mehr als er spart.", "why_wrong": "Kritisiert indirekt den GF und seine Entscheidung. S-Typ schuetzt den Chef."}
+      ],
+      "success_signals": ["Sagt 'Optimierung ist was anderes, stimmt...'", "Will die Analyse ansprechen", "Fragt wie die Analyse ablaeuft"],
+      "fail_signals": ["Sagt 'Nein, alles ist gestoppt'", "Beendet freundlich das Gespraech", "Verweist auf naechstes Jahr"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Vor-Ort-Termin beim Betriebsleiter eines Familienbetriebs (130 MA). Er hat das System gesehen und will es, aber der Inhaber (sein Schwiegervater) hat den Investitionsstopp verhaengt. Die Familiendynamik macht alles kompliziert.",
+      "customer_says": "Mein Schwiegervater fuehrt hier noch das letzte Wort... und er hat dieses Jahr alles auf Eis gelegt. Ich will da keinen Familienstreit. Vielleicht wenn er in den Ruhestand geht... in 2-3 Jahren.",
+      "customer_behavior": ["Schaut sich um ob jemand zuhoert", "Spricht leise", "Faehrt sich durchs Haar", "Wirkt eingeklemmt"],
+      "hidden_psychology": "Familien-Business-Dynamik: Er will modernisieren, der Schwiegervater bremst. Ein direkter Konflikt ist ausgeschlossen. Er braucht einen indirekten Weg.",
+      "correct_approach": {
+        "module": "Generationen-Bruecke",
+        "strategy": "Eine Loesung finden die den Schwiegervater EINBINDET statt uebergeht - ihn zum Teil der Loesung machen",
+        "sample_response": "Das verstehe ich sehr gut - Familie und Geschaeft unter einen Hut zu bringen ist eine Kunst. Hier ein Gedanke: Was wenn Ihr Schwiegervater die Analyse SELBST initiiert? Wir framen das so: 'Kosten pruefen wo wir sparen koennen' - genau das was er will. Ich bereite einen Brief vor den SIE ihm geben: 'Lieber [Name], ich hab jemanden gefunden der uns zeigen kann wo wir bei Workwear Geld verlieren. Keine Kosten, nur eine Analyse.' Das ist sein Sparfuchs-Gen - er wird Ja sagen.",
+        "key_techniques": ["Familiendynamik respektieren", "Schwiegervater einbinden statt umgehen", "Brief als Bruecke", "An sein Sparfuchs-Gen appellieren"]
+      },
+      "wrong_responses": [
+        {"text": "In 2-3 Jahren verlieren Sie 60.000 Euro. Das koennen Sie nicht warten.", "why_wrong": "Setzt ihn unter Druck gegen den Schwiegervater zu handeln. S-Typ wird das nie tun."},
+        {"text": "Vielleicht sollte ich direkt mit Ihrem Schwiegervater sprechen.", "why_wrong": "Uebergeht den Betriebsleiter und mischt sich in die Familie ein."},
+        {"text": "Sie sind doch der Betriebsleiter, Sie koennen das entscheiden.", "why_wrong": "Versteht die Familiendynamik nicht. Formal ist er BL, real entscheidet der Schwiegervater."}
+      ],
+      "success_signals": ["Laechelt erleichtert", "Sagt 'Den Brief koennte ich ihm geben'", "Erzaehlt mehr ueber den Schwiegervater"],
+      "fail_signals": ["Schuettelt den Kopf", "Sagt 'Lieber nicht, das gibt Aerger'", "Wird still"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Meeting mit der gesamten Geschaeftsleitung eines Bauunternehmens (200 MA). Der Investitionsstopp wurde nach einer schwierigen Phase verhaengt. Die Stimmung ist angespannt. Drei Geschaeftsleitungsmitglieder haben unterschiedliche Meinungen.",
+      "customer_says": "[GL-Vorsitzender, S-Typ]: 'Wir haben den Stopp beschlossen und ich moechte nicht dass wir jetzt einzelne Ausnahmen machen. Das wuerde ein falsches Signal senden. Aber ich habe zugestimmt dass wir uns das anhoeren. Ueberzeugen Sie uns - aber bitte ohne Druck.'",
+      "customer_behavior": ["GL sitzt in einer Reihe Ihnen gegenueber", "Alle schauen ernst", "Keiner laechelt", "Stille nach der Ansage"],
+      "hidden_psychology": "Der Vorsitzende will Konsens und Stabilitaet. Er hat zugestimmt sich das anzuhoeren - das ist bereits ein positives Signal. Aber er braucht eine Loesung die niemanden uebergeht und die als Team-Entscheidung erscheint.",
+      "correct_approach": {
+        "module": "Konsens-Praesentation + Team-Entscheidung",
+        "strategy": "Kein Pitch sondern eine gemeinsame Erarbeitung. Die GL selbst zum Schluss kommen lassen dass es sinnvoll ist",
+        "sample_response": "Vielen Dank fuer die Gelegenheit. Kein Druck, versprochen. Statt einer Praesentation schlage ich vor dass wir gemeinsam rechnen. Darf ich drei Fragen stellen? [An alle] Erstens: Wie viel gibt Ihr Unternehmen jaehrlich fuer Workwear aus? [Antwort sammeln] Zweitens: Wie viele Stunden pro Monat geht fuer die Verwaltung drauf? [Antwort] Drittens: Was schaetzen Sie - wie viel davon ist vermeidbar? [Diskussion] [Zusammenfassen] Sie haben gerade selbst berechnet dass Sie rund [X] Euro pro Jahr an vermeidbaren Kosten haben. Meine Frage an die Runde: Ist es eine Investition oder eine Kostensenkung wenn man das behebt? Das ist keine Frage fuer mich - das ist eine Frage fuer Sie als Team.",
+        "key_techniques": ["Kein Pitch sondern Co-Discovery", "Drei Fragen statt Praesentation", "GL selbst rechnen lassen", "Team-Entscheidung ermoeglichen"]
+      },
+      "wrong_responses": [
+        {"text": "Lassen Sie mich Ihnen unsere Praesentation zeigen...", "why_wrong": "Er hat gesagt kein Druck. Eine Praesentation IST Druck."},
+        {"text": "Der Investitionsstopp ist nachvollziehbar, aber hier sind die Fakten...", "why_wrong": "Klassischer Vertriebsansatz. Die GL hat das schon 50 Mal gehoert."},
+        {"text": "Ihr Betriebsleiter hat mir gesagt dass das System dringend gebraucht wird.", "why_wrong": "Spielt Personen gegeneinander aus. S-Typ-Vorsitzender hasst das."}
+      ],
+      "success_signals": ["GL-Mitglieder beteiligen sich an den Fragen", "Jemand sagt 'Das ist eigentlich keine Investition'", "Vorsitzender nickt"],
+      "fail_signals": ["Stille nach jeder Frage", "Vorsitzender sagt 'Danke, wir besprechen das intern'", "Jemand schaut demonstrativ auf die Uhr"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ersttermin mit dem Controlling-Leiter eines Industrieunternehmens (80 MA). Der Investitionsstopp ist beschlossen und er erklaert die Policy.",
+      "customer_says": "Gemaess Vorstandsbeschluss vom 15. Januar sind alle Investitionen ueber 5.000 Euro fuer dieses Geschaeftsjahr gesperrt. Ausnahmen erfordern einen einstimmigen Vorstandsbeschluss.",
+      "customer_behavior": ["Zitiert den Beschluss woertlich", "Hat das Dokument dabei", "Sachlich ohne Emotion", "Wartet auf eine regelkonforme Antwort"],
+      "hidden_psychology": "G-Typ folgt dem Prozess. Er sieht keine Moeglichkeit innerhalb der Regeln. Aber er ist offen fuer eine Loesung die die Regeln nicht bricht sondern innerhalb der Regeln operiert.",
+      "correct_approach": {
+        "module": "Regel-Analyse + Sub-Threshold-Loesung",
+        "strategy": "Die Regel genau lesen und eine Loesung finden die UNTER der 5.000-Euro-Grenze liegt",
+        "sample_response": "Danke fuer die Transparenz. Darf ich den Beschluss nochmal lesen? [Liest] 'Investitionen UEBER 5.000 Euro'. Das heisst: Unter 5.000 Euro ist kein Vorstandsbeschluss noetig. Mein Vorschlag: Wir starten mit einer Pilotphase fuer eine Abteilung - 4.800 Euro. Liegt unter der Grenze, braucht keinen Vorstandsbeschluss, und liefert in 90 Tagen die Zahlen fuer einen Vollbeschluss. Regelkonform, oder?",
+        "key_techniques": ["Regel GENAU lesen", "Unter der Schwelle bleiben", "Pilot innerhalb der Policy", "Regelkonformitaet betonen"]
+      },
+      "wrong_responses": [
+        {"text": "Vorstandsbeschluesse koennen geaendert werden.", "why_wrong": "G-Typ respektiert Beschluesse. Die aendern zu wollen ist respektlos."},
+        {"text": "Wir koennten die Zahlung stueckeln...", "why_wrong": "Buchungstrick. G-Typ erkennt das sofort und verliert Vertrauen."},
+        {"text": "Fuer Kostensenkungen gibt es sicher Ausnahmen.", "why_wrong": "Spekulation. G-Typ will Fakten, nicht Vermutungen ueber Ausnahmen."}
+      ],
+      "success_signals": ["Prueft den Beschluss nochmal", "Nickt bei '4.800 Euro'", "Sagt 'Das waere formal korrekt'"],
+      "fail_signals": ["Sagt 'Pilot zaehlt auch als Investment'", "Verweist auf den Geist des Beschlusses", "Lehnt pauschal ab"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem CFO eines Mittelstaendlers (180 MA). Er hat den Investitionsstopp selbst verhaengt und verteidigt ihn rigoros. Aber er hat zugestimmt sich die Zahlen nochmal anzuschauen, weil der Betriebsleiter hartnäckig war.",
+      "customer_says": "Ich habe den Freeze selbst beschlossen. Jedes Investment das ich jetzt genehmige untergräbt meine eigene Policy. Zeigen Sie mir eine unwiderlegbare Berechnung oder wir koennen uns die Zeit sparen.",
+      "customer_behavior": ["Hat seinen eigenen Freeze-Report dabei", "Laptop offen mit Finanzmodell", "Stift in der Hand", "Pruefender Blick"],
+      "hidden_psychology": "Als Autor des Freezes hat er das groesste Ego-Investment. Er KANN den Freeze nicht lockern ohne sein Gesicht zu verlieren - es sei denn die Zahlen sind so ueberzeugend dass er als kluger Entscheider dasteht.",
+      "correct_approach": {
+        "module": "CFO-Finanzmodell + Gesichtswahrung",
+        "strategy": "In seinem eigenen Finanzmodell zeigen dass der Freeze bei Workwear KONTRAPRODUKTIV ist und er als CFO eine informierte Anpassung macht - nicht eine Ausnahme",
+        "sample_response": "Herr [Name], kein Investment-Pitch. Eine Frage an den CFO: Haben Sie im Freeze-Modell die laufenden Workwear-Kosten analysiert? [Zeigt auf sein Laptop] Darf ich? Bei 180 MA laufen monatlich 3.240 Euro an unkontrollierten Workwear-Kosten weiter - WEIL der Freeze alte Prozesse einfriert statt sie zu optimieren. Das ist ein Freeze-Paradoxon: Sie sparen bei Investments, aber die operativen Kosten laufen weiter. Mein Vorschlag: Keine Ausnahme vom Freeze, sondern eine ERGAENZUNG. Ein Effizienz-Audit als operativer Posten - Budget-neutral ab Monat 4. Sie passen den Freeze an, nicht auf. Das ist kein Widerspruch, das ist CFO-Handwerk.",
+        "key_techniques": ["In seinem Modell argumentieren", "Freeze-Paradoxon aufzeigen", "Anpassung statt Ausnahme", "CFO-Handwerk als Framing"]
+      },
+      "wrong_responses": [
+        {"text": "Der Freeze macht generell Sinn, aber in diesem Fall...", "why_wrong": "Jede Ausnahme untergräbt seine Authority. Er hat es gerade gesagt."},
+        {"text": "Hier sind unsere ROI-Zahlen, die sprechen fuer sich.", "why_wrong": "Er will nicht IHRE Zahlen sondern SEINE Zahlen. In seinem Modell."},
+        {"text": "Andere CFOs haben den gleichen Freeze und trotzdem in uns investiert.", "why_wrong": "Social Proof ist fuer G-Typen zweitrangig. Er will individuelle Logik."}
+      ],
+      "success_signals": ["Oeffnet sein Finanzmodell", "Sagt 'Das Paradoxon ist ein guter Punkt'", "Tippt eigene Zahlen ein"],
+      "fail_signals": ["Klappt Laptop zu", "Sagt 'Mein Freeze steht'", "Beendet das Meeting frueh"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P005_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Schriftliche Anfrage des Wirtschaftspruefers eines Konzerns (500 MA). Der WP prueft alle Investitionsantraege waehrend des Freezes. Ihr Antrag liegt bei ihm und er hat 14 konkrete Fragen gestellt die innerhalb von 48 Stunden beantwortet werden muessen.",
+      "customer_says": "[Per E-Mail] Betrifft: Investitionsantrag WMS-2026-047. Fragen: 1) Amortisationsdauer unter Worst-Case-Annahmen? 2) Cashflow-Impact Monate 1-6? 3) Vertragsstrafen bei Kuendigung? 4) Datenmigrations-Risikobewertung? 5) IT-Sicherheits-Zertifizierung? 6) DSGVO-Compliance-Nachweis? 7) Referenz-Auditberichte? [... 7 weitere Fragen]. Frist: 48 Stunden.",
+      "customer_behavior": ["Rein schriftlich", "14 praezise Fragen", "Keine Emotion, nur Prozess", "Harte Deadline"],
+      "hidden_psychology": "Der WP ist kein Entscheider, aber sein Gutachten bestimmt ob der Antrag durchkommt. Er sucht Gruende zum Ablehnen - seine Job-Sicherheit haengt davon ab kritisch zu sein. Jede unbeantwortete oder schwache Antwort wird zum Ablehungsgrund.",
+      "correct_approach": {
+        "module": "Forensisches Antwort-Paket",
+        "strategy": "Alle 14 Fragen praezise und uebererfuellen - nicht nur beantworten sondern mit Belegen, Daten und Drittquellen untermauern",
+        "sample_response": "[Per E-Mail, strukturiertes PDF-Dokument] Sehr geehrter Herr [Name], anbei die Beantwortung aller 14 Fragen - jeweils mit Quellennachweis und Beleg-Dokumenten. Zu 1) Amortisation Worst-Case: 28 Monate (Methodik: Monte-Carlo-Simulation, 10.000 Durchlaeufe, 95% Konfidenz). Zu 2) Cashflow Monate 1-6: Netto-Abfluss M1-3: -18.400 Euro, Break-Even M4, Netto-Zufluss M5-6: +4.200 Euro. Zu 3) Kuendigung: Monatlich moeglich ab M4, Vertragsstrafe: 0 Euro. [Alle 14 beantwortet, 42 Seiten, 8 Anhaenge] Fuer Rueckfragen stehe ich innerhalb von 4 Stunden zur Verfuegung.",
+        "key_techniques": ["Alle Fragen lueckenlos beantworten", "Belege und Quellen fuer alles", "Wissenschaftliche Methodik zeigen", "Schnellere Response als gefordert"]
+      },
+      "wrong_responses": [
+        {"text": "Einige Fragen kann ich erst naechste Woche beantworten.", "why_wrong": "Frist verpasst = automatische Ablehnung. Keine zweite Chance."},
+        {"text": "[Antwort ohne Belege] Die Amortisation liegt bei 12-18 Monaten.", "why_wrong": "Unbelegte Behauptung. WP wird das als 'nicht verifizierbar' ablehnen."},
+        {"text": "Vielleicht koennen wir telefonieren um das zu besprechen?", "why_wrong": "WP arbeitet schriftlich. Telefonat ist nicht aktenkundig und nicht sein Stil."}
+      ],
+      "success_signals": ["WP antwortet mit Nachfragen (bedeutet: er prueft ernsthaft)", "Leitet Dokument an CFO mit positivem Vermerk weiter", "Fragt nach einem zusaetzlichen Detail"],
+      "fail_signals": ["Keine Antwort (bedeutet: abgelehnt)", "Antwortet 'Unterlagen unvollstaendig'", "Fordert komplett neue Unterlagen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

@@ -1,0 +1,120 @@
+{
+  "slug": "l1_k07_zufrieden",
+  "title": "Einwand: Zufrieden mit aktuellem Anbieter",
+  "level": 1,
+  "tile_group": "7-12",
+  "category": "Bedarf, Nutzen & Status Quo",
+  "industry": "Bauunternehmen",
+  "product": "Berufsbekleidungs-Service",
+  "source_objection": "P021",
+  "items": [
+    {
+      "id": "l1_k07_D",
+      "correct_type": "D",
+      "context": "Erstgespräch beim Geschäftsführer (120 MA). Er hat einen laufenden Vertrag und sieht keinen Wechselgrund.",
+      "core": {
+        "customer_quote": "Wir haben einen Anbieter, der liefert. Läuft. Warum soll ich wechseln?",
+        "tone": "Schnell, knapp, fallende Satzmelodie am Satzende, bestimmt.",
+        "body_language": [
+          "Sitzt vorgebeugt, verschränkt die Arme",
+          "Fordernder fester Blick über 70 Prozent"
+        ],
+        "signal_words": ["liefert", "läuft", "warum soll ich"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnelles Tempo, fallende Melodie, verkürzte Aussagesätze 'Läuft.'.",
+          "body": "Vorgebeugte Sitzhaltung und verschränkte Arme bei forderndem Blick - Dominanzhaltung (Vorwärtsneigung), nicht Rückzug.",
+          "question_type": "'Warum soll ich wechseln?' verlangt sofort den Ergebnisvorteil, kein Detail."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; er ist offen für ein besseres Ergebnis, aber nur wenn der Vorteil sofort steht - die Abweisung ist ein Test, kein Nein."
+      },
+      "wrong_type_hints": {
+        "S": "Verschränkte Arme wirken wie S-Schutz, aber er sitzt vorgebeugt (nicht zurückgelehnt), Tempo schnell und Blick fordernd statt langsam/ausweichend - S lehnte sich zurück, bliebe leise und zögerlich, suchte Absicherung statt den schnellen Vorteil.",
+        "I": "Keine Wärme, keine Anekdote, kein Status - rein ergebnisgetrieben.",
+        "G": "Keine Datenfrage, kein Rechenweg; er will den Vorteil sofort, nicht den Beleg."
+      }
+    },
+    {
+      "id": "l1_k07_I",
+      "correct_type": "I",
+      "context": "Gleicher Einwand am Stand. Der Besucher bleibt gut gelaunt stehen, statt weiterzugehen.",
+      "core": {
+        "customer_quote": "Sieht ja spannend aus, was ihr macht! Aber wir haben schon jemanden, der uns die Klamotten liefert. Sind eigentlich ganz happy damit.",
+        "tone": "Schnell, locker, melodisch schwankend, freundlich.",
+        "body_language": [
+          "Lächelt, bleibt stehen und zeigt Neugier",
+          "Offene Haltung"
+        ],
+        "signal_words": ["spannend", "happy", "wir/Team"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, emotionale Adjektive 'spannend', 'happy', lockeres 'ihr'.",
+          "body": "Offenes Lächeln, neugieriges Stehenbleiben statt Abwenden.",
+          "question_type": "Keine Sachfrage; er hält die Beziehung warm und will niemanden vor den Kopf stoßen."
+        },
+        "hidden_psychology": "Anerkennung und sozialer Bezug; durch eine gute Story begeisterbar, weil er sein Team gut versorgt sehen will."
+      },
+      "wrong_type_hints": {
+        "S": "'wir sind happy', Team-Bezug klingt wie S - aber Tempo schnell, Melodie schwankend, Haltung offen statt langsam/leise/zurückgelehnt; I sucht Begeisterung, S sucht Sicherheit.",
+        "D": "Kein Zeitdruck, kein Ergebnis-Sofort; er genießt das Gespräch.",
+        "G": "Keine Daten, keine Kennzahl; pure Stimmung und Beziehung."
+      }
+    },
+    {
+      "id": "l1_k07_S",
+      "correct_type": "S",
+      "context": "Gleicher Einwand im Büro. Der Gesprächspartner reagiert freundlich, aber zurückhaltend.",
+      "core": {
+        "customer_quote": "Wir arbeiten schon sehr lange mit unserem Anbieter zusammen. Das ist eingespielt, da weiß jeder, wie es läuft. Ich möchte da eigentlich ungern etwas ändern.",
+        "tone": "Langsam (2,5-3,5 Silben/s), bedächtig, betont 'eingespielt' mehrfach; freundlich, aber bestimmt.",
+        "body_language": [
+          "Ruhig, zurückhaltend, kleine selbstberuhigende Gesten",
+          "Zugewandt, aber wenig Raum"
+        ],
+        "signal_words": ["sehr lange", "eingespielt", "ungern ändern"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, bedächtig, Wiederholung von 'eingespielt', Konjunktiv-nahe Absicherung 'eigentlich ungern'.",
+          "body": "Ruhige, kleine Gesten, kein Drängen.",
+          "question_type": "Keine Frage, sondern Verweis auf Bewährtes und 'jeder weiß, wie es läuft'."
+        },
+        "hidden_psychology": "Sicherheit und Stabilität; fürchtet Mehraufwand und Chaos durch Umstellung, will sein Team schützen."
+      },
+      "wrong_type_hints": {
+        "G": "'eingespielt / jeder weiß, wie es läuft' klingt nach erprobtem Prozess, ist aber Bewährtheits-/Konsenswunsch, keine Datenlogik - kein Wert, keine Kennzahl; G brächte eine Zahl.",
+        "D": "Kein Tempo, kein Drängen; er bremst und sichert ab.",
+        "I": "Keine Begeisterung, kein Status; leise und vorsichtig statt überschwänglich."
+      }
+    },
+    {
+      "id": "l1_k07_G",
+      "correct_type": "G",
+      "context": "Gleicher Einwand. Der Controller hat eine eigene Kostentabelle vor sich liegen.",
+      "core": {
+        "customer_quote": "Wir haben unsere Textilkosten im Griff. Unser Anbieter liefert zuverlässig, die Preise sind marktkonform. Ich sehe keinen quantifizierbaren Vorteil in einem Wechsel.",
+        "tone": "Mittleres Tempo, monoton, präzise und ohne Emotion.",
+        "body_language": [
+          "Aufrecht, eigene Excel-Kostenvergleiche vor sich",
+          "Wartet auf Daten als Antwort"
+        ],
+        "signal_words": ["im Griff", "marktkonform", "quantifizierbarer Vorteil"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Fachausdruck 'quantifizierbarer Vorteil', 'marktkonform'.",
+          "body": "Eigene Tabelle dabei, aufrecht, emotionslos.",
+          "question_type": "Verlangt den belegbaren Vorteil vor jeder Bewegung."
+        },
+        "hidden_psychology": "Logik und Qualität; er vertraut seinen Zahlen, hat aber nur direkte Textilkosten erfasst, nicht die Prozesskosten - datenbasiert überzeugbar."
+      },
+      "wrong_type_hints": {
+        "D": "'keinen Vorteil, also kein Wechsel' wirkt entscheidungsschnell, aber er bleibt monoton und will den nachgewiesenen Vorteil - D würde lauter und wollte das Ergebnis sofort.",
+        "I": "Keine Wärme, kein Status, keine Anekdote; rein faktenorientiert.",
+        "S": "Kein Team-Verweis, kein 'ungern ändern'; er prüft aktiv mit eigener Tabelle statt sich abzusichern."
+      }
+    }
+  ]
+}

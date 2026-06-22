@@ -1,0 +1,683 @@
+{
+  "objection_id": "P062",
+  "objection_text": "Ich bin nicht der Entscheidungstraeger.",
+  "category": "Autoritaet & Entscheidung",
+  "category_id": 4,
+  "scenarios": [
+    {
+      "id": "P062_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein Bauleiter eines mittelstaendischen Hochbauunternehmens hat sich die Praesentation zum Workwear-Management angehoert und zeigt grundsaetzlich Interesse, weist aber darauf hin, dass er nicht entscheidet.",
+      "customer_says": "Klingt gut, aber ich entscheide sowas nicht. Da muessen Sie mit unserem Geschaeftsfuehrer sprechen.",
+      "customer_behavior": [
+        "Direkter Blickkontakt",
+        "Lehnt sich zurueck",
+        "Verschraenkt die Arme",
+        "Spricht schnell und bestimmt"
+      ],
+      "hidden_psychology": "Der Bauleiter hat durchaus Einfluss, moechte aber keine Verantwortung fuer die Entscheidung uebernehmen. Er testet, ob der Verkaeufer ihn dennoch als wichtigen Kontakt behandelt.",
+      "correct_approach": {
+        "module": "Champion-Enablement",
+        "strategy": "Den Bauleiter als operativen Experten positionieren, der dem Geschaeftsfuehrer eine fundierte Empfehlung geben kann. Direkt und ergebnisorientiert auf seinen Einfluss eingehen.",
+        "sample_response": "Verstehe ich. Aber mal ehrlich: Wer kennt die Situation auf der Baustelle besser als Sie? Wenn Ihr Geschaeftsfuehrer Sie fragt, ob das Sinn macht, was wuerden Sie sagen? Lassen Sie uns die Fakten zusammenstellen, damit Sie ihm eine klare Empfehlung geben koennen. Einen kurzen ROI-Vergleich habe ich in 10 Minuten fuer Sie fertig.",
+        "key_techniques": [
+          "Champion-Enablement",
+          "Expertise-Anerkennung",
+          "Schnelle Faktenlieferung",
+          "Direkte Ansprache"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Kein Problem, dann geben Sie mir bitte die Nummer vom Geschaeftsfuehrer.",
+          "why_wrong": "Uebergeht den Gespraechspartner komplett und reduziert ihn zum Durchreicher. Zerstoert die Beziehung und verliert einen potenziellen Champion."
+        },
+        {
+          "text": "Schade, dann koennen wir ja nicht weitermachen.",
+          "why_wrong": "Zeigt Resignation und verpasst die Chance, den Bauleiter als internen Sponsor aufzubauen."
+        },
+        {
+          "text": "Vielleicht koennen Sie ja trotzdem ein gutes Wort einlegen?",
+          "why_wrong": "Zu bittend und unkonkret. Ein D-Typ braucht klare Handlungsanweisungen, keine vagen Bitten."
+        }
+      ],
+      "success_signals": [
+        "Bauleiter fragt nach konkreten Unterlagen",
+        "Bauleiter nennt den Namen des Entscheiders",
+        "Bauleiter bietet an, ein Meeting zu organisieren"
+      ],
+      "fail_signals": [
+        "Bauleiter verweist nur noch auf den Chef",
+        "Gespraech wird abrupt beendet",
+        "Bauleiter zeigt kein Interesse an weiteren Informationen"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Der technische Leiter eines grossen Baukonzerns hat an einer Demo teilgenommen. Er ist beeindruckt, betont aber mehrfach, dass die Beschaffung zentral laeuft. Er hat intern Gewicht, will sich aber nicht exponieren.",
+      "customer_says": "Hoeren Sie, ich finde das gut. Aber bei uns laeuft das ueber den Einkauf. Ich kann da nichts machen.",
+      "customer_behavior": [
+        "Spricht bestimmt aber ausweichend",
+        "Schaut auf die Uhr",
+        "Tippt nebenbei auf dem Handy",
+        "Wirkt ungeduldig"
+      ],
+      "hidden_psychology": "Der technische Leiter hat Einfluss, fuerchtet aber den internen Aufwand. Er braucht eine einfache Moeglichkeit, das Thema intern zu platzieren, ohne sich zu viel Arbeit zu machen.",
+      "correct_approach": {
+        "module": "Decision-Making-Unit Mapping",
+        "strategy": "Die interne Entscheidungsstruktur transparent machen und dem technischen Leiter eine muhelose Moeglichkeit bieten, das Thema weiterzuleiten. Schnell und effizient kommunizieren.",
+        "sample_response": "Verstanden - kurze Frage: Wenn der Einkauf entscheidet, wer gibt intern die technische Freigabe? Das sind doch Sie, oder? Ich mache Ihnen Folgendes: Eine einseitige Zusammenfassung mit ROI-Zahlen, die Sie per Mail an den Einkauf weiterleiten koennen. Fuenf Minuten Ihrer Zeit, und das Thema ist platziert. Wollen wir parallel einen kurzen Call zu dritt machen?",
+        "key_techniques": [
+          "Decision-Making-Unit Mapping",
+          "Aufwandsminimierung",
+          "Dreier-Termin Vorschlag",
+          "Unterlagen fuer interne Praesentation"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Dann verbinden Sie mich doch bitte direkt mit dem Einkauf.",
+          "why_wrong": "Uebergeht den technischen Leiter und seinen Einfluss. Der Einkauf ohne interne Empfehlung ist eine Sackgasse."
+        },
+        {
+          "text": "Koennen Sie nicht einfach mal beim Einkauf nachfragen?",
+          "why_wrong": "Zu unkonkret und laesst den Aufwand beim Kunden. D-Typen wollen keine vagen Aufgaben."
+        },
+        {
+          "text": "Wir haben auch andere Kunden in Ihrer Branche, die das gleiche Problem hatten.",
+          "why_wrong": "Geht nicht auf die konkrete Entscheidungsstruktur ein und loest nicht das Hindernis."
+        }
+      ],
+      "success_signals": [
+        "Technischer Leiter benennt den Einkaufsverantwortlichen",
+        "Stimmt einem Dreier-Termin zu",
+        "Bittet um die Zusammenfassung zum Weiterleiten"
+      ],
+      "fail_signals": [
+        "Verweist pauschal auf den Einkauf ohne Details",
+        "Lehnt weitere Kontaktaufnahme ab",
+        "Sagt 'Schicken Sie mal was, ich leite es weiter' ohne Commitment"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Der Niederlassungsleiter eines internationalen Baukonzerns hat die Loesung gesehen und ist ueberzeugt, aber die Entscheidung liegt bei der Konzernzentrale in einem anderen Land. Er hat schon frueher Vorschlaege eingereicht, die abgelehnt wurden.",
+      "customer_says": "Ich sage Ihnen ganz offen: Ich finde das klasse. Aber die Entscheidung faellt in der Zentrale, und die haben schon dreimal Nein gesagt zu aehnlichen Vorschlaegen. Ich bin da verbrannt.",
+      "customer_behavior": [
+        "Spricht frustriert aber direkt",
+        "Gestikuliert energisch",
+        "Zeigt echtes Interesse am Produkt",
+        "Schaut skeptisch bei Loesungsvorschlaegen"
+      ],
+      "hidden_psychology": "Der Niederlassungsleiter ist ein ueberzeugter Befuerworter, hat aber Angst vor erneutem Scheitern und Gesichtsverlust. Er braucht einen neuen Ansatz und externe Unterstuetzung, um intern erneut vorzupreschen.",
+      "correct_approach": {
+        "module": "Champion-Enablement mit ROI-Business-Case",
+        "strategy": "Frueheres Scheitern validieren, einen neuen Ansatz mit unwiderlegbaren Zahlen anbieten und die Hauptarbeit des internen Business Case uebernehmen. Dem D-Typ eine Gewinnerstrategie praesentieren.",
+        "sample_response": "Das respektiere ich. Lassen Sie mich raten: Die frueheren Vorschlaege wurden ohne harten Business Case eingereicht? Hier ist mein Vorschlag: Ich baue Ihnen einen kompletten ROI-Business-Case mit Ihren echten Zahlen. Personalkosten, Schwund, Verwaltungsaufwand - alles quantifiziert. Damit gehen Sie nicht mit einer Meinung in die Zentrale, sondern mit Fakten. Und wenn Sie wollen, praesentiere ich gemeinsam mit Ihnen per Video-Call. Die Zentrale bekommt eine fertige Entscheidungsvorlage.",
+        "key_techniques": [
+          "Validierung frueherer Erfahrungen",
+          "ROI-Kalkulator fuer internen Business Case",
+          "Co-Praesentation anbieten",
+          "Risikominimierung fuer den Champion"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Vielleicht hat sich die Meinung in der Zentrale ja inzwischen geaendert.",
+          "why_wrong": "Spekulativ und unkonkret. Ignoriert die reale Frustration und bietet keine Loesung."
+        },
+        {
+          "text": "Wir koennen auch direkt die Zentrale kontaktieren.",
+          "why_wrong": "Uebergeht den Niederlassungsleiter und riskiert, ihn als Champion zu verlieren. Zudem fehlt ohne ihn der lokale Kontext."
+        },
+        {
+          "text": "Bei anderen Konzernen hat es auch beim dritten Anlauf geklappt.",
+          "why_wrong": "Banaler Optimismus, der die spezifische Situation nicht adressiert. D-Typen brauchen Strategie, keine Aufmunterung."
+        }
+      ],
+      "success_signals": [
+        "Niederlassungsleiter teilt konkrete Zahlen fuer den Business Case",
+        "Stimmt einer gemeinsamen Praesentation zu",
+        "Benennt die Entscheider in der Zentrale namentlich",
+        "Fragt nach dem Zeitrahmen fuer die Erstellung"
+      ],
+      "fail_signals": [
+        "Bleibt bei 'Das bringt nichts'",
+        "Verweigert die Weitergabe von Zahlen",
+        "Bricht das Gespraech ab mit Verweis auf fruehere Ablehnung"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein freundlicher Personalleiter eines mittelstaendischen Tiefbauunternehmens hat sich die Praesentation begeistert angehoert, weist aber darauf hin, dass sein Chef die finalen Entscheidungen trifft.",
+      "customer_says": "Oh, das klingt wirklich toll! Aber wissen Sie, bei uns entscheidet der Chef sowas. Ich kann das leider nicht alleine durchboxen.",
+      "customer_behavior": [
+        "Laechelt freundlich",
+        "Nickt zustimmend",
+        "Redet viel und enthusiastisch",
+        "Sucht persoenliche Verbindung"
+      ],
+      "hidden_psychology": "Der Personalleiter ist begeistert und wuerde gerne zustimmen, hat aber Angst, beim Chef auf Widerstand zu stossen und dann schlecht dazustehen. Er braucht emotionale Sicherheit.",
+      "correct_approach": {
+        "module": "Champion-Enablement mit Beziehungsfokus",
+        "strategy": "Die Begeisterung aufnehmen und den Personalleiter emotional dabei unterstuetzen, das Thema intern positiv zu praesentieren. Ihm das Gefuehl geben, dass er als Held dastehen wird.",
+        "sample_response": "Ihre Begeisterung zeigt mir, dass Sie genau verstehen, was das fuer Ihr Team bedeutet! Und genau das ist Ihre Staerke: Sie kennen die Leute, Sie wissen, was sie brauchen. Stellen Sie sich vor, wie Ihr Chef reagiert, wenn Sie ihm zeigen, wie viel einfacher alles wird und die Mitarbeiter zufriedener sind. Ich bereite Ihnen gerne eine anschauliche Praesentation vor, die Sie gemeinsam mit ihm durchgehen koennen. Wann trinken wir zu dritt einen Kaffee?",
+        "key_techniques": [
+          "Begeisterung spiegeln",
+          "Held-Narrativ aufbauen",
+          "Emotionale Visualisierung",
+          "Informeller Dreier-Termin"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Dann muss ich wohl direkt mit Ihrem Chef sprechen.",
+          "why_wrong": "Verletzt die Beziehung zum I-Typ, der sich uebergangen fuehlt. I-Typen wollen eingebunden bleiben."
+        },
+        {
+          "text": "Hier sind die ROI-Zahlen, die koennen Sie weiterleiten.",
+          "why_wrong": "Zu sachlich und unpersoenlich fuer einen I-Typ. Ignoriert die emotionale Ebene."
+        },
+        {
+          "text": "Das ist schade, dass Sie nicht entscheiden koennen.",
+          "why_wrong": "Macht den Gespraechspartner klein und demotiviert ihn. I-Typen brauchen Aufwertung."
+        }
+      ],
+      "success_signals": [
+        "Personalleiter erzaehlt begeistert von seinem Chef",
+        "Schlaegt selbst einen gemeinsamen Termin vor",
+        "Fragt nach visuellen Materialien zum Zeigen"
+      ],
+      "fail_signals": [
+        "Begeisterung flacht ab",
+        "Wechselt zu Small Talk ohne Commitment",
+        "Sagt 'Ich rede mal mit dem Chef' ohne konkreten Termin"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Der HR-Manager eines grossen Industrieunternehmens ist sehr kommunikativ und hat die Loesung begeistert aufgenommen. Er kennt den Geschaeftsfuehrer persoenlich gut, scheut sich aber, das Thema anzusprechen, weil der GF gerade unter Druck steht.",
+      "customer_says": "Ich finde das super, ehrlich! Aber unser GF hat gerade so viel um die Ohren, da kann ich nicht auch noch mit sowas kommen. Der Zeitpunkt ist einfach ungluecklich.",
+      "customer_behavior": [
+        "Redet viel ueber die interne Situation",
+        "Zeigt Empathie fuer den GF",
+        "Wirkt hin- und hergerissen",
+        "Sucht Bestaetigung fuer sein Zoegern"
+      ],
+      "hidden_psychology": "Der HR-Manager hat eine enge persoenliche Beziehung zum GF und moechte diese nicht durch ein unpassendes Thema belasten. Er braucht eine Moeglichkeit, das Thema als Entlastung statt als zusaetzliche Belastung zu positionieren.",
+      "correct_approach": {
+        "module": "Champion-Enablement mit Timing-Strategie",
+        "strategy": "Die Empathie des I-Typs wuerdigen und das Workwear-Management als Loesung positionieren, die dem GF Arbeit abnimmt. Den HR-Manager als fuersorglichen Unterstuetzer des GF framen.",
+        "sample_response": "Das zeigt, wie gut Sie Ihren GF kennen und wie wichtig Ihnen die Beziehung ist. Aber denken Sie mal andersherum: Was waere, wenn Sie ihm etwas praesentieren, das ihm tatsaechlich Arbeit abnimmt? Weniger Verwaltung, weniger Beschwerden, weniger Aufwand. Sie kommen nicht mit einem Problem, sondern mit einer Loesung! Ich bereite etwas vor, das in 15 Minuten praesentiert ist. Dann merkt Ihr GF, dass Sie mitdenken und ihn entlasten wollen. Wann passt es Ihnen beiden am besten?",
+        "key_techniques": [
+          "Empathie validieren",
+          "Reframing: Problem zu Loesung",
+          "Beziehungsdynamik nutzen",
+          "Zeitlich kompaktes Format anbieten"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Je laenger Sie warten, desto mehr Geld verlieren Sie.",
+          "why_wrong": "Zu aggressiv und druckausloesend fuer einen I-Typ. Ignoriert die emotionale Beziehungsdynamik."
+        },
+        {
+          "text": "Dann warten wir einfach, bis der Zeitpunkt besser passt.",
+          "why_wrong": "Zu passiv. Laesst die Energie verpuffen und gibt keine Handlungsoption."
+        },
+        {
+          "text": "Ich kann den GF auch direkt anrufen, wenn Sie moechten.",
+          "why_wrong": "Uebergeht den I-Typ und nimmt ihm seine Rolle als Vermittler. Kann als Vertrauensbruch empfunden werden."
+        }
+      ],
+      "success_signals": [
+        "HR-Manager beginnt laut zu ueberlegen, wann ein guter Moment waere",
+        "Fragt nach dem Format der Praesentation",
+        "Erzaehlt Anekdoten ueber den GF, die Oeffnungen zeigen"
+      ],
+      "fail_signals": [
+        "Bleibt beim schlechten Timing",
+        "Wird emotional verschlossen",
+        "Vertagt auf unbestimmte Zeit"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Der Standortleiter eines grossen Bauunternehmens ist sehr beliebt im Unternehmen und hat ein grosses Netzwerk. Er findet die Loesung toll, aber die Entscheidung liegt beim Vorstand, zu dem er nur informellen Zugang hat. Gleichzeitig gibt es einen internen Konkurrenten, der eine andere Loesung bevorzugt.",
+      "customer_says": "Also ich bin total begeistert, das wissen Sie! Aber beim Vorstand laeuft das anders. Und dann gibt es noch den Kollegen Mueller, der hat da schon was anderes im Kopf. Das wird politisch, und das ist nicht mein Ding.",
+      "customer_behavior": [
+        "Redet offen ueber interne Dynamiken",
+        "Zeigt Unbehagen bei politischen Themen",
+        "Sucht nach einem einfachen Weg",
+        "Braucht emotionale Rueckendeckung"
+      ],
+      "hidden_psychology": "Der Standortleiter moechte nicht in einen internen Machtkampf geraten. Er braucht eine Strategie, die seinen guten Ruf schuetzt und gleichzeitig seine Position staerkt, ohne dass er sich als Kaempfer positionieren muss.",
+      "correct_approach": {
+        "module": "Champion-Enablement mit Stakeholder-Strategie",
+        "strategy": "Den I-Typ als Brueckenbauer positionieren, der alle zusammenbringt. Eine inklusive Strategie vorschlagen, die auch den internen Konkurrenten einbindet und dem Standortleiter die Rolle des Vermittlers gibt.",
+        "sample_response": "Wissen Sie was? Genau Ihre Staerke ist doch, dass alle Sie moegen und Ihnen vertrauen. Und das nutzen wir! Statt gegen den Kollegen Mueller zu arbeiten, laden wir ihn ein. Ich schlage einen Workshop vor, wo alle Beteiligten ihre Anforderungen auf den Tisch legen. Sie moderieren quasi, und ich liefere die Fakten. So stehen Sie als derjenige da, der das Thema professionell vorangebracht hat, ohne Partei zu ergreifen. Der Vorstand sieht: Sie haben die Initiative ergriffen und alle mitgenommen. Wie klingt das?",
+        "key_techniques": [
+          "Brueckenbauer-Rolle zuweisen",
+          "Inklusive Stakeholder-Strategie",
+          "Politisches Risiko minimieren",
+          "Workshop-Format als neutrale Plattform"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Unser Produkt ist besser als das von Mueller, das koennen wir beweisen.",
+          "why_wrong": "Setzt auf Konfrontation, die der I-Typ vermeiden will. Ignoriert die politische Dynamik."
+        },
+        {
+          "text": "Koennen Sie nicht einfach den Vorstand ueberzeugen? Sie sind doch so beliebt.",
+          "why_wrong": "Laed die gesamte Last auf den Kunden und ignoriert seine Bedenken bezueglich der politischen Situation."
+        },
+        {
+          "text": "Wenn Mueller eine schlechtere Loesung durchsetzt, ist das schlecht fuers Unternehmen.",
+          "why_wrong": "Erzeugt Schuldgefuehle und Druck, was I-Typen abstosst. Loest nicht das politische Problem."
+        }
+      ],
+      "success_signals": [
+        "Standortleiter findet die Workshop-Idee gut",
+        "Beginnt ueber moegliche Teilnehmer nachzudenken",
+        "Erzaehlt mehr ueber Mueller und dessen Loesung",
+        "Bietet an, den Rahmen intern vorzubereiten"
+      ],
+      "fail_signals": [
+        "Zieht sich emotional zurueck",
+        "Sagt 'Das ist mir zu viel Drama'",
+        "Verweist komplett an Mueller oder den Vorstand"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein ruhiger Lagerleiter eines Handwerksbetriebs hat sich die Loesung angehoert und findet sie praktisch, betont aber vorsichtig, dass sein Chef entscheidet.",
+      "customer_says": "Das ist schon interessant. Aber bei uns entscheidet das der Chef. Ich moechte da nicht vorpreschen.",
+      "customer_behavior": [
+        "Spricht leise und bedaechtig",
+        "Vermeidet direkten Augenkontakt",
+        "Nickt zustimmend, bleibt aber zurueckhaltend",
+        "Wartet auf Anleitung"
+      ],
+      "hidden_psychology": "Der Lagerleiter moechte keine Fehler machen und seinen Chef nicht vergraemen. Er braucht das Gefuehl, dass er nichts riskiert, wenn er das Thema weitergibt.",
+      "correct_approach": {
+        "module": "Champion-Enablement mit Sicherheitsnetz",
+        "strategy": "Dem S-Typ Sicherheit geben, dass er kein Risiko eingeht. Einen sanften, schrittweisen Prozess vorschlagen, bei dem er die Kontrolle behaelt.",
+        "sample_response": "Das verstehe ich total, und es ist auch richtig, den Chef einzubeziehen. Wie waere es, wenn wir es ganz entspannt angehen? Ich stelle Ihnen eine kurze Info-Unterlage zusammen, die Sie Ihrem Chef zeigen koennen, wenn der richtige Moment da ist. Kein Druck, kein Risiko. Und wenn er Interesse zeigt, komme ich gerne dazu und erklaere alles in Ruhe. Sie kennen Ihren Chef am besten - wann waere ein guter Zeitpunkt?",
+        "key_techniques": [
+          "Sicherheit vermitteln",
+          "Schrittweiser Prozess",
+          "Kontrolle beim Kunden lassen",
+          "Kein Druck ausueben"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Sie muessen das jetzt ansprechen, sonst verlieren Sie die Chance!",
+          "why_wrong": "Erzeugt Druck und Stress, was S-Typen verschliesst. Komplett kontraproduktiv."
+        },
+        {
+          "text": "Ich rufe Ihren Chef einfach direkt an.",
+          "why_wrong": "Uebergeht den S-Typ und sein Beduerfnis nach Kontrolle. Kann als Vertrauensbruch empfunden werden."
+        },
+        {
+          "text": "Trauen Sie sich ruhig, das Thema anzusprechen!",
+          "why_wrong": "Wirkt bevormundend und adressiert nicht die eigentliche Sorge des S-Typs."
+        }
+      ],
+      "success_signals": [
+        "Lagerleiter fragt nach den Unterlagen",
+        "Nennt einen moeglichen Zeitpunkt fuer das Gespraech",
+        "Erzaehlt, wie sein Chef normalerweise entscheidet"
+      ],
+      "fail_signals": [
+        "Wird noch stiller und zurueckhaltender",
+        "Sagt 'Ich schaue mal' ohne konkreten Plan",
+        "Bricht das Gespraech hoeflich ab"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Ein erfahrener Betriebsleiter eines Industrieunternehmens hat die Loesung verstanden und sieht den Nutzen, hat aber Angst, dass eine Aenderung das Team verunsichert. Er moechte erst sichergehen, dass alle mitziehen, bevor er zum Chef geht.",
+      "customer_says": "Ich sehe den Vorteil schon. Aber bevor ich damit zum Chef gehe, muesste ich erstmal wissen, ob mein Team das auch so sieht. Ich will niemanden ueberfahren.",
+      "customer_behavior": [
+        "Spricht von 'wir' statt 'ich'",
+        "Betont Teamharmonie",
+        "Ist geduldig aber unentschlossen",
+        "Stellt viele Fragen zu Umstellungsprozessen"
+      ],
+      "hidden_psychology": "Der Betriebsleiter fuehlt sich als Hueter der Teamharmonie. Er geht nur zum Chef, wenn er sicher ist, dass das Team hinter ihm steht. Er braucht Werkzeuge, um das Team einzubinden.",
+      "correct_approach": {
+        "module": "Team-Einbindung mit Champion-Aufbau",
+        "strategy": "Die Teamorientierung des S-Typs respektieren und einen Prozess vorschlagen, der das Team einbindet. Ihm Werkzeuge geben, um das Team zu befragen und eine gemeinsame Empfehlung zu entwickeln.",
+        "sample_response": "Das finde ich wirklich gut, dass Sie an Ihr Team denken. Wie waere es, wenn wir einen kleinen Praxistest machen? Wir koennten eine Handvoll Ihrer Leute die neue Kleidung testen lassen, ganz unverbindlich. Dann hoeren Sie direkt, was die sagen. Und wenn die positiv reagieren, gehen Sie mit echtem Team-Feedback zum Chef. Das ist viel staerker als jede Praesentation. Wer in Ihrem Team waere am besten fuer so einen Test geeignet?",
+        "key_techniques": [
+          "Teamorientierung validieren",
+          "Praxistest als Bruecke",
+          "Team-Feedback als Entscheidungsgrundlage",
+          "Schrittweises Vorgehen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihr Team wird das schon akzeptieren, wenn der Chef entscheidet.",
+          "why_wrong": "Ignoriert komplett das Team-Beduerfnis des S-Typs und zeigt mangelndes Verstaendnis."
+        },
+        {
+          "text": "Warten Sie nicht zu lange, sonst entscheidet jemand anderes.",
+          "why_wrong": "Erzeugt kuenstliche Dringlichkeit, die S-Typen als Manipulation empfinden."
+        },
+        {
+          "text": "Sie brauchen nicht das ganze Team zu fragen, Sie sind der Betriebsleiter!",
+          "why_wrong": "Widerspricht dem Fuehrungsstil des S-Typs und wirkt respektlos gegenueber seinen Werten."
+        }
+      ],
+      "success_signals": [
+        "Betriebsleiter benennt konkrete Teammitglieder fuer den Test",
+        "Fragt nach Details zur Testphase",
+        "Entwickelt selbst eine Vorstellung, wie er das Team einbindet"
+      ],
+      "fail_signals": [
+        "Vertagt auf unbestimmte Zeit 'wenn das Team bereit ist'",
+        "Nennt immer neue Bedenken",
+        "Kann sich nicht auf naechste Schritte festlegen"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Der langjaehrige Betriebsleiter eines traditionsreichen Familienunternehmens hat Bedenken. Die aktuelle Arbeitskleidung wird seit 20 Jahren vom gleichen Lieferanten bezogen. Der Senior-Chef hat den Vertrag persoenlich ausgehandelt. Eine Aenderung wuerde langjahrige Beziehungen beruehren.",
+      "customer_says": "Wissen Sie, den Lieferanten haben wir schon seit meinem Vorgaenger. Der Chef kennt den persoenlich. Da kann ich nicht einfach ankommen und sagen, wir machen das jetzt anders. Das wuerde Unruhe stiften.",
+      "customer_behavior": [
+        "Spricht respektvoll ueber den Senior-Chef",
+        "Betont Tradition und Stabilitaet",
+        "Zeigt Unbehagen bei Veraenderung",
+        "Ist loyal gegenueber bestehenden Beziehungen"
+      ],
+      "hidden_psychology": "Der Betriebsleiter hat tiefe Loyalitaet zu bestehenden Strukturen und fuerchtet, als illoyal wahrgenommen zu werden. Er braucht eine Moeglichkeit, die Modernisierung als Fortfuehrung der Tradition zu positionieren, nicht als Bruch.",
+      "correct_approach": {
+        "module": "Tradition-meets-Innovation Champion-Enablement",
+        "strategy": "Die bestehende Beziehung und Tradition wuerdigen und das Workwear-Management als Weiterentwicklung (nicht Ersatz) positionieren. Dem S-Typ zeigen, dass Veraenderung auch Stabilitaet schuetzen kann.",
+        "sample_response": "Das verstehe ich und das zeigt, wie viel Ihnen das Unternehmen und seine Geschichte bedeuten. Darf ich Ihnen eine andere Perspektive anbieten? Es geht nicht darum, den alten Lieferanten schlecht zu machen. Es geht darum, das Unternehmen fuer die naechsten 20 Jahre gut aufzustellen. Vielleicht koennen wir das sogar so gestalten, dass der bestehende Lieferant eingebunden bleibt. Was waere, wenn Sie dem Chef sagen: 'Ich habe mir angeschaut, wie wir unser Arbeitskleidungs-Management modernisieren koennen, damit wir als Familienunternehmen weiterhin wettbewerbsfaehig bleiben'? Das ist keine Kritik, das ist Verantwortung. Moechten Sie, dass wir gemeinsam eine Loesung skizzieren, die alle mitnimmt?",
+        "key_techniques": [
+          "Tradition wuerdigen",
+          "Modernisierung als Kontinuitaet framen",
+          "Bestehende Beziehungen einbinden",
+          "Loyalitaet als Staerke nutzen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Der alte Lieferant ist ueberhollt, Sie muessen modernisieren.",
+          "why_wrong": "Greift Tradition und Loyalitaet frontal an - das Schlimmste, was man einem S-Typ antun kann."
+        },
+        {
+          "text": "Der Chef wird schon verstehen, dass die Zeiten sich aendern.",
+          "why_wrong": "Zu flapsig und respektlos gegenueber der Beziehung zwischen Chef und Betriebsleiter."
+        },
+        {
+          "text": "Wenn Sie nichts aendern, werden die Kosten weiter steigen.",
+          "why_wrong": "Drohszenario, das den S-Typ verschreckt statt motiviert."
+        }
+      ],
+      "success_signals": [
+        "Betriebsleiter beginnt ueber moegliche Formulierungen fuer den Chef nachzudenken",
+        "Fragt, wie der bestehende Lieferant eingebunden werden koennte",
+        "Erzaehlt mehr ueber die Geschichte der Beziehung (Oeffnung)"
+      ],
+      "fail_signals": [
+        "Verschliesst sich komplett beim Thema Lieferantenwechsel",
+        "Verweist auf 'Das haben wir schon immer so gemacht'",
+        "Beendet das Gespraech mit Verweis auf Loyalitaet"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ein Controller eines Bauunternehmens hat die Zahlen zur Workwear-Management-Loesung geprueft und findet sie solide, weist aber sachlich darauf hin, dass die Geschaeftsfuehrung entscheidet.",
+      "customer_says": "Die Kalkulation ist nachvollziehbar. Aber die Entscheidungskompetenz liegt bei der Geschaeftsfuehrung. Ich kann nur eine Empfehlung abgeben.",
+      "customer_behavior": [
+        "Spricht sachlich und praezise",
+        "Hat eigene Berechnungen gemacht",
+        "Stellt detaillierte Fragen",
+        "Macht sich Notizen"
+      ],
+      "hidden_psychology": "Der Controller moechte sichergehen, dass seine Empfehlung wasserdicht ist. Er gibt nur eine Empfehlung ab, wenn die Datenlage unwiderlegbar ist.",
+      "correct_approach": {
+        "module": "Datengestuetztes Champion-Enablement",
+        "strategy": "Den analytischen Ansatz wuerdigen und zusaetzliche Daten liefern, die eine fundierte Empfehlung ermoeglichen. Den Controller als Experten fuer die Zahlen positionieren.",
+        "sample_response": "Genau, und Ihre Empfehlung hat Gewicht, weil sie auf Zahlen basiert. Darf ich Ihnen unseren ROI-Kalkulator zur Verfuegung stellen? Damit koennen Sie mit Ihren eigenen Unternehmensdaten rechnen: Bestandskosten, Schwundquote, Verwaltungsaufwand. So haben Sie eine belastbare Grundlage fuer Ihre Empfehlung. Welche Kennzahlen sind fuer Ihre Geschaeftsfuehrung besonders relevant?",
+        "key_techniques": [
+          "Analytische Kompetenz anerkennen",
+          "ROI-Kalkulator anbieten",
+          "Eigene Datenerhebung ermoeglichen",
+          "Relevante KPIs identifizieren"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihre Empfehlung wird der Chef schon annehmen, Sie sind ja der Experte!",
+          "why_wrong": "Zu emotional und wenig fundiert. G-Typen brauchen Fakten, keine Aufmunterung."
+        },
+        {
+          "text": "Vertrauen Sie mir, das rechnet sich auf jeden Fall.",
+          "why_wrong": "G-Typen vertrauen Daten, nicht Versprechen. Wirkt unserioes."
+        },
+        {
+          "text": "Andere Unternehmen haben das auch sofort eingefuehrt.",
+          "why_wrong": "Anekdotische Evidenz ueberzeugt G-Typen nicht. Sie brauchen spezifische, ueberpreufbare Zahlen."
+        }
+      ],
+      "success_signals": [
+        "Controller fragt nach dem ROI-Kalkulator",
+        "Nennt konkrete KPIs der Geschaeftsfuehrung",
+        "Will eigene Berechnungen durchfuehren"
+      ],
+      "fail_signals": [
+        "Sagt 'Ich leite es weiter' ohne eigene Analyse",
+        "Zweifelt die Zahlen grundsaetzlich an",
+        "Verweist nur formal auf die Geschaeftsfuehrung"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Die Leiterin der Arbeitssicherheit eines Industrieunternehmens hat die technischen Spezifikationen der Workwear gruendlich geprueft. Sie ist zufrieden mit der Qualitaet, betont aber, dass die Beschaffung ueber den Einkauf laeuft und sie nur die technische Freigabe erteilt.",
+      "customer_says": "Die Zertifizierungen und Materialdaten sind in Ordnung. Ich kann die technische Freigabe erteilen, aber die Beschaffungsentscheidung trifft der Einkauf. Und der hat andere Kriterien.",
+      "customer_behavior": [
+        "Analysiert Dokumente systematisch",
+        "Stellt praezise technische Fragen",
+        "Trennt klar zwischen Verantwortlichkeiten",
+        "Ist sachlich und distanziert"
+      ],
+      "hidden_psychology": "Die Leiterin moechte in ihrem Kompetenzbereich gleanzen und eine technisch einwandfreie Empfehlung abgeben. Sie kennt die Sprache des Einkaufs nicht und braucht Unterstuetzung bei der Uebersetzung technischer Vorteile in wirtschaftliche Argumente.",
+      "correct_approach": {
+        "module": "Dual-Track Champion-Enablement",
+        "strategy": "Die technische Expertise wuerdigen und gleichzeitig helfen, die technischen Vorteile in Einkaufssprache zu uebersetzen. Einen strukturierten Prozess mit beiden Abteilungen vorschlagen.",
+        "sample_response": "Sehr gut, die technische Freigabe ist ein wichtiger Schritt. Darf ich einen Vorschlag machen? Ich erstelle ein Dokument mit zwei Teilen: Teil eins ist Ihre technische Bewertung mit allen Zertifizierungen und Pruefberichten. Teil zwei uebersetzt das in Einkaufskriterien: TCO-Analyse, Lieferantenbewertung, Vertragsbedingungen. So hat der Einkauf alles auf einen Blick. Wuerden Sie mir die technischen Anforderungen detailliert zusammenstellen? Und koennten Sie mir sagen, wer im Einkauf Ihr Ansprechpartner ist?",
+        "key_techniques": [
+          "Dual-Track Dokumentation",
+          "Technisch-zu-wirtschaftlich Uebersetzung",
+          "Strukturierter Prozess",
+          "DMU-Mapping ueber Abteilungen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Der Einkauf wird schon auf Ihre Empfehlung hoeren.",
+          "why_wrong": "Zu optimistisch und ohne Beleg. G-Typen wollen Prozesse, nicht Hoffnung."
+        },
+        {
+          "text": "Koennen Sie beim Einkauf ein gutes Wort einlegen?",
+          "why_wrong": "Zu informal und unstrukturiert. G-Typen agieren in formalen Prozessen."
+        },
+        {
+          "text": "Die technische Freigabe ist doch das Wichtigste!",
+          "why_wrong": "Vereinfacht den Beschaffungsprozess und zeigt mangelndes Verstaendnis fuer die Organisationsstruktur."
+        }
+      ],
+      "success_signals": [
+        "Leiterin stellt die technischen Anforderungen zusammen",
+        "Nennt den Einkaufsansprechpartner",
+        "Fragt nach dem Format der TCO-Analyse"
+      ],
+      "fail_signals": [
+        "Beschraenkt sich strikt auf ihre technische Rolle",
+        "Verweigert jede Bruecke zum Einkauf",
+        "Sagt 'Nicht meine Zustaendigkeit' zu allem Kaufmaennischen"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P062_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Der Leiter Qualitaetsmanagement eines Konzerns hat die Loesung in allen Details analysiert. Er hat Staerken und Schwaechen dokumentiert und koennte eine fundierte Empfehlung schreiben. Allerdings hat er in der Vergangenheit eine Empfehlung abgegeben, die vom Vorstand abgelehnt wurde, was sein Ansehen beschaedigt hat.",
+      "customer_says": "Ich habe Ihre Loesung gruendlich analysiert. Die Daten sind ueberzeugend. Aber meine letzte Empfehlung an den Vorstand wurde abgelehnt, und seitdem halte ich mich mit Empfehlungen zurueck. Ich will nicht nochmal danebenliegen.",
+      "customer_behavior": [
+        "Zeigt detaillierte eigene Analyse",
+        "Ist vorsichtig bei Empfehlungen",
+        "Fragt nach Absicherung und Garantien",
+        "Spricht ueber fruehere Fehler in analytischem Ton"
+      ],
+      "hidden_psychology": "Der QM-Leiter hat durch die fruehere Ablehnung an Selbstvertrauen in seine Empfehlungen verloren. Er braucht eine methodisch unwiderlegbare Grundlage, die jede moegliche Kritik vorwegnimmt.",
+      "correct_approach": {
+        "module": "Bulletproof-Business-Case Champion-Enablement",
+        "strategy": "Die fruehere Erfahrung ernst nehmen und eine methodisch perfekte Entscheidungsvorlage erstellen, die alle Einwaende vorwegnimmt. Dem G-Typ ein Sicherheitsnetz aus Daten und Referenzen bieten.",
+        "sample_response": "Ich verstehe Ihre Vorsicht, und sie ist analytisch absolut berechtigt. Lassen Sie mich einen anderen Ansatz vorschlagen: Was wuerde passieren, wenn Ihre Empfehlung nicht nur auf unseren Daten basiert, sondern auf drei Saeulen? Erstens: Ein detaillierter Pilot-Report mit messbaren Ergebnissen aus Ihrem eigenen Unternehmen. Zweitens: Verifizierte Referenzdaten von drei vergleichbaren Unternehmen Ihrer Branche. Drittens: Eine unabhaengige TCO-Analyse mit Sensitivitaetsrechnung fuer verschiedene Szenarien. Damit ist Ihre Empfehlung nicht angreifbar, weil sie auf drei unabhaengigen Datenquellen basiert. Soll ich Ihnen die Methodik fuer den Pilot-Report detailliert darstellen?",
+        "key_techniques": [
+          "Drei-Saeulen-Absicherung",
+          "Pilot-Report mit eigenen Daten",
+          "Verifizierte Referenzdaten",
+          "Sensitivitaetsanalyse fuer Risikoabdeckung"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Diesmal wird es anders sein, unsere Loesung ist wirklich gut.",
+          "why_wrong": "Subjektive Zusicherung ohne Methodik. Fuer einen G-Typ voellig unzureichend."
+        },
+        {
+          "text": "Vielleicht sollten Sie es einfach nochmal probieren.",
+          "why_wrong": "Ignoriert die analytische Begruendung fuer seine Zurueckhaltung und wirkt naiv."
+        },
+        {
+          "text": "Wir koennen auch ohne Ihre Empfehlung direkt an den Vorstand gehen.",
+          "why_wrong": "Uebergeht den G-Typ komplett und riskiert, den analytisch staerksten Champion zu verlieren."
+        }
+      ],
+      "success_signals": [
+        "QM-Leiter fragt nach der Pilot-Methodik",
+        "Will die Referenzdaten pruefen",
+        "Beginnt eigene Analysematrix zu erstellen",
+        "Fragt nach der Sensitivitaetsrechnung"
+      ],
+      "fail_signals": [
+        "Bleibt bei 'Keine Empfehlung mehr'",
+        "Zweifelt die Methodik grundsaetzlich an",
+        "Distanziert sich vom gesamten Prozess"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    }
+  ]
+}

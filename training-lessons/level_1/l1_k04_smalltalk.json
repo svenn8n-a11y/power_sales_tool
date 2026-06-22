@@ -1,0 +1,122 @@
+{
+  "slug": "l1_k04_smalltalk",
+  "title": "Smalltalk vor dem Gespräch (Weg zum Besprechungsraum)",
+  "level": 1,
+  "tile_group": "1-6",
+  "category": "Erstkontakt",
+  "industry": "Workwear",
+  "product": "Berufsbekleidungs-Service",
+  "items": [
+    {
+      "id": "l1_k04_D",
+      "correct_type": "D",
+      "context": "Auf dem Flur zum Besprechungsraum. Der Gastgeber geht zwei Schritte voraus und sieht auf die Uhr.",
+      "core": {
+        "customer_quote": "Lassen wir das Wetter. Wir haben den Raum bis halb. Fangen wir gleich an.",
+        "tone": "Schnell, knapp, fallende Satzmelodie, Betonung auf Handlungsverben 'fangen ... an'.",
+        "body_language": [
+          "Geht zügig voraus, Körper zeigt Richtung Raum",
+          "Uhrblick"
+        ],
+        "signal_words": ["lassen wir das", "bis halb", "fangen wir an"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schneidet Smalltalk ab, fallende Melodie, Handlungsverb betont.",
+          "body": "Zügiges Vorausgehen, Uhrblick.",
+          "question_type": "Keine Frage, klare Ansage zum sofortigen Start."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; Smalltalk gilt als Zeitverschwendung."
+      },
+      "wrong_type_hints": {
+        "I": "Lehnt Smalltalk ab statt ihn zu suchen; keine Beziehung, kein Erzählen.",
+        "S": "Treibt statt sich anzupassen; kein Zögern, keine Pause.",
+        "G": "Will sofort starten, nicht erst Daten klären; kein Beleg-Bezug."
+      }
+    },
+    {
+      "id": "l1_k04_I",
+      "correct_type": "I",
+      "context": "Auf dem Flur. Der Gastgeber zeigt im Vorbeigehen auf gerahmte Urkunden an der Wand.",
+      "core": {
+        "customer_quote": "Sehen Sie die Wand? Drei Auszeichnungen - und letztes Jahr waren wir sogar in der Fachpresse. Was sagen Sie, kennt man uns in der Branche?",
+        "tone": "Schnell, melodisch schwankend, lebhaft, lacht.",
+        "body_language": [
+          "Ausladende Zeigegeste auf die Wand",
+          "Hochgezogene Brauen, breites Lächeln",
+          "Offene Haltung"
+        ],
+        "signal_words": ["Auszeichnungen", "Fachpresse", "kennt man uns"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, Selbstpräsentation mit emotionaler Färbung.",
+          "body": "Ausladende Gestik, lebhafte Mimik.",
+          "question_type": "'kennt man uns' - sucht Bestätigung des Status."
+        },
+        "hidden_psychology": "Anerkennung; er will als der Bekannte/Beste gesehen werden."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Zeitdruck, kein Start-Drängen; er genießt die Selbstdarstellung.",
+        "S": "Status-Suche statt Rückversicherung; schnell und expressiv statt leise.",
+        "G": "Urkunden sind soziale Beweise, keine Daten; keine Kennzahl, kein Beleg-Bezug."
+      }
+    },
+    {
+      "id": "l1_k04_S",
+      "correct_type": "S",
+      "context": "Auf dem Flur. Der Gastgeber geht ruhig neben Ihnen, fragt freundlich nach der Anfahrt.",
+      "core": {
+        "customer_quote": "Gut hergefunden? Schön. Wir machen das hier meist Schritt für Schritt - ich nehme die Kollegen ja immer gern mit.",
+        "tone": "Langsam (2,5-3,5 Silben/s), leise, gleichmäßig warm, Pausen.",
+        "body_language": [
+          "Ruhiges Gehtempo, zugewandt aber zurückhaltend",
+          "Kleine Gesten",
+          "Freundlich-neutrale Mimik"
+        ],
+        "signal_words": ["Schritt für Schritt", "Kollegen mitnehmen", "gut hergefunden"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, warm, 'Schritt für Schritt'.",
+          "body": "Ruhiges Tempo, zurückhaltende Gestik.",
+          "question_type": "Fürsorgliche Höflichkeitsfrage, signalisiert Einbinden der Gruppe."
+        },
+        "hidden_psychology": "Sicherheit und Harmonie; das gemeinsame Vorgehen ist ihm wichtig."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Tempo, kein Abkürzen; er sucht die ruhige, persönliche Eröffnung.",
+        "I": "Kein Status, keine Selbstdarstellung; leise und auf das Team bezogen statt auf Glanz.",
+        "G": "Kein Daten- oder Prozess-Beleg; 'Schritt für Schritt' meint Sicherheit, nicht Analyse."
+      }
+    },
+    {
+      "id": "l1_k04_G",
+      "correct_type": "G",
+      "context": "Auf dem Flur. Der Gastgeber bleibt kurz an einem Übersichtsplan stehen und erklärt den Ablauf präzise.",
+      "core": {
+        "customer_quote": "Wir haben 35 Minuten. Ich schlage vor: erst Ihre Zahlen, dann meine Fragen. Strukturiert ist mir lieber.",
+        "tone": "Mittleres Tempo, monoton, präzise Wortwahl, kurze Denkpause.",
+        "body_language": [
+          "Aufrecht, Distanz wahrend",
+          "Zeigt sachlich auf den Plan",
+          "Kontrollierte, minimale Gestik"
+        ],
+        "signal_words": ["35 Minuten", "strukturiert", "erst Zahlen dann Fragen"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, plant die Reihenfolge logisch.",
+          "body": "Aufrecht, distanziert, sachliche Geste.",
+          "question_type": "Legt einen geordneten Ablauf fest, will Zahlen zuerst."
+        },
+        "hidden_psychology": "Logik und Qualität; Struktur reduziert Fehler."
+      },
+      "wrong_type_hints": {
+        "D": "Nennt zwar die Zeit, will aber Struktur und Zahlen statt schnelles Ergebnis; bleibt monoton statt zu drängen.",
+        "I": "Keine Selbstdarstellung, kein Status; rein organisatorisch und sachlich.",
+        "S": "Plant aktiv und führt statt sich anzupassen; kein Team-/Konsens-Verweis."
+      }
+    }
+  ]
+}

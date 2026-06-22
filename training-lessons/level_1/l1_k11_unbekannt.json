@@ -1,0 +1,124 @@
+{
+  "slug": "l1_k11_unbekannt",
+  "title": "Einwand: Kenne Ihr Unternehmen nicht",
+  "level": 1,
+  "tile_group": "7-12",
+  "category": "Vertrauen & Risiko",
+  "industry": "branchenneutral",
+  "product": "Berufsbekleidungs-Service",
+  "source_objection": "P102",
+  "items": [
+    {
+      "id": "l1_k11_D",
+      "correct_type": "D",
+      "context": "Kaltkontakt. Der Entscheider kennt Ihr Unternehmen nicht und will keine Zeit verlieren.",
+      "core": {
+        "customer_quote": "Nie von Ihnen gehört. Wir arbeiten seit Jahren mit unserem Lieferanten. Warum sollte ich meine Zeit mit einem Unbekannten verschwenden?",
+        "tone": "Schnell, kurze abweisende Sätze, fallende Melodie.",
+        "body_language": [
+          "Schaut auf die Uhr",
+          "Will das Gespräch schnell beenden",
+          "Fordert sofortige Ergebnisse"
+        ],
+        "signal_words": ["nie gehört", "Zeit verschwenden", "Unbekannter"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, knapp, abweisend, 'Zeit verschwenden' als Tempo-/Kontrollsignal.",
+          "body": "Uhrblick, Abbruchtendenz.",
+          "question_type": "Fragt sofort nach dem Vorteil für seine Zeitinvestition."
+        },
+        "hidden_psychology": "Kontrolle; er respektiert Stärke und Ergebnisse - hinter der Abweisung steckt 'Bringt mir das einen Vorteil?'."
+      },
+      "wrong_type_hints": {
+        "G": "'nie gehört, also unbekannt' wirkt prüfend wie G, aber er fragt nach Zeit-Nutzen, nicht nach Daten/Belegen - G verlangte technische Nachweise (siehe 11-G).",
+        "S": "Kein Zögern, keine Vorsicht; er drängt und beendet.",
+        "I": "Keine Wärme, keine Neugier; rein abweisend und schnell."
+      }
+    },
+    {
+      "id": "l1_k11_I",
+      "correct_type": "I",
+      "context": "Gleiches Misstrauen. Der Gesprächspartner bleibt offen und neugierig.",
+      "core": {
+        "customer_quote": "Oh, von Ihnen habe ich noch nie gehört! Wir machen unsere Arbeitskleidung eigentlich immer über unseren lokalen Händler. Der kennt uns schon ewig. Aber erzählen Sie mal, was machen Sie so?",
+        "tone": "Schnell, lebhaft, melodisch schwankend; freundlich.",
+        "body_language": [
+          "Offene Körpersprache",
+          "Lächelt",
+          "Stellt viele Fragen"
+        ],
+        "signal_words": ["noch nie gehört", "kennt uns ewig", "erzählen Sie mal"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, emotionaler Ausruf 'Oh', Einladung 'erzählen Sie mal'.",
+          "body": "Offene Haltung, Lächeln, viele Fragen.",
+          "question_type": "Offene Neugierfrage statt Sach- oder Datenfrage."
+        },
+        "hidden_psychology": "Anerkennung; emotionale Bindung an den Händler, braucht das Gefühl, dass ein Wechsel keine Beziehung zerstört, sondern eine bessere schafft."
+      },
+      "wrong_type_hints": {
+        "S": "Beide verweisen auf den vertrauten Händler, aber I bleibt schnell, offen, neugierig und lädt zum Erzählen ein - S spräche leise, vorsichtig und wollte erst allgemein verstehen.",
+        "D": "Kein Zeitdruck, keine Abweisung; er öffnet das Gespräch statt es zu beenden.",
+        "G": "Keine Daten- oder Detailfrage; reine Beziehung und Neugier."
+      }
+    },
+    {
+      "id": "l1_k11_S",
+      "correct_type": "S",
+      "context": "Gleiches Misstrauen. Der Gesprächspartner hat einen Messeflyer und will vorsichtig herangeführt werden.",
+      "core": {
+        "customer_quote": "Ich habe Ihren Flyer von der Messe. Klingt interessant, aber wir kennen Ihr Unternehmen nicht wirklich. Wir haben uns noch nie mit so einem System beschäftigt. Können Sie mir erstmal allgemein erklären, wie sowas funktioniert?",
+        "tone": "Leise, bedächtig, langsam; vorsichtig.",
+        "body_language": [
+          "Stellt vorsichtige Fragen",
+          "Will niemanden übergehen",
+          "Sucht Sicherheit"
+        ],
+        "signal_words": ["kennen nicht wirklich", "noch nie beschäftigt", "erstmal allgemein erklären"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Leise, langsam, absichernde Bitte 'erstmal allgemein erklären'.",
+          "body": "Vorsichtige Fragen, geringe Eigeninitiative.",
+          "question_type": "Bittet um schrittweise Grundlagen, kein Datenbeleg."
+        },
+        "hidden_psychology": "Sicherheit; fürchtet Veränderung und will sicherstellen, dass die Entscheidung das Team nicht belastet - Vertrauen durch Geduld und schrittweises Heranführen."
+      },
+      "wrong_type_hints": {
+        "G": "'erklären, wie sowas funktioniert' klingt nach Informationsbedarf wie G, aber er will allgemeine Sicherheit und Beruhigung, keine technischen Belege oder Kennzahlen - G verlangte Dokumentation und Daten.",
+        "I": "Keine Begeisterung, kein Erzähl-Wunsch; leise und vorsichtig.",
+        "D": "Kein Tempo, keine Abweisung; er nähert sich zögerlich an."
+      }
+    },
+    {
+      "id": "l1_k11_G",
+      "correct_type": "G",
+      "context": "Gleiches Misstrauen. Der Gesprächspartner hat die Website nach technischen Details durchsucht.",
+      "core": {
+        "customer_quote": "Ich habe Ihre Website angeschaut, aber finde kaum technische Details. Keine Systemanforderungen, keine Referenz-Kennzahlen, keine Verfügbarkeitsstatistiken. Wie soll ich ein Unternehmen evaluieren, das so wenig preisgibt?",
+        "tone": "Mittleres Tempo, monoton, präzise.",
+        "body_language": [
+          "Hat Notizen vorbereitet",
+          "Vergleicht mit Checkliste",
+          "Erwartet präzise Antworten"
+        ],
+        "signal_words": ["technische Details", "Kennzahlen", "evaluieren", "preisgibt"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Aufzählung fehlender Belege, Fachwort 'evaluieren'.",
+          "body": "Vorbereitete Notizen, Checklisten-Abgleich.",
+          "question_type": "Verlangt Datentransparenz als Vertrauensgrundlage."
+        },
+        "hidden_psychology": "Logik und Qualität; er baut Vertrauen über Daten auf - fehlende Information ist ein Warnsignal, mangelnde Transparenz liest er als mangelnde Qualität."
+      },
+      "wrong_type_hints": {
+        "S": "Auch er ist vorsichtig beim Unbekannten, aber er fordert harte Belege und Kennzahlen statt eine geduldige allgemeine Erklärung - G prüft, S will beruhigt werden.",
+        "D": "Kein Zeitdruck, keine Ergebnisfrage; er prüft systematisch statt zu drängen.",
+        "I": "Keine Beziehung, keine Neugier; nüchtern und checklistengetrieben."
+      }
+    }
+  ]
+}

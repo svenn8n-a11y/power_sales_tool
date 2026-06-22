@@ -1,5 +1,5 @@
 import Link from 'next/link'
-import { Shield, Users, BookOpen, LayoutDashboard, LogOut } from 'lucide-react'
+import { Shield, Users, BookOpen, LayoutDashboard, LogOut, BarChart3 } from 'lucide-react'
 
 export default function AdminLayout({ children }: { children: React.ReactNode }) {
     return (
@@ -31,6 +31,13 @@ export default function AdminLayout({ children }: { children: React.ReactNode })
                             >
                                 <Users className="w-4 h-4" />
                                 User
+                            </Link>
+                            <Link
+                                href="/admin/tracking"
+                                className="px-3 py-2 rounded-lg hover:bg-zinc-800 text-zinc-300 hover:text-white text-sm font-medium flex items-center gap-2"
+                            >
+                                <BarChart3 className="w-4 h-4" />
+                                Tracking
                             </Link>
                             <Link
                                 href="/admin/content"
