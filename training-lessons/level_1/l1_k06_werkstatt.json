@@ -1,0 +1,123 @@
+{
+  "slug": "l1_k06_werkstatt",
+  "title": "Begegnung in Werkstatt / Lager",
+  "level": 1,
+  "tile_group": "1-6",
+  "category": "Erstkontakt",
+  "industry": "Workwear",
+  "product": "Berufsbekleidungs-Service",
+  "items": [
+    {
+      "id": "l1_k06_D",
+      "correct_type": "D",
+      "context": "Sie treffen den Betriebsleiter zwischen Regalen im Lager; er ist im Vorbeigehen.",
+      "core": {
+        "customer_quote": "Machen Sie's kurz - ich muss gleich zur Schicht. Was ändert das hier für mich?",
+        "tone": "Schnell, knapp, fallende Satzmelodie, Betonung auf 'ändert'.",
+        "body_language": [
+          "Bleibt nur halb stehen, Körper Richtung Halle",
+          "Fester kurzer Blick",
+          "Ungeduldig"
+        ],
+        "signal_words": ["machen Sie's kurz", "zur Schicht", "was ändert das"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, knapp, fallende Melodie, Verknappung.",
+          "body": "Halbe Wendung Richtung Arbeit, kurzer fester Blick.",
+          "question_type": "'Was ändert das für mich?' - Ergebnis und Kontrolle."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; die Schicht setzt das Tempo."
+      },
+      "wrong_type_hints": {
+        "I": "Kein Plaudern, kein Status; rein nutzenorientiert und knapp.",
+        "S": "Drängt statt zu zögern; schnell und fordernd statt langsam.",
+        "G": "Will den konkreten Nutzen sofort, nicht den Datenbeleg; bleibt nicht monoton, sondern treibt."
+      }
+    },
+    {
+      "id": "l1_k06_I",
+      "correct_type": "I",
+      "context": "In der Werkstatt. Der Werkstattleiter winkt Sie heran und zeigt stolz eine neue Maschine.",
+      "core": {
+        "customer_quote": "Kommen Sie, das müssen Sie sehen! Die hat hier keiner - wir sind da echt vorne dran. Sagen Sie, wer aus der Branche hat sowas wie Sie schon im Einsatz?",
+        "tone": "Schnell, melodisch schwankend, lacht, begeistert.",
+        "body_language": [
+          "Ausladende einladende Gestik",
+          "Strahlt, hochgezogene Brauen",
+          "Offene Haltung, klopft Ihnen auf die Schulter"
+        ],
+        "signal_words": ["das müssen Sie sehen", "vorne dran", "wer aus der Branche"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, begeisterte Adjektive.",
+          "body": "Ausladende Gestik, strahlende Mimik, Körperkontakt.",
+          "question_type": "'wer hat sowas schon' - Status und Vorreiterrolle."
+        },
+        "hidden_psychology": "Anerkennung und Neuheit; er zeigt sich gern als der Moderne."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Zeitdruck, kein Ergebnis-Fokus; er nimmt sich Zeit zum Zeigen.",
+        "S": "Status-Stolz statt Sicherheitsbedürfnis; expressiv und laut statt zurückhaltend.",
+        "G": "Zeigt Begeisterung, keine Daten; soziale Beweise statt Kennzahlen."
+      }
+    },
+    {
+      "id": "l1_k06_S",
+      "correct_type": "S",
+      "context": "Im Lager. Ein langjähriger Mitarbeiter räumt Regale ein und beantwortet Ihre Frage zögernd.",
+      "core": {
+        "customer_quote": "Ach ... wissen Sie, das läuft bei uns seit Jahren so. Ändern müssten das eigentlich die Kollegen gemeinsam entscheiden. Ich will da niemandem vorgreifen.",
+        "tone": "Langsam, leise, 'Ach ...', Pausen, gleichmäßig warm.",
+        "body_language": [
+          "Macht ruhig weiter, wendet sich nur halb zu",
+          "Kleine Gesten",
+          "Geringer Blickkontakt"
+        ],
+        "signal_words": ["seit Jahren so", "Kollegen gemeinsam", "niemandem vorgreifen"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, leise, Füllpausen, 'gemeinsam entscheiden'.",
+          "body": "Ruhig, halb abgewandt, geringer Blickkontakt.",
+          "question_type": "Keine Frage, sondern Verweis auf Bewährtes und die Gruppe."
+        },
+        "hidden_psychology": "Sicherheit und Harmonie; will nichts überstürzen und niemanden übergehen."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Tempo, kein Drängen; er bremst und verweist an die Gruppe.",
+        "I": "Kein Status, keine Begeisterung; leise und zurückhaltend statt expressiv.",
+        "G": "'seit Jahren so' ist Bewährtheit/Konsens, nicht Datenlogik; keine Kennzahl."
+      }
+    },
+    {
+      "id": "l1_k06_G",
+      "correct_type": "G",
+      "context": "In der Werkstatt. Der Lagerleiter unterbricht kurz die Inventur und antwortet sachlich, eine Klemmmappe in der Hand.",
+      "core": {
+        "customer_quote": "Moment. Bevor ich das bewerte: Wie hoch ist die Ausfallquote, und wie wurde das gemessen? Ohne nachvollziehbaren Wert ist die Aussage für mich nicht belastbar.",
+        "tone": "Mittleres Tempo, monoton, Denkpause, präzise.",
+        "body_language": [
+          "Aufrecht, hält Abstand",
+          "Kirchturmgeste mit freier Hand",
+          "Klemmmappe, notiert"
+        ],
+        "signal_words": ["Ausfallquote", "wie gemessen", "nachvollziehbarer Wert", "belastbar"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Frage nach Messmethode.",
+          "body": "Aufrecht, Abstand, Kirchturmgeste, Klemmmappe.",
+          "question_type": "Kennzahl plus Messmethode vor jeder Bewertung."
+        },
+        "hidden_psychology": "Logik und Qualität; ohne nachvollziehbaren Wert keine Aussage."
+      },
+      "wrong_type_hints": {
+        "D": "'Moment' wirkt bestimmend, aber er bleibt monoton und will den gemessenen Wert - D würde lauter und wollte das Ergebnis sofort.",
+        "I": "Keine Begeisterung, kein Status; nüchtern und prüfend mitten in der Inventur.",
+        "S": "Prüft aktiv mit eigener Mappe statt abzuwarten; kein Team-/Konsens-Verweis."
+      }
+    }
+  ]
+}

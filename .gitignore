@@ -33,3 +33,6 @@ yarn-error.log*
 next-env.d.ts
 .venv/
 __pycache__/
+
+# DB-Backups (lokal, nicht versionieren)
+backups/

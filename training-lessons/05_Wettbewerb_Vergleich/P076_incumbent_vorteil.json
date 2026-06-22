@@ -1,0 +1,464 @@
+{
+  "objection_id": "P076",
+  "objection_text": "Incumbent hat Vorteil.",
+  "category_id": 5,
+  "category": "Wettbewerb & Vergleich",
+  "scenarios": [
+    {
+      "id": "P076_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Geschaeftsfuehrer eines Bauunternehmens (95 MA). Der aktuelle Workwear-Lieferant ist seit 8 Jahren im Haus.",
+      "customer_says": "Unser Lieferant ist seit 8 Jahren bei uns. Der kennt unsere Leute. Warum sollte ich wechseln?",
+      "customer_behavior": ["Lehnt sich zurueck", "Direkter Blick", "Kurze Saetze", "Tippt ungeduldig"],
+      "hidden_psychology": "40% Genuiner Zufriedenheitstest, 40% Verhandlungshebel, 20% Will Ihr Durchsetzungsvermoegen testen",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten",
+        "strategy": "Anerkennung + Status-Quo-Kosten sichtbar machen + Ergebnis-Fokus",
+        "sample_response": "8 Jahre ist eine Ansage - gute Beziehung. Eine Frage: Was hat sich in 8 Jahren veraendert - bei Ihren Anforderungen? Und was hat Ihr Lieferant angepasst? Die groessten versteckten Kosten entstehen, wenn ein Anbieter aufhoert, sich zu verbessern.",
+        "key_techniques": ["Status-Quo-Challenge", "Veraenderungsdynamik", "Versteckte Kosten"]
+      },
+      "wrong_responses": [
+        {
+          "text": "8 Jahre heisst nicht, dass er der Beste ist.",
+          "why_wrong": "Direkter Angriff auf seine Entscheidung. D-Typ verteidigt seine Wahlfreiheit."
+        },
+        {
+          "text": "Wir bieten genau das Gleiche, nur besser.",
+          "why_wrong": "Leere Behauptung ohne Substanz. D-Typ will Beweise."
+        },
+        {
+          "text": "Geben Sie uns eine Chance, Sie werden sehen!",
+          "why_wrong": "Bettelnd. D-Typ respektiert keine Bittstellerhaltung."
+        }
+      ],
+      "success_signals": ["Erwaehnt Probleme mit aktuellem Anbieter", "Fragt 'Was wuerden Sie anders machen?'", "Nennt konkrete Schmerzpunkte"],
+      "fail_signals": ["Sagt 'Laeuft alles bestens'", "Beendet Gespraech", "Verweist auf bestehenden Vertrag"],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P076_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit der Betriebsleiterin einer Baufirma (200 MA). Der Incumbent hat kuerzlich den Vertrag verlaengert und Sonderkonditionen geboten, nachdem er von Ihrer Anfrage erfahren hat.",
+      "customer_says": "Unser Lieferant hat gerade 12% Rabatt angeboten, weil er gehoert hat, dass wir mit Ihnen reden. Der kaempft um den Vertrag. Schwer, da nein zu sagen.",
+      "customer_behavior": ["Laechelt siegessicher", "Haelt Gegenangebot hoch", "Wartet auf Ihre Reaktion", "Verschraenkte Arme"],
+      "hidden_psychology": "50% Nutzt Sie als Druckmittel gegen Incumbent, 30% Testet Ihren Wert, 20% Genuines Interesse",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 21: Investment-Frame",
+        "strategy": "Reframe: Rabatt = Gestaendnis + TCO-Perspektive + Warum-jetzt-Frage",
+        "sample_response": "Interessant. 12% Rabatt JETZT - nach 8 Jahren ohne. Frage: Warum hat er den vorher nicht gegeben? Und: Wenn er bei gleicher Leistung 12% Marge hatte - was sagt das ueber die bisherigen Preise? Die eigentliche Frage ist: Loest Rabatt Ihre operativen Probleme oder nur den Stueckpreis?",
+        "key_techniques": ["Rabatt-als-Gestaendnis", "Margen-Hinterfragung", "Problem-vs-Preis-Reframe"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Wir koennen auch 15% Rabatt geben.",
+          "why_wrong": "Preisspirale. Wertvernichtung. D-Typ verliert Respekt."
+        },
+        {
+          "text": "Der Rabatt zeigt doch, dass er verzweifelt ist!",
+          "why_wrong": "Negativer Angriff auf Geschaeftspartner. Unsouveraen."
+        },
+        {
+          "text": "Geld ist nicht alles, denken Sie an die Qualitaet.",
+          "why_wrong": "Zu vage. D-Typ will konkrete Zahlen und Argumente."
+        }
+      ],
+      "success_signals": ["Sagt 'Guter Punkt mit dem Rabatt'", "Hinterfragt Incumbent-Preise", "Will TCO-Vergleich"],
+      "fail_signals": ["Sagt 'Rabatt ist Rabatt'", "Unterschreibt beim Incumbent", "Beendet Vergleich"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 30,
+        "roi_quantification": 25,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P076_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstandsmeeting bei einem Baukonzern (800 MA). Der Incumbent ist ein grosser, bekannter Anbieter mit persoenlichen Beziehungen zum Aufsichtsrat. Der CEO schuetzt den Incumbent, weil der Aufsichtsratsvorsitzende eine persoenliche Verbindung hat. Gleichzeitig gibt es massive Qualitaetsprobleme, die der Betriebsrat dokumentiert hat.",
+      "customer_says": "Hoeren Sie, unser Lieferant ist seit 15 Jahren Partner. Der Aufsichtsrat kennt den Geschaeftsfuehrer persoenlich. Da kommen Sie mit Ihrem Mittelstands-Unternehmen nicht einfach rein. Das ist politisch.",
+      "customer_behavior": ["Lehnt sich dominant zurueck", "Macht eine abwinkende Geste", "Schaut auf Uhr", "Spricht herabblassend"],
+      "hidden_psychology": "30% Echte politische Huerde, 30% Testet ob Sie aufgeben, 40% Sucht jemanden der das Problem loest ohne politisches Risiko",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 35: Stakeholder-Navigation",
+        "strategy": "Politik anerkennen + Business Case unangreifbar machen + Parallel-Pilot als risikofreien Einstieg + Betriebsrat als Hebel",
+        "sample_response": "Politische Realitaeten respektiere ich. Aber: Wenn die Qualitaetsdaten des Betriebsrats in die naechste Aufsichtsratssitzung kommen - ist das dann noch politisch bequem? Mein Vorschlag: Ein Pilot in EINER Abteilung, parallel zum Incumbent. Kein politisches Risiko, aber belastbare Daten. Wenn wir nicht besser sind, haben Sie nichts verloren.",
+        "key_techniques": ["Politik-Anerkennung", "Risiko-Reframe", "Parallel-Pilot", "Betriebsrat-als-Hebel"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Beziehungen sollten keine Geschaeftsentscheidungen bestimmen.",
+          "why_wrong": "Naiv und konfrontativ. Ignoriert Konzernrealitaet."
+        },
+        {
+          "text": "Wir sind auch ein Familienunternehmen mit Tradition!",
+          "why_wrong": "Vergleicht sich mit dem Falschen. Nicht relevant."
+        },
+        {
+          "text": "Lassen Sie mich mit dem Aufsichtsrat sprechen.",
+          "why_wrong": "Uebergeht den CEO komplett. Politischer Suizid."
+        }
+      ],
+      "success_signals": ["Erwaehnt Betriebsrats-Daten", "Sagt 'Pilot waere moeglich'", "Fragt nach konkretem Pilot-Setup"],
+      "fail_signals": ["Sagt 'Das geht nicht'", "Verweist auf politische Strukturen", "Beendet Meeting"],
+      "scoring": {
+        "framework_adherence": 25,
+        "disg_adaptation": 25,
+        "roi_quantification": 25,
+        "closing_technique": 25
+      }
+    },
+    {
+      "id": "P076_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Personalleiter eines Bauunternehmens (80 MA). Er hat eine gute persoenliche Beziehung zum Ansprechpartner beim aktuellen Lieferanten.",
+      "customer_says": "Ach wissen Sie, unser jetziger Anbieter - den kenne ich persoenlich. Der Peter und ich spielen Golf zusammen. Da wechselt man nicht einfach so.",
+      "customer_behavior": ["Redet ueber persoenliche Beziehung", "Laechelt nostalgisch", "Gestikuliert warm", "Erzaehlt Anekdoten"],
+      "hidden_psychology": "50% Echte Beziehung, 30% Bequemlichkeit, 20% Angst vor Konfrontation mit Peter",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten",
+        "strategy": "Beziehung wuerdigen + Trennung persoenlich/geschaeftlich + Freundschaft schuetzen",
+        "sample_response": "Das klingt nach einer tollen Freundschaft! Und die soll auch so bleiben. Aber mal ehrlich: Tut es der Freundschaft gut, wenn Sie geschaeftlich unzufrieden werden? Manchmal ist es fuer BEIDE besser, Geschaeftliches und Persoenliches zu trennen. Was meinen Sie?",
+        "key_techniques": ["Beziehungsvalidierung", "Trennung persoenlich/geschaeftlich", "Perspektivwechsel"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Golf-Freundschaften sind keine Geschaeftsgrundlage.",
+          "why_wrong": "Wertet die Beziehung ab. I-Typ fuehlt sich angegriffen."
+        },
+        {
+          "text": "Peter wird das verstehen, Geschaeft ist Geschaeft.",
+          "why_wrong": "Zu rational fuer I-Typ. Und Sie kennen Peter nicht."
+        },
+        {
+          "text": "Hier sind die Zahlen, die fuer uns sprechen.",
+          "why_wrong": "Ignoriert die emotionale Ebene komplett."
+        }
+      ],
+      "success_signals": ["Trennt erstmals Freundschaft und Geschaeft", "Sagt 'Stimmt, da gibt es Probleme'", "Erzaehlt von geschaeftlichen Frustrationen"],
+      "fail_signals": ["Verteidigt Peter staerker", "Sagt 'Peter wuerde das nicht verstehen'", "Weicht aus"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P076_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit der Einkaufsleiterin eines Industriebetriebs (250 MA). Sie hat beim Erstgespraech Interesse gezeigt, wurde aber vom Vertriebsleiter des Incumbents besucht, der emotionale Druckmittel einsetzt ('Nach all den Jahren wechseln Sie?').",
+      "customer_says": "Ich war wirklich interessiert an Ihrem System. Aber dann kam Herr Mueller von unserem Lieferanten und war richtig enttaeuscht, dass wir ueberhaupt schauen. Er meinte, nach 10 Jahren Partnerschaft haette er das nicht verdient. Jetzt habe ich ein schlechtes Gewissen.",
+      "customer_behavior": ["Schaut betroffen", "Spielt mit Stift", "Spricht leiser als sonst", "Vermeidet Augenkontakt"],
+      "hidden_psychology": "50% Schlechtes Gewissen, 30% Emotionale Manipulation durch Incumbent, 20% Unsicherheit",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Manipulation aufdecken ohne Angriff + Perspektivwechsel + Professionelle Pflicht betonen",
+        "sample_response": "Ich verstehe, dass das unangenehm ist. Aber darf ich eine Frage stellen: Haette ein guter Partner nicht gesagt 'Klar, vergleichen Sie - wir sind ueberzeugt, dass wir gewinnen'? Dass Herr Mueller Druck macht, zeigt eher, dass er sich nicht sicher ist. SIE handeln professionell - fuer Ihr Unternehmen und Ihre 250 Mitarbeiter. Das verdient Respekt.",
+        "key_techniques": ["Emotionale Entlastung", "Manipulation aufdecken", "Pflicht-Reframe", "Ermutigung"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Herr Mueller manipuliert Sie emotional!",
+          "why_wrong": "Zu konfrontativ. I-Typ schuetzt Beziehungen, auch problematische."
+        },
+        {
+          "text": "Schlechtes Gewissen ist kein Geschaeftsargument.",
+          "why_wrong": "Entwertet ihre Gefuehle. I-Typ fuehlt sich nicht verstanden."
+        },
+        {
+          "text": "Vergessen Sie Herr Mueller, schauen wir auf die Fakten.",
+          "why_wrong": "Ignoriert die emotionale Realitaet komplett."
+        }
+      ],
+      "success_signals": ["Sagt 'Stimmt, ein sicherer Partner haette das anders gemacht'", "Zeigt Erleichterung", "Will weitermachen"],
+      "fail_signals": ["Verteidigt Herr Mueller", "Sagt 'Ich kann das nicht'", "Bricht Evaluierung ab"],
+      "scoring": {
+        "framework_adherence": 30,
+        "disg_adaptation": 40,
+        "roi_quantification": 15,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P076_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Drittgespraech bei einem Familienunternehmen im Hochbau (300 MA). Die Gruenderfamilie hat persoenliche Freundschaft mit der Inhaberfamilie des Incumbent-Lieferanten. Die Kinder gehen in die gleiche Schule. Ein Wechsel wuerde nicht nur geschaeftlich, sondern sozial Wellen schlagen. Gleichzeitig hat der Incumbent massive Lieferprobleme, die Baustellen gefaehrden.",
+      "customer_says": "Sie muessen verstehen - unsere Familien kennen sich seit Generationen. Die Kinder sind befreundet. Wenn ich wechsle, betrifft das nicht nur die Firma, sondern unser ganzes soziales Umfeld. Aber die Lieferprobleme... letzte Woche stand eine Baustelle still. Ich weiss nicht weiter.",
+      "customer_behavior": ["Nahe den Traenen", "Reibt sich Schlaefe", "Spricht sehr persoenlich", "Sucht emotionalen Beistand"],
+      "hidden_psychology": "40% Echter Familienkonflikt, 30% Geschaeftlicher Druck durch Lieferprobleme, 30% Sucht Loesung die alle Beziehungen schuetzt",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 35: Stakeholder-Navigation",
+        "strategy": "Tiefe Empathie + Parallelbetrieb als Beziehungsschutz + Schrittweise Entlastung + Familienehre wahren",
+        "sample_response": "Das ist wirklich eine besondere Situation, und ich respektiere zutiefst, wie wichtig Ihnen diese Beziehung ist. Hier ein Gedanke: Was wenn wir als ERGAENZUNG starten, nicht als Ersatz? Fuer die kritischen Bereiche, wo die Liefersicherheit fehlt. So schuetzen Sie Ihre Baustellen UND die Freundschaft. Ihr Partner sieht: Sie handeln verantwortungsvoll, nicht illoyal.",
+        "key_techniques": ["Tiefe Empathie", "Ergaenzung-statt-Ersatz", "Beziehungsschutz", "Parallelbetrieb"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Freundschaft hin oder her, eine Baustelle stand still!",
+          "why_wrong": "Zu konfrontativ. Verschlimmert den inneren Konflikt."
+        },
+        {
+          "text": "Trennen Sie einfach Privat und Geschaeft.",
+          "why_wrong": "Unrealistisch bei Familienunternehmen. Zeigt fehlendes Verstaendnis."
+        },
+        {
+          "text": "Ihr Freund wird das schon verstehen.",
+          "why_wrong": "Verharmlosung. Respektiert nicht die Tiefe der Beziehung."
+        }
+      ],
+      "success_signals": ["Sagt 'Ergaenzung klingt gut'", "Fragt nach konkretem Modell", "Wirkt erleichtert"],
+      "fail_signals": ["Weint", "Sagt 'Ich kann das meiner Familie nicht antun'", "Bricht Gespraech ab"],
+      "scoring": {
+        "framework_adherence": 20,
+        "disg_adaptation": 40,
+        "roi_quantification": 15,
+        "closing_technique": 25
+      }
+    },
+    {
+      "id": "P076_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Lagerleiter eines Bauunternehmens (75 MA). Das Team ist seit Jahren an den aktuellen Lieferanten gewoehnt.",
+      "customer_says": "Unsere Leute kennen den Lieferanten. Die wissen, wie das laeuft. Eine Umstellung wuerde Unruhe ins Team bringen.",
+      "customer_behavior": ["Schaut besorgt", "Spricht langsam", "Erwaehnt das Team staendig", "Verschraenkt Haende"],
+      "hidden_psychology": "50% Echte Sorge um Teamstabilitaet, 30% Eigene Veraenderungsangst, 20% Bequemlichkeit",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten",
+        "strategy": "Team-Empathie + Umstellungssorgen adressieren + Schrittweises Vorgehen",
+        "sample_response": "Das zeigt, dass Ihnen Ihr Team wichtig ist. Verstaendlich. Darf ich fragen: Gibt es aktuell Dinge beim Lieferanten, die Ihr Team trotzdem nerven? Falsche Groessen, Lieferverzoegerungen? Denn manchmal entlastet eine Umstellung das Team sogar - wenn der neue Prozess einfacher ist. Und wir wuerden das gemeinsam, Schritt fuer Schritt machen.",
+        "key_techniques": ["Team-Empathie", "Schmerzpunkte explorieren", "Schrittversprechen", "Entlastungs-Reframe"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Veraenderung ist immer erstmal unangenehm, aber notwendig.",
+          "why_wrong": "Verharmlost seine Sorge. S-Typ fuehlt sich nicht ernst genommen."
+        },
+        {
+          "text": "Ihr Team wird begeistert sein von unserem System!",
+          "why_wrong": "Unbelegte Behauptung. S-Typ vertraut nicht auf Versprechen."
+        },
+        {
+          "text": "Wir koennen naechste Woche direkt umstellen.",
+          "why_wrong": "Viel zu schnell. S-Typ braucht Zeit und Sicherheit."
+        }
+      ],
+      "success_signals": ["Erwaehnt Probleme mit aktuellem Lieferanten", "Fragt nach Umstellungsprozess", "Sagt 'Schritt fuer Schritt klingt gut'"],
+      "fail_signals": ["Sagt 'Das Team will das nicht'", "Verweigert weiteres Gespraech", "Wird noch vorsichtiger"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 15
+      }
+    },
+    {
+      "id": "P076_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit dem Werksleiter eines Industrieunternehmens (280 MA). Der Incumbent hat beim letzten Besuch dem gesamten Team Geschenke mitgebracht und eine Teamveranstaltung gesponsort. Die Mitarbeiter verteidigen den Incumbent emotional.",
+      "customer_says": "Letzte Woche hat unser Lieferant ein BBQ fuer das ganze Lager-Team gemacht. Die Jungs lieben ihn. Wenn ich jetzt wechsle, bin ich der Boese. Das kann ich meinem Team nicht antun.",
+      "customer_behavior": ["Schuettelt den Kopf", "Schaut besorgt zum Fenster", "Spricht ueber Team-Dynamik", "Seufzt"],
+      "hidden_psychology": "40% Angst vor Team-Konflikt, 30% Eigener Komfort, 30% Erkennt manipulative Taktik des Incumbent nicht",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 34: Champion-Building",
+        "strategy": "Empathie + Sanfte Bewusstmachung der Taktik + Team-Nutzen aufzeigen + Pilot mit Team-Beteiligung",
+        "sample_response": "Das BBQ war sicher nett. Aber Hand aufs Herz: Haette der Lieferant das auch gemacht, wenn er nicht von uns erfahren haette? Was Ihr Team wirklich braucht, ist nicht ein BBQ pro Jahr, sondern ein System, das ihnen taeglich die Arbeit erleichtert. Was wenn wir gemeinsam mit 3-4 Teammitgliedern testen? Dann entscheidet das Team MIT - und Sie sind nicht der Boese, sondern der, der fragt.",
+        "key_techniques": ["Sanfte Bewusstmachung", "Taeglich-vs-einmalig", "Team-Beteiligung", "Pilot"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Das BBQ ist reine Manipulation!",
+          "why_wrong": "Zu direkt. S-Typ fuehlt sich in die Enge getrieben."
+        },
+        {
+          "text": "Ein BBQ ersetzt keine Qualitaet.",
+          "why_wrong": "Entwertet die positive Erfahrung des Teams."
+        },
+        {
+          "text": "Entscheiden SIE, nicht das Team.",
+          "why_wrong": "Ignoriert S-Typ-Grundbeduerfnis: Team-Harmonie."
+        }
+      ],
+      "success_signals": ["Sagt 'Stimmt, das BBQ kam ploetzlich'", "Erwaegt Team-Test", "Fragt nach Pilot-Details"],
+      "fail_signals": ["Verteidigt Incumbent staerker", "Sagt 'Die Jungs wuerden das nicht mitmachen'", "Bricht Gespraech ab"],
+      "scoring": {
+        "framework_adherence": 30,
+        "disg_adaptation": 35,
+        "roi_quantification": 15,
+        "closing_technique": 20
+      }
+    },
+    {
+      "id": "P076_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Verhandlungsphase bei einem Baukonzern (1.500 MA). Der Incumbent hat 12 Jahre Vertragsbeziehung und persoenliche Beziehungen auf allen Ebenen aufgebaut. Der Einkaufsleiter steht kurz vor der Pension und will keine Veraenderung mehr. Sein Nachfolger (der Sie eingeladen hat) kann noch nicht offen agieren. Qualitaetsprobleme werden systematisch vertuscht.",
+      "customer_says": "Herr Schmidt, mein Chef, geht in 14 Monaten in Rente. Bis dahin will er keinen Aerger. Der Lieferant weiss das und nutzt es. Ich sehe die Probleme, aber ich kann nichts machen, ohne meinen Chef vor den Kopf zu stossen. Er hat den Vertrag persoenlich aufgebaut.",
+      "customer_behavior": ["Fluestert fast", "Schaut zur Tuer", "Zeigt vertraulich Qualitaetsdaten", "Bittet um Diskretion"],
+      "hidden_psychology": "40% Will handeln aber kann nicht, 30% Absicherung fuer eigene Zukunft, 30% Loyalitaetskonflikt",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 34: Champion-Building + Modul 35: Stakeholder-Navigation",
+        "strategy": "Diskretion zusichern + Parallelen Weg schaffen + Zeitplan an Uebergang anpassen + Ihn als kuenftigen Entscheider staerken",
+        "sample_response": "Ich verstehe die Situation vollkommen und respektiere Ihre Loyalitaet. Hier mein Vorschlag: Wir bereiten alles JETZT vor - diskret. Bedarfsanalyse, Pilot-Konzept, TCO-Vergleich. Wenn Herr Schmidt uebergibt, haben SIE einen sauberen Business Case auf dem Tisch. Kein Konflikt jetzt, aber eine fundierte Entscheidung dann. Und die Qualitaetsdaten dokumentieren wir so, dass sie IHR Erfolg werden.",
+        "key_techniques": ["Diskretion", "Langfrist-Planung", "Champion-Staerkung", "Uebergangs-Strategie"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihr Chef vertuscht Qualitaetsprobleme, das muss aufhoeren!",
+          "why_wrong": "Bringt den Nachfolger in Loyalitaetskonflikt. Zerstoert Vertrauen."
+        },
+        {
+          "text": "Warten Sie 14 Monate, dann reden wir.",
+          "why_wrong": "Verschwendet die Vorbereitungszeit. Wettbewerber koennten schneller sein."
+        },
+        {
+          "text": "Gehen Sie doch ueber den Kopf Ihres Chefs.",
+          "why_wrong": "S-Typ wuerde nie die Hierarchie umgehen. Vertrauensbruch."
+        }
+      ],
+      "success_signals": ["Stimmt diskreter Vorbereitung zu", "Teilt Qualitaetsdaten", "Plant gemeinsamen Zeitplan"],
+      "fail_signals": ["Sagt 'Zu riskant'", "Will keinen Kontakt mehr", "Informiert seinen Chef"],
+      "scoring": {
+        "framework_adherence": 25,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 25
+      }
+    },
+    {
+      "id": "P076_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Qualitaetsmanager eines Industriebetriebs (110 MA). Er hat den aktuellen Lieferanten mit detaillierten KPIs bewertet.",
+      "customer_says": "Unser aktueller Lieferant hat eine Erfuellungsquote von 94,3%. Das ist akzeptabel. Warum sollte ich das Risiko eines Wechsels eingehen?",
+      "customer_behavior": ["Zeigt KPI-Dashboard", "Spricht praezise", "Erwartet Daten", "Notiert alles"],
+      "hidden_psychology": "50% Genuiner Datenfokus, 30% Risiko-Aversion, 20% Will seine Benchmark-Arbeit validiert sehen",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten",
+        "strategy": "Daten respektieren + Benchmark erweitern + Kosten der 5,7% Fehlquote beziffern",
+        "sample_response": "94,3% Erfuellungsquote - solide gemessen. Zwei analytische Fragen: Erstens, was kosten die 5,7% Fehlquote pro Jahr in Euro? Bei 110 Mitarbeitern typischerweise 18.000 bis 24.000 Euro. Zweitens: Messen Sie auch Prozesskosten wie Bestellaufwand, Retouren und Bestandsfuehrung? Unsere Kunden erreichen 98,7% - UND 40% weniger Verwaltungsaufwand.",
+        "key_techniques": ["Daten-Erweiterung", "Fehlerkosten-Berechnung", "Benchmark-Vergleich", "TCO"]
+      },
+      "wrong_responses": [
+        {
+          "text": "94% ist nicht gut genug!",
+          "why_wrong": "Angriff auf seinen Standard. G-Typ verteidigt seine Messung."
+        },
+        {
+          "text": "Zahlen sagen nicht alles, es geht um das Gesamtpaket.",
+          "why_wrong": "Fuer G-Typ sagen Zahlen alles. Vage Aussagen sind wertlos."
+        },
+        {
+          "text": "Vertrauen Sie mir, wir sind besser.",
+          "why_wrong": "Vertrauen ohne Daten? Fuer G-Typ inakzeptabel."
+        }
+      ],
+      "success_signals": ["Rechnet Fehlerkosten nach", "Fragt nach Ihrer Erfuellungsquote", "Erweitert KPI-Set"],
+      "fail_signals": ["Sagt '94,3% reicht mir'", "Lehnt zusaetzliche KPIs ab", "Beendet Gespraech sachlich"],
+      "scoring": {
+        "framework_adherence": 35,
+        "disg_adaptation": 25,
+        "roi_quantification": 30,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P076_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit der Controllerin eines Bauunternehmens (180 MA). Sie hat eine vollstaendige TCO-Analyse des Incumbents erstellt und vergleicht auf Prozessebene. Der Incumbent hat kuerzlich eine Digitalisierungsoffensive gestartet, um wettbewerbsfaehig zu bleiben.",
+      "customer_says": "Ich habe den TCO unseres aktuellen Anbieters komplett durchgerechnet. 287.000 Euro pro Jahr inklusive aller Nebenkosten. Der hat jetzt auch ein digitales Portal gelauncht. Was bieten Sie, das 287.000 schlaegt?",
+      "customer_behavior": ["Zeigt TCO-Kalkulation", "Vergleicht Feature-Listen", "Stellt technische Detailfragen", "Will alles belegt haben"],
+      "hidden_psychology": "50% Genuiner TCO-Vergleich, 30% Will eigene Analyse validieren, 20% Zweifelt an Incumbent-Digitalisierung",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 21: Investment-Frame",
+        "strategy": "TCO anerkennen + Versteckte Kosten aufdecken + Portal vs. System differenzieren + ROI belegen",
+        "sample_response": "287.000 Euro - sauber kalkuliert. Darf ich drei Kostenbloecke hinterfragen? Erstens: Sind interne Bestellzeiten eingerechnet? Bei 180 MA typisch 420 Stunden pro Jahr. Zweitens: Ein Portal ist nicht gleich ein Management-SYSTEM - misst deren Portal Bestandsoptimierung, Compliance, Schwund? Drittens: Unsere vergleichbare TCO-Analyse bei einem 200-MA-Unternehmen: 241.000 Euro bei 98,7% Erfuellungsquote. Das Delta von 46.000 Euro - darf ich Ihnen die Kalkulation zeigen?",
+        "key_techniques": ["TCO-Tiefenanalyse", "System-vs-Portal", "Referenz-TCO", "Versteckte Kosten"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Deren Portal ist nur Kosmetik.",
+          "why_wrong": "Unbelegte Wettbewerber-Kritik. G-Typ will Beweise."
+        },
+        {
+          "text": "Wir sind guenstiger, das garantiere ich.",
+          "why_wrong": "Garantie ohne Beweis. G-Typ vertraut nur Daten."
+        },
+        {
+          "text": "Der TCO ist komplexer als eine Zahl.",
+          "why_wrong": "Herablassend. Sie hat die Komplexitaet ja durchgerechnet."
+        }
+      ],
+      "success_signals": ["Ueberdenkt Kostenbloecke", "Fragt nach Referenz-TCO-Details", "Erkennt Portal-vs-System-Unterschied"],
+      "fail_signals": ["Sagt 'Mein TCO ist komplett'", "Lehnt Referenzdaten ab", "Vergleicht nur Feature-Listen"],
+      "scoring": {
+        "framework_adherence": 30,
+        "disg_adaptation": 25,
+        "roi_quantification": 35,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P076_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Finale Verhandlungsrunde bei einem Ingenieurbuero mit angeschlossener Baufirma (600 MA). Der technische Direktor hat eine umfassende Risikoanalyse erstellt. Der Incumbent hat ein massgeschneidertes Angebot mit SLA-Garantien vorgelegt. Der technische Direktor zweifelt an der Wechsel-Machbarkeit, sieht aber langfristige Risiken beim Incumbent (Inhaberwechsel, Uebernahme-Geruechte).",
+      "customer_says": "Meine Risikoanalyse zeigt: Wechselrisiko kurzfristig bei 67%, Verbleib-Risiko langfristig bei 43%. Der Incumbent bietet jetzt 99,5% SLA-Garantie mit Poenale. Das ist schwer zu schlagen. Allerdings hoere ich Uebernahme-Geruechte. Was passiert mit SLAs bei einem Inhaberwechsel?",
+      "customer_behavior": ["Zeigt Risikoanalyse-Matrix", "Stellt praezise Wenn-Dann-Fragen", "Will Szenarien durchspielen", "Sehr gruendlich"],
+      "hidden_psychology": "40% Echte Risikoanalyse, 30% Sucht Argument gegen Incumbent-Risiko, 30% Will wasserdichte Entscheidungsgrundlage",
+      "correct_approach": {
+        "module": "Modul 33: Status-Quo-Kosten + Modul 32: Wettbewerbs-Differenzierung",
+        "strategy": "Risikoanalyse wuerdigen + Uebernahme-Risiko quantifizieren + Familienunternehmen als Stabilitaetsargument + SLA-Gegenangebot + Paralleltest",
+        "sample_response": "Hervorragende Risikoanalyse. Zum Uebernahme-Szenario: Bei 3 von 4 Uebernahmen im Workwear-Bereich der letzten 5 Jahre wurden SLAs innerhalb von 18 Monaten geaendert. Unsere Stabilitaets-Garantie: 100 Jahre Familienunternehmen, kein Exit-Plan, keine Investoren. Ihre 99,5%-SLA matchen wir mit vertraglich fixierten Poenalen. Zum 67% Wechselrisiko: Paralleltest reduziert das auf unter 15%. Darf ich ein Szenario durchrechnen?",
+        "key_techniques": ["Risiko-Quantifizierung", "Uebernahme-Szenarien", "Stabilitaets-Argument", "Paralleltest"]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihre Risikoanalyse ueberschaetzt das Wechselrisiko.",
+          "why_wrong": "Angriff auf seine Methodik. G-Typ verteidigt seine Arbeit."
+        },
+        {
+          "text": "Geruechte sind keine Fakten.",
+          "why_wrong": "Stimmt, aber G-Typ hat valide Bedenken. Dismissiv."
+        },
+        {
+          "text": "Vertrauen Sie auf uns als Familienunternehmen!",
+          "why_wrong": "Emotionales Argument ohne Daten. G-Typ braucht Beweise."
+        }
+      ],
+      "success_signals": ["Will Uebernahme-Szenarien durchspielen", "Fragt nach Paralleltest-Setup", "Aktualisiert Risikoanalyse"],
+      "fail_signals": ["Sagt 'Meine Analyse steht'", "Unterschreibt beim Incumbent", "Lehnt Szenarien ab"],
+      "scoring": {
+        "framework_adherence": 25,
+        "disg_adaptation": 25,
+        "roi_quantification": 30,
+        "closing_technique": 20
+      }
+    }
+  ]
+}

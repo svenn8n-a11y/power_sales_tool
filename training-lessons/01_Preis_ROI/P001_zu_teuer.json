@@ -1,0 +1,684 @@
+{
+  "objection_id": "P001",
+  "objection_text": "Das ist zu teuer.",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P001_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Betriebsleiter eines mittelstaendischen Bauunternehmens (120 Mitarbeiter). Sie haben gerade die Preisfolie Ihrer Praesentation gezeigt. Der Betriebsleiter schaut kurz auf die Zahl und reagiert sofort.",
+      "customer_says": "Stopp. Das ist zu teuer. Was ist Ihr bester Preis?",
+      "customer_behavior": [
+        "Lehnt sich zurueck, verschraenkt die Arme",
+        "Spricht schnell und direkt",
+        "Blickkontakt fordernd",
+        "Tippt ungeduldig auf den Tisch"
+      ],
+      "hidden_psychology": "Der Betriebsleiter testet, ob der Verkaeufer sofort einknickt. Er ist preisbewusst, aber eigentlich interessiert am Ergebnis. Er will wissen, ob er mit einem starken Partner verhandelt oder einem Anfaenger.",
+      "correct_approach": {
+        "module": "Preis-Wert-Bruecke",
+        "strategy": "Direkt auf ROI umlenken, Bottom-Line-Ergebnis in den Fokus stellen",
+        "sample_response": "Verstehe ich. Lassen Sie mich Ihnen die Bottom Line zeigen: Bei 120 Mitarbeitern verlieren Sie aktuell rund 31.000 Euro pro Jahr durch Schwund, Fehlbestellungen und Verwaltungsaufwand. Unser System eliminiert das. Die Frage ist nicht, was es kostet - sondern was es Sie kostet, es NICHT zu haben. Soll ich Ihnen die Rechnung fuer Ihr Unternehmen konkret aufmachen?",
+        "key_techniques": [
+          "Preiseinwand nicht verteidigen, sondern umlenken",
+          "Konkrete Zahlen fuer sein Unternehmen nennen",
+          "Gegenfrage zur Aktivierung",
+          "Bottom-Line-Sprache fuer D-Typ"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ja, da kann ich Ihnen sicher entgegenkommen. Was waere denn Ihr Wunschpreis?",
+          "why_wrong": "Sofortiges Einknicken signalisiert Schwaeche und zerstoert Vertrauen beim D-Typ. Zeigt, dass der Preis nicht fundiert ist."
+        },
+        {
+          "text": "Unsere Qualitaet hat eben ihren Preis. Wir sind seit ueber 100 Jahren am Markt und...",
+          "why_wrong": "Allgemeine Qualitaetsfloskeln und Firmengeschichte interessieren den D-Typ nicht. Er will Ergebnisse, keine Image-Argumente."
+        },
+        {
+          "text": "Wenn Sie das auf die Laufzeit von 36 Monaten runterbrechen, ist das eigentlich ganz guenstig...",
+          "why_wrong": "Relativieren klingt defensiv. Der D-Typ will keine Beschoenigung, sondern harte Fakten zur Rendite."
+        }
+      ],
+      "success_signals": [
+        "Kunde beugt sich vor und fragt nach Details zur Berechnung",
+        "Kunde nennt eigene Zahlen oder Problembereiche",
+        "Kunde fragt nach Implementierungszeitplan"
+      ],
+      "fail_signals": [
+        "Kunde steht auf oder schaut auf die Uhr",
+        "Kunde sagt 'Schicken Sie mir mal ein Angebot'",
+        "Kunde vergleicht laut mit Wettbewerbspreisen"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweites Gespraech mit dem Geschaeftsfuehrer eines Industrieunternehmens (250 MA). Im ersten Termin war er begeistert, jetzt hat er das Angebot gesehen und ist merklich kuehler. Er hat offenbar mit einem Wettbewerber gesprochen.",
+      "customer_says": "Zu teuer. Und ehrlich gesagt, ich habe letzte Woche ein Angebot von Ihrem Wettbewerber bekommen, das 30 Prozent darunter liegt. Ich brauche eine Entscheidungsgrundlage bis Freitag.",
+      "customer_behavior": [
+        "Legt das Wettbewerbsangebot demonstrativ auf den Tisch",
+        "Spricht noch schneller als beim Ersttermin",
+        "Schaut wiederholt auf die Uhr",
+        "Steht halb, als wuerde er gleich gehen"
+      ],
+      "hidden_psychology": "Der GF will wirklich Ihr System, aber muss den Preis intern rechtfertigen. Das Wettbewerbsangebot nutzt er als Druckmittel. Der Zeitdruck ist real - er hat eine Vorstandssitzung am Freitag.",
+      "correct_approach": {
+        "module": "TCO-Vergleichsanalyse",
+        "strategy": "Wettbewerbsvergleich als Chance nutzen, TCO vs. Stueckpreis differenzieren, Zeitdruck aufgreifen",
+        "sample_response": "Gut, dass Sie vergleichen - genau das wuerde ich auch tun. Lassen Sie uns die beiden Angebote direkt nebeneinander legen. Aber nicht nur den Preis, sondern die Total Cost of Ownership. Was deckt das andere Angebot ab? Implementierung? Schulung? Laufende Prozessoptimierung? Bei unseren Kunden zeigt sich: Das guenstigere Angebot wird oft das teurere, weil die versteckten Kosten erst nach 6 Monaten auftauchen. Ich schlage vor: Ich baue Ihnen bis Mittwoch einen konkreten TCO-Vergleich, den Sie Freitag vorlegen koennen. Fair?",
+        "key_techniques": [
+          "Wettbewerb nicht schlecht reden, sondern systematisch vergleichen",
+          "TCO-Framework einsetzen",
+          "Zeitdruck aufgreifen und Loesung anbieten",
+          "Commitment fuer naechsten Schritt holen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Was genau bietet der Wettbewerber denn an? Zeigen Sie mir mal das Angebot.",
+          "why_wrong": "Wirkt neugierig und unsicher. D-Typen wollen keine Fragerei, sondern proaktive Loesungsvorschlaege."
+        },
+        {
+          "text": "Wir koennen beim Preis sicher noch etwas machen, wenn Sie sich heute entscheiden.",
+          "why_wrong": "Rabatt unter Zeitdruck ist das schlimmste Signal. Zeigt, dass der Originalpreis ueberhoeht war."
+        },
+        {
+          "text": "Unser System ist aber viel umfangreicher und laesst sich nicht direkt vergleichen.",
+          "why_wrong": "Zu vage und defensiv. Der D-Typ will Belege, nicht Behauptungen. Klingt nach Ausrede."
+        }
+      ],
+      "success_signals": [
+        "Kunde stimmt dem TCO-Vergleich zu",
+        "Kunde nennt Details zum Wettbewerbsangebot",
+        "Kunde verschiebt Freitags-Deadline oder laedt Sie dazu ein"
+      ],
+      "fail_signals": [
+        "Kunde besteht auf reinem Preisvergleich",
+        "Kunde sagt 'Matchen Sie den Preis oder wir sind raus'",
+        "Kunde bricht das Gespraech ab"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Verhandlung mit dem Vorstand eines Baukonzerns (480 MA). Im Raum sitzen der CEO (D-Typ), der CFO und der Einkaufsleiter. Der CEO hatte das Projekt intern bereits promotet, jetzt hat der CFO das Budget gekuerzt. Der CEO steht unter Druck, seine Empfehlung zu rechtfertigen.",
+      "customer_says": "Hoeren Sie, ich habe fuer das Projekt gekaempft, aber mit diesen Zahlen kann ich nicht zum Aufsichtsrat gehen. Das ist schlicht zu teuer fuer das, was wir bekommen. Und mein Einkaufsleiter sagt mir, dass es Alternativen gibt, die halb so viel kosten.",
+      "customer_behavior": [
+        "CEO wirkt angespannt, spricht lauter als gewoehnlich",
+        "CFO blaettert demonstrativ in Unterlagen und schuettelt den Kopf",
+        "Einkaufsleiter grinst leicht - er hat ein Gegenangebot",
+        "CEO trommelt nervoes auf den Tisch"
+      ],
+      "hidden_psychology": "Der CEO will das System wirklich, steht aber unter enormem internen Druck. Sein Glaubwuerdigkeit haengt daran. Er braucht Munition, um den CFO zu ueberzeugen. Der wahre Einwand ist nicht der Preis, sondern die Angst vor Gesichtsverlust im Aufsichtsrat.",
+      "correct_approach": {
+        "module": "Stakeholder-Alignment und Executive ROI",
+        "strategy": "CEO als Champion staerken, CFO-taugliche Business-Case-Unterlagen anbieten, Einkaufsvergleich neutralisieren",
+        "sample_response": "Herr Mueller, ich respektiere, dass Sie sich fuer dieses Projekt eingesetzt haben - und das aus gutem Grund. Lassen Sie mich direkt adressieren, was Ihr CFO braucht: einen wasserdichten Business Case. Die Alternativen, die Ihr Einkauf gefunden hat - sind das Systeme oder Produkte? Denn der Preisunterschied erklaert sich dadurch, dass wir nicht Kleidung vergleichen, sondern ein Kleidungsstueck mit einem Management-System. Ich schlage Folgendes vor: Ich erstelle Ihnen eine Aufsichtsrats-taugliche ROI-Analyse mit Ihren konkreten Zahlen - Schwundquoten, Verwaltungskosten, Ausfallzeiten. Damit koennen Sie nicht nur den Preis rechtfertigen, sondern zeigen, dass Nichtstun die teuerste Option ist. Kann ich dafuer morgen eine Stunde mit Ihrem CFO sprechen?",
+        "key_techniques": [
+          "CEO als internen Champion staerken, nicht blossstellen",
+          "System-vs-Produkt-Differenzierung fuer den Einkauf",
+          "CFO-gerechte Unterlagen proaktiv anbieten",
+          "Zugang zum CFO als naechsten Schritt sichern",
+          "Nichtstun als teuerste Option framen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Vielleicht koennen wir den Scope reduzieren und mit einem Pilotprojekt starten, das guenstiger ist?",
+          "why_wrong": "Scope-Reduktion untergr aegbt den CEO, der das volle Projekt promotet hat. Wirkt schwach und bestaetigt den Preis-Einwand."
+        },
+        {
+          "text": "Ich verstehe die Situation. Lassen Sie mich intern pruefen, ob wir beim Preis noch Spielraum haben.",
+          "why_wrong": "Zeigt dem Einkaufsleiter, dass der Preis verhandelbar ist, und dem CFO, dass die Kalkulation nicht solide ist. Untergr aegbt den CEO."
+        },
+        {
+          "text": "Herr Mueller, vertrauen Sie mir, die Investition zahlt sich aus. Unsere anderen Kunden sind alle zufrieden.",
+          "why_wrong": "Vage Versprechen und Vertrauensappelle sind Gift in einer Aufsichtsrats-Vorbereitung. Alle drei Stakeholder brauchen Fakten."
+        }
+      ],
+      "success_signals": [
+        "CEO stimmt dem CFO-Termin zu",
+        "CFO stellt konkrete Fragen zur ROI-Berechnung",
+        "Einkaufsleiter wird gebeten, den Vergleich auf TCO-Basis zu erweitern"
+      ],
+      "fail_signals": [
+        "CEO distanziert sich vom Projekt",
+        "CFO schliesst Unterlagen und sagt 'Das Thema ist durch'",
+        "Einkaufsleiter erhaelt den Auftrag, guenstigere Alternativen zu beschaffen"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Personalleiter eines Handwerksbetriebs (80 MA). Er ist ein geselliger Typ, der viel von seinen Mitarbeitern erzaehlt. Als Sie zum Preis kommen, wird er ploetzlich nachdenklich.",
+      "customer_says": "Oh, das ist ja schon ein ordentlicher Batzen! Ich weiss nicht, ob unser Chef da mitmacht... Aber erzaehlen Sie mal, wie machen das denn Ihre anderen Kunden?",
+      "customer_behavior": [
+        "Zieht die Augenbrauen hoch, lacht nervoes",
+        "Lehnt sich zurueck, faehrt sich durch die Haare",
+        "Bleibt aber offen und freundlich",
+        "Sucht Bestaetigung durch Erfahrungen anderer"
+      ],
+      "hidden_psychology": "Der Personalleiter findet das System toll, hat aber Angst, beim Chef mit einer teuren Empfehlung aufzulaufen. Er braucht Geschichten und soziale Beweise, um sich sicher zu fuehlen.",
+      "correct_approach": {
+        "module": "Social-Proof-Storytelling",
+        "strategy": "Erfolgsgeschichte eines aehnlichen Kunden erzaehlen, emotionalen Nutzen betonen",
+        "sample_response": "Das verstehe ich total! Lassen Sie mich Ihnen erzaehlen, wie es der Firma Berger Bau ging - die sind aehnlich gross wie Sie. Der Personalleiter dort, der Thomas, hatte genau die gleiche Reaktion. Und wissen Sie, was passiert ist? Nach drei Monaten kam er zu mir und sagte: 'Ich bin jetzt der Held bei uns, weil die Jungs auf der Baustelle endlich immer die richtige Kleidung haben und ich nicht mehr jede Woche Bestellungen hinterherjagen muss.' Sein Chef hat ihm sogar eine Praemie gegeben, weil die Kosten um fast 30.000 Euro im Jahr gesunken sind. Soll ich Ihnen zeigen, wie das bei Ihnen aussehen koennte?",
+        "key_techniques": [
+          "Storytelling mit aehnlichem Kunden",
+          "Emotionaler Nutzen - Held im Unternehmen",
+          "Konkretes Ergebnis in der Geschichte",
+          "Einladende Frage zum Weiterdenken"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Der Preis ist absolut marktgerecht. Schauen Sie sich mal die Features im Detail an...",
+          "why_wrong": "Zu sachlich und defensiv fuer den I-Typ. Er braucht emotionale Bestaetigung, keine Feature-Listen."
+        },
+        {
+          "text": "Na ja, guenstig ist es nicht, aber qualitativ top. Sie muessen das als Investition sehen.",
+          "why_wrong": "Bestaetigt die Angst ('guenstig ist es nicht') und klingt belehrend. I-Typen wollen nicht belehrt werden."
+        },
+        {
+          "text": "Am besten rechnen wir das mal genau durch. Hier sind die Zahlen im Detail...",
+          "why_wrong": "Zu analytisch. Der I-Typ will erst emotional ueberzeugt sein, bevor er sich mit Details beschaeftigt."
+        }
+      ],
+      "success_signals": [
+        "Kunde laechelt und fragt nach der Firma Berger Bau",
+        "Kunde erwaehnt eigene Probleme mit der aktuellen Loesung",
+        "Kunde fragt, ob er den Chef zum naechsten Termin mitbringen soll"
+      ],
+      "fail_signals": [
+        "Kunde wechselt das Thema und redet ueber Unverbindliches",
+        "Kunde sagt 'Schicken Sie mir mal Unterlagen'",
+        "Kunde wird einsilbig und distanziert"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Follow-up-Termin mit dem HR-Direktor eines Tiefbauunternehmens (180 MA). Er war beim letzten Termin Feuer und Flamme, hat aber inzwischen mit Kollegen gesprochen, die skeptisch sind. Er ist hin- und hergerissen zwischen Begeisterung und sozialer Anpassung.",
+      "customer_says": "Also, ich finde das ja super, wirklich! Aber meine Kollegen in der Geschaeftsleitung sagen alle, das sei zu teuer. Und der Peter aus der Buchhaltung meint, wir sollten lieber was Guenstigeres nehmen. Ich will ja nicht der sein, der das teure Ding durchdrueckt...",
+      "customer_behavior": [
+        "Gestikuliert viel, wirkt aufgewuehlt",
+        "Lacht zwischendurch nervoes",
+        "Schaut immer wieder zur Tuer, als ob jemand reinkommen koennte",
+        "Spricht schnell und wechselt zwischen Begeisterung und Zweifel"
+      ],
+      "hidden_psychology": "Der HR-Direktor liebt das System, hat aber Angst vor sozialer Ausgrenzung, wenn er als Verschwender dasteht. Er braucht eine Geschichte, die ihn zum visionaeren Held macht, nicht zum teuren Spinner.",
+      "correct_approach": {
+        "module": "Reframing-durch-Vision",
+        "strategy": "Den Kunden als visionaeren Leader positionieren, der das Richtige fuer das Team tut",
+        "sample_response": "Wissen Sie was, Herr Lange - genau SO faengt Innovation an! Jemand sieht, was andere noch nicht sehen. Stellen Sie sich mal vor: In sechs Monaten stehen Sie in der Geschaeftsleitungssitzung und praesentieren, dass Ihre Abteilung 35.000 Euro eingespart hat, die Mitarbeiterzufriedenheit gestiegen ist und die Ausfallzeiten wegen fehlender PSA auf Null sind. Was glauben Sie, was Ihre Kollegen dann sagen? Die werden fragen: Wie hast du das geschafft? Und wissen Sie, was der Peter aus der Buchhaltung sagen wird? 'Gut, dass der Lange sich durchgesetzt hat.' Darf ich Ihnen helfen, die Geschichte so aufzubereiten, dass Ihre Kollegen sie verstehen?",
+        "key_techniques": [
+          "Vision einer positiven Zukunft malen",
+          "Sozialen Status als Innovator aufbauen",
+          "Konkrete Zahlen in die Story einbauen",
+          "Hilfe bei der internen Ueberzeugung anbieten"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Na ja, Ihre Kollegen kennen ja auch nicht alle Details. Vielleicht sollten wir nochmal eine Praesentation machen?",
+          "why_wrong": "Stellt die Kollegen als uninformiert dar - das verletzt den Harmonie-Wunsch des I-Typs."
+        },
+        {
+          "text": "Peter aus der Buchhaltung vergleicht wahrscheinlich Aepfel mit Birnen. Unser System ist kein einfacher Liefervertrag.",
+          "why_wrong": "Peters Meinung abzuwerten verletzt die Beziehungsorientierung des I-Typs. Er mag Peter!"
+        },
+        {
+          "text": "Letztlich ist es Ihre Entscheidung als HR-Direktor. Stehen Sie zu Ihrer Ueberzeugung.",
+          "why_wrong": "Zu konfrontativ. Der I-Typ will nicht allein kaempfen, er will Harmonie und Konsens."
+        }
+      ],
+      "success_signals": [
+        "Kunde beginnt zu laecheln und malt die Zukunftsvision weiter aus",
+        "Kunde fragt, wie er die Geschaeftsleitung ueberzeugen kann",
+        "Kunde schlaegt vor, einen gemeinsamen Termin zu machen"
+      ],
+      "fail_signals": [
+        "Kunde zieht sich emotional zurueck",
+        "Kunde sagt 'Ich rede nochmal mit den anderen'",
+        "Kunde vermeidet Commitment und redet ueber anderes"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Abschlussverhandlung mit dem charismatischen Gruender eines Bauunternehmens (300 MA). Er hatte das Projekt im Alleingang angestossen und seine Fuehrungskraefe begeistert. Jetzt, kurz vor Unterschrift, hat ein langjaaehriger Freund und Unternehmer ihn gewarnt, dass solche Systeme 'Geldverschwendung' seien. Der Gruender ist verunsichert und emotional aufgewuehlt.",
+      "customer_says": "Ich war ja total ueberzeugt, aber dann hat mir mein Freund Hans - der hat selbst drei Firmen - gesagt, das sei Geldverschwendung und ich solle nicht auf Verkaeufer hoeren. Und jetzt denke ich... vielleicht hat er Recht? Das ist echt viel Geld, und wenn das schiefgeht, dann stehe ich als Idiot da. Verstehen Sie mich nicht falsch, ich mag Sie und Ihr Team, aber...",
+      "customer_behavior": [
+        "Redet schnell und chaotisch, springt zwischen Themen",
+        "Gestikuliert wild, steht zwischendurch auf",
+        "Wird emotional, Stimme schwankt zwischen laut und leise",
+        "Sucht persoenliche Rueckversicherung durch Blickkontakt"
+      ],
+      "hidden_psychology": "Der Gruender ist emotional zerrissen zwischen seiner eigenen Begeisterung und der Meinung seines vertrauten Freundes. Sein Ego ist verletzt - er fuehlt sich manipuliert. Hinter allem steht die Angst, vor seinem sozialen Umfeld als naiv dazustehen.",
+      "correct_approach": {
+        "module": "Emotionale Validation und Peer-Referenz",
+        "strategy": "Emotionen validieren, Hans' Perspektive wuerdigen, dann mit konkreter Peer-Story umrahmen, Entscheidungsautonomie staerken",
+        "sample_response": "Herr Weber, erstmal: Ich finde es klasse, dass Sie so offen sind. Und Ihr Freund Hans - der meint es gut, das ist klar. Und wissen Sie was? Er hat sogar teilweise Recht! Es gibt tatsaechlich viele Systeme da draussen, die Geldverschwendung sind. Wissen Sie, was der Unterschied ist? Lassen Sie mich Ihnen von Rolf Brenner erzaehlen - auch Gruender, auch 'Bauchmensch' wie Sie. Der hat vor zwei Jahren genauso dagesessen, gleiche Zweifel. Heute sagt er: Die Entscheidung fuer das System war eine der besten, die er je getroffen hat. Nicht wegen der 40.000 Euro Ersparnis, sondern weil seine Leute endlich professionell ausgestattet sind und er sich nicht mehr mit dem Kleidungschaos befassen muss. Ich schlage Ihnen etwas vor: Rufen Sie Rolf an. Gruender zu Gruender. Kein Verkaeufer dazwischen. Dann entscheiden SIE, was richtig ist. Fair?",
+        "key_techniques": [
+          "Hans' Warnung validieren statt entwerten",
+          "Differenzierung: nicht alle Systeme sind gleich",
+          "Peer-Referenz auf Augenhhoehe (Gruender zu Gruender)",
+          "Kontrolle zurueckgeben: Der Kunde entscheidet selbst",
+          "Direktkontakt zu Referenz anbieten"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihr Freund Hans kennt unser System ja gar nicht. Woher will er das beurteilen?",
+          "why_wrong": "Hans anzugreifen ist fatal - er ist ein enger Vertrauter. Der I-Typ wird ihn verteidigen und sich gegen Sie wenden."
+        },
+        {
+          "text": "Wir haben ueber 500 zufriedene Kunden, hier sind die Referenzen und Zahlen...",
+          "why_wrong": "Anonyme Masse ueberzeugt einen emotionalen Gruender nicht. Er braucht persoenliche Geschichten, nicht Statistiken."
+        },
+        {
+          "text": "Vielleicht sollten wir das Projekt kleiner starten, damit das Risiko geringer ist?",
+          "why_wrong": "Wirkt, als ob Sie selbst nicht ueberzeugt sind. Bestaetigt die Angst, dass das Projekt scheitern koennte."
+        }
+      ],
+      "success_signals": [
+        "Kunde will Rolf Brenners Nummer haben",
+        "Kunde wird ruhiger und sagt 'Ja, das macht Sinn'",
+        "Kunde erwaehnt, dass er Hans von der Sache erzaehlen will"
+      ],
+      "fail_signals": [
+        "Kunde sagt 'Ich muss das erstmal sacken lassen'",
+        "Kunde wird emotional verschlossen und spricht leiser",
+        "Kunde erwaehnt Hans' Meinung als endgueltiges Urteil"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit der Leiterin der Verwaltung eines Bauunternehmens (90 MA). Sie wurde von ihrem Chef gebeten, sich das System anzuschauen. Sie ist vorsichtig und moechte nichts Falsches entscheiden.",
+      "customer_says": "Das klingt ja alles ganz gut, aber... das ist schon viel Geld. Ich weiss nicht, ob wir das stemmen koennen. Vielleicht sollten wir erstmal abwarten und schauen, wie sich das entwickelt?",
+      "customer_behavior": [
+        "Spricht leise und zoegerlich",
+        "Vermeidet direkten Blickkontakt",
+        "Haelt sich an ihrer Kaffeetasse fest",
+        "Nickt haeufig, sagt aber wenig von sich aus"
+      ],
+      "hidden_psychology": "Die Verwaltungsleiterin hat Angst vor einer Fehlentscheidung. Sie fuehlt sich nicht mandatiert, eine so grosse Entscheidung zu treffen. Der Preis ist ein vorgeschobenes Argument - eigentlich braucht sie Sicherheit und Rueckendeckung.",
+      "correct_approach": {
+        "module": "Sicherheits-Anker",
+        "strategy": "Risiko minimieren, Schritt-fuer-Schritt-Ansatz aufzeigen, Sicherheit geben",
+        "sample_response": "Frau Schmidt, ich verstehe Ihre Vorsicht total - das zeigt, wie verantwortungsvoll Sie mit den Ressourcen Ihres Unternehmens umgehen. Und genau deshalb moechte ich Ihnen einen Vorschlag machen, der fuer Sie sicher ist: Wir gehen das Schritt fuer Schritt an. Zuerst machen wir gemeinsam eine kostenlose Bestandsaufnahme, damit Sie ganz genau sehen, wo bei Ihnen aktuell die versteckten Kosten liegen. Dann koennen Sie mit Ihrem Chef in aller Ruhe entscheiden, ob und wie Sie weitergehen moechten. Sie gehen kein Risiko ein. Waere das ein guter erster Schritt fuer Sie?",
+        "key_techniques": [
+          "Vorsicht loben statt kritisieren",
+          "Risiko durch Stufenplan reduzieren",
+          "Kostenlose Bestandsaufnahme als unverbindlichen Einstieg",
+          "Entscheidungsdruck nehmen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Sie sollten sich das nicht durch die Lappen gehen lassen! Wir haben gerade eine Sonderaktion.",
+          "why_wrong": "Dringlichkeit und FOMO erzeugen bei S-Typen Panik, nicht Motivation. Sie wird sich noch mehr zurueckziehen."
+        },
+        {
+          "text": "Abwarten ist leider keine Option - jeder Monat kostet Sie ueber 2.000 Euro.",
+          "why_wrong": "Zu direkt und druckvoll fuer den S-Typ. Sie fuehlt sich unter Druck gesetzt und bloGkiert."
+        },
+        {
+          "text": "Lassen Sie uns die Zahlen im Detail durchgehen, dann sehen Sie, dass es sich rechnet.",
+          "why_wrong": "Ueberforderung mit Details bevor die emotionale Sicherheit hergestellt ist. Der S-Typ braucht zuerst Vertrauen."
+        }
+      ],
+      "success_signals": [
+        "Kundin entspannt sich sichtbar und stellt Fragen",
+        "Kundin fragt, was fuer die Bestandsaufnahme noetig ist",
+        "Kundin erwaehnt ihren Chef positiv und will ihn einbeziehen"
+      ],
+      "fail_signals": [
+        "Kundin wird noch stiller und nickt nur noch",
+        "Kundin sagt 'Ich ueberleg mir das mal'",
+        "Kundin schaut wiederholt auf die Uhr"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweites Gespraech mit dem Lagerleiter eines Industriebetriebs (150 MA). Er war im Ersttermin vorsichtig positiv, hat aber inzwischen mit seinem Team gesprochen. Einige Mitarbeiter haben Bedenken geaeussert. Er will niemanden uebergehen.",
+      "customer_says": "Also... das mit dem Preis... mein Team findet das auch ganz schoen viel. Die machen sich Sorgen, dass dann an anderer Stelle gespart werden muss. Und ehrlich gesagt, wir haben uns an unser jetziges System gewoehnt. Vielleicht ist das gar nicht so schlecht, wie es aussieht?",
+      "customer_behavior": [
+        "Spricht noch leiser als beim Ersttermin",
+        "Schaut immer wieder auf sein Handy - wartet auf Nachrichten vom Team",
+        "Redet von 'wir' statt 'ich'",
+        "Haende unter dem Tisch, koerperlich verschlossen"
+      ],
+      "hidden_psychology": "Der Lagerleiter sieht die Vorteile, hat aber Angst, sein Team gegen sich aufzubringen. Die Preisbedenken sind ein Echo seiner Mitarbeiter. Sein eigentlicher Einwand ist die Angst vor Veraenderung und Teamkonflikt.",
+      "correct_approach": {
+        "module": "Team-Integration und sanfte Transition",
+        "strategy": "Team-Perspektive wuerdigen, gemeinsamen Uebergang aufzeigen, bestehende Gewohnheiten respektieren",
+        "sample_response": "Herr Bauer, es spricht fuer Sie, dass Sie Ihr Team einbeziehen - das machen nicht viele Fuehrungskraefte. Und die Sorgen Ihrer Leute sind berechtigt. Darf ich Ihnen erzaehlen, wie wir solche Uebergaenge bei anderen Teams gestaltet haben? Wir aendern nicht alles auf einmal. Wir starten mit einer kleinen Gruppe, die das System testet - freiwillig, kein Zwang. Wenn Ihr Team sieht, dass die Kollegen zufrieden sind und weniger Stress haben, kommt der Rest von allein. Und das Schoenste: Die 25.000 Euro, die Sie im Jahr einsparen, koennen Sie zum Teil direkt in Dinge investieren, die Ihrem Team wichtig sind. Was meinen Sie - welche drei Leute in Ihrem Team waeren am offensten fuer einen Test?",
+        "key_techniques": [
+          "Team-Fuehrung loben",
+          "Freiwillige Pilotgruppe statt Zwang",
+          "Einsparungen als Investition ins Team framen",
+          "Konkrete Frage nach den Offensten im Team"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihr Team versteht vermutlich nicht den ganzen Umfang des Systems. Lassen Sie mich denen das mal erklaeren.",
+          "why_wrong": "Impliziert, dass das Team inkompetent ist - fatal beim teamorientierten S-Typ."
+        },
+        {
+          "text": "An dem alten System festzuhalten kostet Sie langfristig mehr. Hier sind die Zahlen...",
+          "why_wrong": "Wertet das bestehende System ab, an dem das Team haengt. S-Typen empfinden das als Angriff."
+        },
+        {
+          "text": "Letztlich muessen Sie als Fuehrungskraft die Entscheidung treffen, auch wenn nicht alle einverstanden sind.",
+          "why_wrong": "Isoliert den S-Typ von seinem Team und erzwingt Konfrontation - sein schlimmster Albtraum."
+        }
+      ],
+      "success_signals": [
+        "Kunde nennt konkret Teammitglieder fuer die Pilotgruppe",
+        "Kunde fragt nach dem Zeitplan fuer den Uebergang",
+        "Kunde laechelt bei der Idee, Einsparungen ins Team zu investieren"
+      ],
+      "fail_signals": [
+        "Kunde sagt 'Ich muss nochmal mit dem Team reden'",
+        "Kunde vergleicht mit dem alten System als 'gut genug'",
+        "Kunde weicht auf unverbindliche Aussagen aus"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Kritisches Gespraech mit dem langjaaehrigen Betriebsleiter (22 Jahre im Unternehmen) eines Bauunternehmens (200 MA). Er wurde vom neuen Geschaeftsfuehrer beauftragt, das System zu evaluieren, fuehlt sich aber uebergangen. Er sieht das Projekt als Bedrohung seiner etablierten Prozesse und seiner Position.",
+      "customer_says": "Wissen Sie, ich mache das hier seit 22 Jahren und wir sind immer gut gefahren. Der neue Chef meint jetzt, alles muss digital werden. Und dann kommen Sie mit diesen Preisen... Wir haben unser Kleidungsmanagement immer selbst gemacht, und mein Team ist zufrieden. Ich will nicht, dass jetzt alles auf den Kopf gestellt wird, nur weil irgendwer meint, das muesste teurer und moderner sein.",
+      "customer_behavior": [
+        "Spricht bedaechtig, macht lange Pausen",
+        "Verschraenkt Arme, sitzt fest in seinem Stuhl",
+        "Stimme wird leiser bei 'der neue Chef'",
+        "Blickt auf alte Ordner in seinem Regal - sein bewaehrtes System"
+      ],
+      "hidden_psychology": "Der Betriebsleiter fuehlt sich bedroht: Seine Kompetenz wird infrage gestellt, seine Erfahrung abgewertet. Der Preiseinwand ist ein Vorwand - er hat Angst, durch ein digitales System ersetzbar oder unwichtig zu werden. Er braucht die Sicherheit, dass er Teil der Loesung ist, nicht das Problem.",
+      "correct_approach": {
+        "module": "Legacy-Respekt und Integrations-Strategie",
+        "strategy": "Erfahrung und Leistung wuerdigen, ihn als unverzichtbaren Teil der Loesung positionieren, System als Erweiterung seiner Arbeit framen",
+        "sample_response": "Herr Krause, 22 Jahre - das ist beeindruckend. Und dass Ihr Team zufrieden ist, zeigt mir, dass Sie Ihre Sache richtig gut machen. Ehrlich gesagt, genau deshalb bin ich hier: Nicht weil Sie etwas falsch machen, sondern weil Ihr Wissen der Schluessel ist. Lassen Sie mich erklaeren, was ich meine: Unser System ersetzt nicht, was Sie aufgebaut haben - es digitalisiert es. Ihre Erfahrung, Ihre Prozesse, Ihr Wissen - das fliesst alles rein. Aber statt dass alles nur in Ihrem Kopf und in diesen Ordnern steckt, ist es fuer alle zugaenglich und abgesichert. Und was den Preis angeht: Wir haben mal bei einem aehnlichen Unternehmen geschaut - die hatten 23.000 Euro versteckte Kosten im Jahr, die keiner gesehen hat. Nicht weil jemand schlecht gearbeitet hat, sondern weil die Prozesse manuell einfach nicht sichtbar machen, wo Geld versickert. Darf ich Ihnen zeigen, wie das bei Ihnen aussehen koennte? Ganz in Ruhe, Schritt fuer Schritt?",
+        "key_techniques": [
+          "Erfahrung explizit wuerdigen und als Wert anerkennen",
+          "System als Erweiterung, nicht Ersatz positionieren",
+          "Wissenstransfer als Staerkung seiner Position framen",
+          "Versteckte Kosten als systembedingtes Problem, nicht persoenliches Versagen",
+          "Tempo und Kontrolle dem S-Typ ueberlassen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "In 22 Jahren hat sich aber auch die Welt veraendert. Digitalisierung ist nicht mehr optional.",
+          "why_wrong": "Entwertet seine gesamte Berufserfahrung. Der S-Typ fuehlt sich angegriffen und wird sich verschliessen."
+        },
+        {
+          "text": "Der neue Geschaeftsfuehrer hat schon Recht - moderne Unternehmen brauchen digitale Systeme.",
+          "why_wrong": "Stellt sich auf die Seite des 'neuen Chefs' und verstaerkt das Gefuehl, uebergangen zu werden."
+        },
+        {
+          "text": "Vielleicht koennen wir parallel fahren - Ihr altes System und unser neues nebeneinander.",
+          "why_wrong": "Doppelte Systeme bedeuten doppelte Arbeit - das Team wird ueberfoedert und der Betriebsleiter verantwortlich gemacht."
+        }
+      ],
+      "success_signals": [
+        "Betriebsleiter beginnt von seinen Prozessen zu erzaehlen",
+        "Er fragt, wie sein Wissen ins System einfliessen kann",
+        "Er schlaegt vor, es mal fuer eine Abteilung zu testen"
+      ],
+      "fail_signals": [
+        "Er verweist auf den neuen GF und distanziert sich",
+        "Er wiederholt 'Das haben wir schon immer so gemacht'",
+        "Er fragt nach schriftlichen Unterlagen zum 'Weiterleiten'"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Controller eines mittelstaendischen Industrieunternehmens (100 MA). Er hat vorab detaillierte Unterlagen angefordert und kommt mit einer Exceltabelle voller Fragen zum Termin.",
+      "customer_says": "Ich habe mir Ihre Preisliste angesehen. Bei 100 Mitarbeitern und der von Ihnen genannten Preisstaffel komme ich auf einen Jahreswert, der 35 Prozent ueber unserem aktuellen Etat fuer Arbeitskleidung liegt. Koennen Sie mir erklaeren, wie sich das rechnet?",
+      "customer_behavior": [
+        "Sitzt aufrecht, hat alle Unterlagen sortiert vor sich",
+        "Macht sich handschriftliche Notizen",
+        "Spricht langsam und praezise",
+        "Wartet geduldig auf vollstaendige Antworten"
+      ],
+      "hidden_psychology": "Der Controller ist nicht prinzipiell gegen das System, aber er braucht eine wasserdichte Kalkulation. Sein Job ist es, Zahlen zu hinterfragen. Er respektiert fundierte Antworten und verachtet schwammige Aussagen.",
+      "correct_approach": {
+        "module": "Datenbasierte TCO-Analyse",
+        "strategy": "Seinen Vergleichsrahmen erweitern: Etat Arbeitskleidung vs. Gesamtkosten Kleidungsmanagement",
+        "sample_response": "Gute Analyse, Herr Dr. Fischer. Und Ihre Zahl stimmt - isoliert auf den Etat Arbeitskleidung betrachtet. Aber genau da liegt der Denkfehler, den wir bei 90 Prozent unserer Interessenten sehen: Der Etat erfasst nur die direkten Beschaffungskosten. Die Daten aus unseren Implementierungen zeigen ein anderes Bild. Darf ich Ihnen die vollstaendige Kostenstruktur aufzeigen? Die setzt sich zusammen aus: Erstens, Schwund und Verlust - durchschnittlich 8 Prozent des Bestands pro Jahr. Zweitens, Verwaltungsaufwand - im Schnitt 4,2 Stunden pro Woche bei 100 Mitarbeitern. Drittens, Fehlbestellungen und Retouren - etwa 12 Prozent des Bestellvolumens. Viertens, PSA-Compliance-Risiken - potenzielle Bussgeldkosten. Wenn wir diese vier Bloecke addieren, kommen wir auf die 25.875 Euro versteckte Jahreskosten. Soll ich Ihnen unser Kalkulationstool zeigen, damit Sie mit Ihren eigenen Zahlen rechnen koennen?",
+        "key_techniques": [
+          "Seine Analyse bestaetigen, dann erweitern",
+          "Vergleichsrahmen von Etat auf TCO vergroessern",
+          "Konkrete Datenpunkte und Prozentsaetze nennen",
+          "Eigenes Kalkulationstool anbieten fuer Kontrolle"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Der Preis relativiert sich, wenn Sie die Gesamtvorteile betrachten. Unsere Kunden sparen langfristig alle.",
+          "why_wrong": "Zu vage, keine konkreten Zahlen. Der G-Typ verlangt Praezision, nicht Versprechungen."
+        },
+        {
+          "text": "35 Prozent mehr klingt viel, aber bedenken Sie die Qualitaet und den Service, den Sie dafuer bekommen.",
+          "why_wrong": "Qualitaet und Service sind keine messbaren Gegenargumente fuer einen Controller. Er will Zahlen."
+        },
+        {
+          "text": "Lassen Sie uns das Ganze erstmal ausprobieren, dann sehen Sie die Ergebnisse in der Praxis.",
+          "why_wrong": "Ein Controller trifft keine Entscheidung auf Basis von 'ausprobieren'. Er braucht die Rechnung VORHER."
+        }
+      ],
+      "success_signals": [
+        "Kunde oeffnet sein Kalkulationstool oder seine Excel",
+        "Kunde fragt nach den Datenquellen der Benchmarks",
+        "Kunde bittet um das Kalkulationstool zum Selbstrechnen"
+      ],
+      "fail_signals": [
+        "Kunde notiert 'nicht nachvollziehbar' auf seinen Unterlagen",
+        "Kunde fragt nach anderen Anbietern mit transparenterer Preisstruktur",
+        "Kunde klappt seine Mappe zu"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweites Gespraech mit dem technischen Leiter eines Tiefbauunternehmens (200 MA). Er hat nach dem Ersttermin eine eigene Vergleichsanalyse erstellt und kommt mit konkreten Gegenrechnungen.",
+      "customer_says": "Ich habe Ihre Zahlen nachgerechnet. Ihre Annahme von 8 Prozent Schwundrate ist fuer unsere Branche zu hoch - wir liegen laut meiner Auswertung bei maximal 4 Prozent. Und die Verwaltungszeiten, die Sie ansetzen, kann ich nicht nachvollziehen. Wenn ich realistisch rechne, ist Ihr System zu teuer.",
+      "customer_behavior": [
+        "Legt seine eigene Analyse auf den Tisch - sauber formatiert",
+        "Zeigt mit dem Stift auf konkrete Zeilen in seiner Berechnung",
+        "Spricht ruhig aber bestimmt",
+        "Erwartet punkt-fuer-punkt Entgegnung"
+      ],
+      "hidden_psychology": "Der technische Leiter hat genuegend Interesse, um eine eigene Analyse zu erstellen - das ist ein starkes Kaufsignal. Aber er muss sicher sein, dass die Grundannahmen stimmen. Er testet, ob der Verkaeufer wirklich kompetent ist oder nur Marketingzahlen wiedergibt.",
+      "correct_approach": {
+        "module": "Daten-Validierung und gemeinsame Analyse",
+        "strategy": "Seine Analyse respektieren, gemeinsam die Luecken in der Datenerfassung aufdecken, Mess-Methodik hinterfragen",
+        "sample_response": "Herr Wagner, Respekt - das ist eine saubere Analyse. Lassen Sie uns die gemeinsam durchgehen, Punkt fuer Punkt. Zur Schwundrate: Ihre 4 Prozent basieren auf welcher Erfassung? Bei den meisten Unternehmen, die wir analysiert haben, ist das erfasste Schwundinventar deutlich niedriger als der tatsaechliche - weil Schwund, der nicht dokumentiert wird, unsichtbar bleibt. Unser Benchmark von 8 Prozent kommt aus Vorher-Nachher-Messungen bei 47 implementierten Kunden. Zum Verwaltungsaufwand: Haben Sie auch die dezentralen Taetigkeiten erfasst? Also wenn Bauleiter auf der Baustelle Listen fuehren, wenn die Buchhaltung Einzelrechnungen verarbeitet, wenn Mitarbeiter in der Mittagspause zur Ausgabe gehen? Mein Vorschlag: Wir machen bei Ihnen eine 2-Wochen-Messung mit unserem Prozess-Audit-Tool. Kostenlos. Dann haben wir beide belastbare Zahlen. Einverstanden?",
+        "key_techniques": [
+          "Seine Arbeit anerkennen und ernst nehmen",
+          "Mess-Methodik als blinden Fleck aufzeigen",
+          "Eigene Datenbasis transparent machen (47 Kunden)",
+          "Gemeinsame Messung als objektiven Weg vorschlagen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Unsere Zahlen basieren auf Branchendurchschnitten und sind vielfach bestaetigt. Ihre interne Messung ist vermutlich unvollstaendig.",
+          "why_wrong": "Direkte Konfrontation mit seiner Analyse beleidigt den G-Typ. Er hat Zeit und Sorgfalt investiert."
+        },
+        {
+          "text": "Selbst wenn wir Ihre Zahlen nehmen, spart das System immer noch Geld. Schauen Sie...",
+          "why_wrong": "Seine Zahlen einfach zu akzeptieren, ohne die Methodik zu hinterfragen, wirkt fachlich unsicher."
+        },
+        {
+          "text": "Zahlen hin oder her - am Ende zaehlt, was unsere zufriedenen Kunden sagen.",
+          "why_wrong": "Ein Analytiker, der eine eigene Berechnung mitbringt, will KEINE Testimonials. Das ist fast beleidigend."
+        }
+      ],
+      "success_signals": [
+        "Kunde stimmt der 2-Wochen-Messung zu",
+        "Kunde gibt zu, dass dezentrale Taetigkeiten nicht erfasst sind",
+        "Kunde fragt nach der Methodik des Prozess-Audits"
+      ],
+      "fail_signals": [
+        "Kunde besteht auf seinen eigenen Zahlen ohne Diskussion",
+        "Kunde hinterfragt die Glaubwuerdigkeit der 47-Kunden-Datenbasis",
+        "Kunde sagt 'Die Zahlen sprechen fuer sich' und schliesst ab"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P001_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Entscheidungs-Meeting mit dem Leiter Controlling und dem Leiter Qualitaetsmanagement eines Industriekonzerns (450 MA). Beide sind analytische Typen. Der Controller hat eine 15-seitige Vergleichsanalyse erstellt, der QM-Leiter hat ISO-Compliance-Bedenken. Sie widersprechen sich teilweise gegenseitig, aber einigen sich darauf, dass es zu teuer ist.",
+      "customer_says": "Controller: 'Herr Kollege, ich habe hier eine vollstaendige TCO-Analyse ueber 5 Jahre. Selbst im Best Case sehe ich erst nach 38 Monaten einen Break-Even. Das liegt deutlich ueber unserer Amortisationsvorgabe von 24 Monaten.' QM-Leiter: 'Und ich habe noch ein anderes Problem: Wie stellen Sie sicher, dass das System unsere ISO 45001-Anforderungen erfuellt? Denn wenn wir dafuer zusaetzlich zertifizieren muessen, steigen die Kosten nochmal.'",
+      "customer_behavior": [
+        "Controller zeigt seine 15-seitige Analyse auf dem Beamer",
+        "QM-Leiter blaettert in einem ISO-Handbuch",
+        "Beide machen sich unabhaengig voneinander Notizen",
+        "Gelegentlich tauschen sie kritische Blicke aus"
+      ],
+      "hidden_psychology": "Beide wollen fachlich glaenzen und haben sich akribisch vorbereitet. Der Controller sieht das Projekt als Risiko fuer seine Budgetplanung. Der QM-Leiter sieht es als Risiko fuer seine Zertifizierung. Beide muessen individuell ueberzeugt werden, haben aber unterschiedliche Entscheidungskriterien. Der versteckte Einwand: Beide haben Angst, dass das Projekt ihnen Mehrarbeit macht.",
+      "correct_approach": {
+        "module": "Multi-Stakeholder-Datenanalyse",
+        "strategy": "Beide Analysen separat wuerdigen, TCO-Modell des Controllers korrigieren, ISO-Compliance als Kostenvorteil framen, individuelle Arbeitsentlastung aufzeigen",
+        "sample_response": "Beeindruckend gruendlich, meine Herren. Lassen Sie mich beide Punkte strukturiert adressieren. Herr Berger, zu Ihrer TCO-Analyse: Ich sehe, dass Sie die direkten Kosten vollstaendig erfasst haben. Darf ich drei Kostenposten ergaenzen, die in klassischen TCO-Modellen oft fehlen? Erstens: Opportunitaetskosten der Verwaltungszeit - bei 450 MA typischerweise 8,5 Personenstunden pro Woche. Zweitens: Compliance-Risiko-Kosten - ein PSA-Verstoss kostet im Schnitt 15.000 Euro. Drittens: Mitarbeiter-Fluktuation durch Unzufriedenheit mit der Ausstattung - durchschnittlich 0,3 Prozent. Mit diesen drei Faktoren verschiebt sich Ihr Break-Even auf 19 Monate. Herr Dr. Scholz, zu ISO 45001: Unser System ist bereits ISO-45001-konform und dokumentiert die PSA-Zuweisung lueckenlos. Das bedeutet fuer Sie: Ihr naechstes Audit wird nicht schwieriger, sondern einfacher, weil die Dokumentation automatisch laeuft. Darf ich Ihnen beiden jeweils ein individuelles Fact-Sheet erstellen - eins fuer die erweiterte TCO, eins fuer die ISO-Compliance-Dokumentation?",
+        "key_techniques": [
+          "Beide Stakeholder einzeln ansprechen",
+          "TCO-Modell respektvoll erweitern, nicht korrigieren",
+          "ISO-Compliance als Vorteil umdrehen",
+          "Individuelle Fact-Sheets als naechsten Schritt",
+          "Verborgene Kosten mit Branchenbenchmarks belegen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihre Analyse ist leider unvollstaendig. Die versteckten Kosten muessen Sie noch einrechnen.",
+          "why_wrong": "Einem G-Typ zu sagen, seine Analyse sei unvollstaendig, ist eine persoenliche Beleidigung seiner Kompetenz."
+        },
+        {
+          "text": "ISO-Compliance und Kosten sind zwei getrennte Themen. Lassen Sie uns eins nach dem anderen klaeren.",
+          "why_wrong": "In Wahrheit haengen sie zusammen. Beide Themen zu trennen zeigt mangelndes Systemverstaendnis."
+        },
+        {
+          "text": "Viele unserer Kunden hatten aehnliche Bedenken und sind heute gluecklich. Hier sind ein paar Referenzen...",
+          "why_wrong": "Zwei Analytiker mit einer 15-seitigen Analyse und ISO-Handbuch wollen keine Referenz-Anekdoten. Sie wollen Daten."
+        }
+      ],
+      "success_signals": [
+        "Controller fragt nach den Datenquellen fuer die drei ergaenzenden Kostenposten",
+        "QM-Leiter will die ISO-Zertifizierungsdokumentation sehen",
+        "Beide stimmen den individuellen Fact-Sheets zu"
+      ],
+      "fail_signals": [
+        "Controller korrigiert die Zahlen sofort und bleibt bei seinem Ergebnis",
+        "QM-Leiter bezweifelt die ISO-Konformitaet ohne Pruefzertifikat",
+        "Beide schauen sich an und schuetteln den Kopf"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    }
+  ]
+}

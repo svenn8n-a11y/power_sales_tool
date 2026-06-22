@@ -1,0 +1,296 @@
+{
+  "objection_id": "P003",
+  "objection_text": "Andere Anbieter sind billiger.",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P003_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Einkaufsleiter eines Tiefbauunternehmens (70 MA). Er hat bereits Angebote von zwei Wettbewerbern eingeholt und legt diese auf den Tisch.",
+      "customer_says": "Ihr Wettbewerber X ist 20% billiger. Warum sollte ich mehr zahlen?",
+      "customer_behavior": ["Legt Wettbewerbsangebote demonstrativ hin", "Verschraenkt Arme", "Direkter Blick", "Wartet auf Reaktion"],
+      "hidden_psychology": "Klassische Verhandlungstaktik. Der Einkaufsleiter MUSS guenstige Preise durchsetzen - das ist sein Job. Er weiss dass guenstig nicht gleich gut ist, will aber testen.",
+      "correct_approach": {
+        "module": "TCO-Vergleichsanalyse",
+        "strategy": "Stueckpreis vs. Gesamtkosten differenzieren und versteckte Kosten des Billiganbieters aufdecken",
+        "sample_response": "Gute Frage. Darf ich die Angebote mal kurz sehen? [Schaut] Hier fehlt einiges: Implementierung, Schulung, laufender Support, Prozessoptimierung. Rechnen wir das mal durch: Bei 70 Mitarbeitern und einer Fehlerquote von 12% beim Billiganbieter reden wir ueber 4.200 Euro Zusatzkosten im Jahr. Plus 150 Euro pro MA fuer manuelle Verwaltung. Am Ende zahlen Sie 7.250 Euro MEHR als bei uns. Wollen wir das schwarz auf weiss nebeneinanderlegen?",
+        "key_techniques": ["Wettbewerbsangebot analysieren statt ignorieren", "TCO vs. Stueckpreis", "Versteckte Kosten benennen", "Konkrete Zahlen"]
+      },
+      "wrong_responses": [
+        {"text": "Qualitaet hat eben ihren Preis.", "why_wrong": "Floskel. D-Typ will Fakten, nicht Marketingsprueche."},
+        {"text": "Wir koennen den Preis anpassen.", "why_wrong": "Sofortiges Einknicken. Einkaufsleiter verliert Respekt."},
+        {"text": "Der Wettbewerber kann mit unserer Qualitaet nicht mithalten.", "why_wrong": "Unbelegte Behauptung. D-Typ will Beweise."}
+      ],
+      "success_signals": ["Laesst Sie die Angebote vergleichen", "Fragt nach TCO-Aufstellung", "Sagt 'Das stand da nicht drin'"],
+      "fail_signals": ["Sagt 'Preis ist Preis'", "Beendet Vergleich", "Gibt Angebote nicht her"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Verhandlung mit dem Geschaeftsfuehrer einer Baufirma (180 MA). Ein Wettbewerber hat ein aggressives Angebot gemacht und bietet zusaetzlich 6 Monate kostenlos an. Der GF nutzt das als Druckmittel, will aber eigentlich Ihr System.",
+      "customer_says": "Ihr Konkurrent bietet mir das System 6 Monate kostenlos zum Testen an und dann 25% unter Ihrem Preis. Geben Sie mir einen Grund hier zu bleiben. Schnell.",
+      "customer_behavior": ["Hat das Konkurrenzangebot am Handy", "Tippt waehrend des Gespraechs", "Gibt Ihnen genau 2 Minuten", "Lehnt sich zurueck mit verschraenkten Armen"],
+      "hidden_psychology": "Will SIE, nutzt aber das Konkurrenzangebot maximal aus. Zeitdruck ist inszeniert. Wenn Sie souveraen bleiben, waechst sein Respekt.",
+      "correct_approach": {
+        "module": "Wert-Differenzierung + Souveraenität",
+        "strategy": "Nicht in Panik geraten, Differenzierung klar machen, und den Unterschied zwischen Kleidungslieferant und Systempartner herausarbeiten",
+        "sample_response": "Fairer Punkt. Hier mein Grund in 60 Sekunden: Ihr Konkurrent bietet Kleidung. Wir bieten ein Management-System. Kostenlos testen klingt gut - bis Monat 7 die Rechnung kommt und Sie merken dass weder Budgetkontrolle noch Compliance-Tracking dabei waren. 84% unserer Kunden kommen von 'billigeren' Anbietern. Warum? Weil guenstig in der Workwear oft 29.000 Euro Zusatzkosten bedeutet. Mein Angebot: Wir machen einen 90-Tage-Benchmark. Wenn unser System Ihre Kosten nicht um mindestens 15% senkt, kuendigen Sie ohne Kosten. Deal?",
+        "key_techniques": ["60-Sekunden-Pitch fuer D-Typ", "System vs. Produkt Differenzierung", "84%-Social-Proof", "Garantie statt Rabatt"]
+      },
+      "wrong_responses": [
+        {"text": "Wir koennen Ihnen auch 3 Monate kostenlos anbieten.", "why_wrong": "Wettlauf nach unten. Entwertet das Produkt und Sie verlieren."},
+        {"text": "Lassen Sie mich erklaeren warum wir besser sind...", "why_wrong": "D-Typ hat 2 Minuten gegeben. Lange Erklaerung = Game Over."},
+        {"text": "Vielleicht sollten Sie den Wettbewerber nehmen wenn es nur um den Preis geht.", "why_wrong": "Zu frueh aufgeben. GF will einen Kampf sehen, kein Aufgeben."}
+      ],
+      "success_signals": ["Legt Handy weg", "Fragt nach der 15%-Garantie", "Sagt 'Erzaehlen Sie mir mehr ueber den Benchmark'"],
+      "fail_signals": ["Steht auf", "Sagt 'Dann nehme ich den anderen'", "Tippt weiter aufs Handy"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstandsmeeting eines Baukonzerns (500+ MA). Der Vorstand hat einen Berater engagiert der alle Workwear-Anbieter verglichen hat. Der Berater empfiehlt den billigsten. Ihr interner Champion (Betriebsleiter) kaempft fuer Sie, aber der Vorstand neigt zum Berater-Rat.",
+      "customer_says": "Unser Berater hat 5 Anbieter verglichen. Sie sind der teuerste. Der Betriebsleiter hier schwimmt fuer Sie, aber ich muss dem Board eine rationale Entscheidung praesentieren. Ueberzeugen Sie mich in 5 Minuten warum ich den Berater ignorieren soll.",
+      "customer_behavior": ["Berater sitzt neben ihm und nickt", "Betriebsleiter schaut Sie hoffnungsvoll an", "3 weitere Vorstaende hoeren zu", "Timer laeuft auf dem Handy des Vorstands"],
+      "hidden_psychology": "Vorstand muss eine vertretbare Entscheidung treffen. Der Berater hat seinen Job gemacht - aber nur Preise verglichen, nicht TCO. Der Betriebsleiter hat die operative Expertise. Der Vorstand sucht eine rationale Bruecke um dem Betriebsleiter recht zu geben.",
+      "correct_approach": {
+        "module": "Executive TCO-Pitch + Berater-Integration",
+        "strategy": "Den Berater nicht angreifen sondern seine Analyse ERGAENZEN, TCO statt Preis, und dem Vorstand die rationale Bruecke bauen",
+        "sample_response": "Vielen Dank. Ihr Berater hat einen exzellenten Preisvergleich erstellt. Mir fehlt darin ein Element: Die Total Cost of Ownership. Darf ich? [Flipchart] Bei 500 Mitarbeitern: Guenstigster Anbieter - Lizenz 42.000 Euro. Plus Fehlerkosten bei 12% Quote: 30.000 Euro. Plus manuelle Verwaltung: 75.000 Euro. Plus keine Budgetkontrolle: geschaetzt 15.000 Euro Ueberschreitung. Gesamt: 162.000 Euro. Wir: Lizenz 68.000 Euro. Fehler unter 2%: 5.000 Euro. Automatisierte Verwaltung: 15.000 Euro. Echtzeit-Budgetkontrolle: 0 Euro Ueberschreitung. Gesamt: 88.000 Euro. Der teuerste Anbieter im Preis ist der guenstigste in der Gesamtrechnung. Herr Berater, koennen Sie das in Ihr Modell aufnehmen?",
+        "key_techniques": ["Berater als Ally statt Feind", "TCO-Visualisierung am Flipchart", "Konkrete Zahlen fuer 500 MA", "Berater einbinden statt widerlegen"]
+      },
+      "wrong_responses": [
+        {"text": "Berater verstehen oft nicht die operativen Realitaeten...", "why_wrong": "Beleidigt den Berater vor dem Vorstand. Vorstand hat den Berater bezahlt."},
+        {"text": "Unser Betriebsleiter kann bestaetigen dass wir die Besten sind.", "why_wrong": "Macht den Champion zum Sündenbock wenn es schiefgeht."},
+        {"text": "Wir koennen den Preis der Konkurrenz matchen.", "why_wrong": "Zerstoert die gesamte Positionierung. System wird zur Commodity."}
+      ],
+      "success_signals": ["Vorstand bittet Berater die TCO-Analyse zu ergaenzen", "Sagt 'Das hat im Vergleich gefehlt'", "Gibt mehr als 5 Minuten"],
+      "fail_signals": ["Sagt 'Danke, wir entscheiden intern'", "Berater widerspricht und Vorstand nickt", "Betriebsleiter senkt den Kopf"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Lockeres Erstgespraech mit der Marketingleiterin eines Handwerksbetriebs (55 MA). Sie hat von einem Bekannten gehoert dass es guenstigere Alternativen gibt.",
+      "customer_says": "Eine Freundin von mir nutzt einen anderen Anbieter und die ist total happy damit - und zahlt viel weniger. Warum sollte ich dann mehr ausgeben?",
+      "customer_behavior": ["Laechelt freundlich", "Erwaehnt die Freundin mehrfach", "Will keinen Konflikt", "Spricht schnell und lebhaft"],
+      "hidden_psychology": "Vertraut der Empfehlung ihrer Freundin mehr als Fakten. Will nicht das Gefuehl haben uebers Ohr gehauen zu werden. Braucht emotionale Sicherheit.",
+      "correct_approach": {
+        "module": "Social-Proof-Bridge",
+        "strategy": "Die Freundin-Empfehlung wertschaetzen, dann mit eigener Social-Proof-Story kontern und den emotionalen Unterschied betonen",
+        "sample_response": "Toll dass Ihre Freundin zufrieden ist! Darf ich fragen in welcher Branche sie ist? [Antwort] Ah, interessant. Bei Bauunternehmen wie Ihrem sind die Anforderungen oft anders - Sicherheitskleidung, Compliance, schnelle Lieferung auf die Baustelle. Wissen Sie was unsere Kunden immer sagen? 'Am Anfang dachten wir auch guenstiger reicht - bis wir die Fehler gezaehlt haben.' Eine Kundin in Ihrer Groesse hat gesagt: 'Seit dem Wechsel schlaefe ich besser.' Wollen Sie mit ihr sprechen?",
+        "key_techniques": ["Freundin-Empfehlung validieren", "Branchenunterschied aufzeigen", "Emotionale Kundengeschichte", "Referenzkontakt anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Naja, nur weil es guenstiger ist heisst das nicht dass es besser ist.", "why_wrong": "Greift indirekt die Freundin an. I-Typ schuetzt Beziehungen."},
+        {"text": "Hier sind unsere detaillierten Preisvergleiche...", "why_wrong": "Zahlen-Overload. I-Typ will Geschichten, nicht Tabellen."},
+        {"text": "Was genau zahlt Ihre Freundin denn?", "why_wrong": "Zu analytisch. I-Typ will nicht ausgefragt werden."}
+      ],
+      "success_signals": ["Will mit der Referenz-Kundin sprechen", "Erzaehlt von eigenen Problemen", "Sagt 'Das klingt anders als bei meiner Freundin'"],
+      "fail_signals": ["Erwaehnt die Freundin nochmal als Argument", "Wechselt Thema", "Sagt 'Ich vergleich nochmal'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem Personalleiter eines Bauunternehmens (120 MA). Er hat das guenstigere Angebot eines Wettbewerbers auf dem Tisch und ist emotional hin- und hergerissen. Sein Team wuenscht sich das teurere System, aber er will vor der Geschaeftsfuehrung gut dastehen.",
+      "customer_says": "Ich stecke in einem Dilemma! Mein Team will Ihr System, aber der andere ist 18.000 Euro guenstiger. Wenn ich das teurere nehme und es klappt nicht, stehe ich als Verschwender da. Ach, was soll ich nur machen...",
+      "customer_behavior": ["Gestikuliert viel", "Steht auf und laeuft umher", "Redet schnell", "Sucht Bestätigung in Ihren Augen"],
+      "hidden_psychology": "Echtes Dilemma zwischen Team-Wunsch und eigenem Image. Braucht eine Geschichte die ihm zeigt dass die teurere Wahl ihn zum Helden macht.",
+      "correct_approach": {
+        "module": "Hero-Story + Risk-Reversal",
+        "strategy": "Ihm eine Heldengeschichte anbieten und das Risiko umkehren: Nicht 'was wenn teurer und es scheitert' sondern 'was wenn billig und es scheitert'",
+        "sample_response": "Ich verstehe das total - Sie wollen das Richtige fuer alle tun. Lassen Sie mich Ihnen eine Geschichte erzaehlen: Ein Personalleiter wie Sie hatte genau dieses Dilemma. Er nahm den Guenstigeren. Nach 6 Monaten: 12% Fehlerquote, frustriertes Team, Geschaeftsfuehrung sauer. Am Ende kostete die 'Ersparnis' 23.000 Euro mehr. Er wechselte zu uns und sagte: 'Haette ich gleich richtig entschieden, waere ich als Innovator dagestnden statt als Feuerwehrmann.' Mein Vorschlag: Wir machen eine Geld-zurueck-Garantie. Wenn nach 6 Monaten keine 15% Einsparung, volle Erstattung. Dann koennen Sie der GF sagen: Null Risiko, volles Potenzial.",
+        "key_techniques": ["Parallele Heldengeschichte", "Risiko-Umkehr: Billig = riskanter", "Geld-zurueck-Garantie", "Innovator vs. Feuerwehrmann"]
+      },
+      "wrong_responses": [
+        {"text": "18.000 Euro Differenz klingt viel, aber im TCO...", "why_wrong": "Zu analytisch. Er braucht emotionale Unterstuetzung, nicht Zahlen."},
+        {"text": "Nehmen Sie doch einfach uns, Sie werden es nicht bereuen!", "why_wrong": "Zu flappsig. Nimmt sein echtes Dilemma nicht ernst."},
+        {"text": "Ihr Team weiss schon was gut ist, hoeren Sie auf die.", "why_wrong": "Laesst ihn mit der Verantwortung allein."}
+      ],
+      "success_signals": ["Setzt sich wieder hin", "Fragt nach der Garantie", "Sagt 'Innovator klingt gut'"],
+      "fail_signals": ["Seufzt tief", "Sagt 'Ich schlaf nochmal drueber'", "Ruft seinen Chef an"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Abendessen mit dem Vertriebsleiter und seinem besten Freund (der zufaellig fuer den Wettbewerber arbeitet). Der Vertriebsleiter hat Sie beide eingeladen um 'mal zu quatschen'. Die Situation ist sozial komplex - er will weder Sie noch seinen Freund verletzen.",
+      "customer_says": "Also Leute, ihr wisst ja dass wir was suchen. [Zum Freund] Du weisst ich schaetz dich sehr. [Zu Ihnen] Und Ihr System hat mich beeindruckt. Irgendwie muss ich hier eine Entscheidung treffen die alle happy macht... [lacht nervoes]",
+      "customer_behavior": ["Bestellt erstmal Wein fuer alle", "Wechselt Thema wenn es zu ernst wird", "Macht Witze", "Schaut zwischen beiden hin und her"],
+      "hidden_psychology": "Will absolut keinen Konflikt. Hat Sie beide eingeladen weil er nicht allein entscheiden will. Hofft dass sich die Situation 'von selbst loest'. Der Freund ist emotional wichtiger als der Deal.",
+      "correct_approach": {
+        "module": "Soziale Intelligenz + Eleganter Rueckzug",
+        "strategy": "Die soziale Situation respektieren, den Freund NICHT angreifen, stattdessen vorschlagen die Entscheidung vom Abendessen zu trennen und einen separaten Analyse-Termin machen",
+        "sample_response": "[Laechelt] Wissen Sie was ich an Ihnen schaetze? Dass Ihnen Beziehungen wichtiger sind als Deals. [Zum Freund] Sie haben einen loyalen Freund hier. Mein Vorschlag: Lassen Sie uns heute einfach einen schoenen Abend haben. Kein Pitch, kein Wettbewerb. Wir machen naechste Woche einen separaten Termin wo wir ganz sachlich beide Systeme nebeneinanderstellen. Und dann entscheiden Sie - ganz ohne sozialen Druck. Fair fuer alle?",
+        "key_techniques": ["Soziale Situation lesen", "Beziehung ueber Deal stellen", "Elegante Trennung: Abendessen vs. Business", "Fairen Prozess vorschlagen"]
+      },
+      "wrong_responses": [
+        {"text": "Lassen Sie mich kurz erklaeren warum unser System besser ist als seines...", "why_wrong": "Greift den Freund an beim Abendessen. Soziale Katastrophe."},
+        {"text": "Ich bin sicher wir finden eine Loesung die fuer alle passt!", "why_wrong": "Leere Phrase. Es gibt keinen Deal der beide Anbieter gluecklich macht."},
+        {"text": "Vielleicht sollten wir das geschaeftlich halten und die Fakten vergleichen.", "why_wrong": "Zerstoert die soziale Atmosphaere die dem I-Typ wichtig ist."}
+      ],
+      "success_signals": ["Entspannt sich sichtbar", "Sagt 'Gute Idee mit dem separaten Termin'", "Freund nickt auch zustimmend"],
+      "fail_signals": ["Abend wird unangenehm", "Freund wird defensiv", "Vertriebsleiter trinkt mehr als redet"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefonat mit dem Verwaltungsleiter eines Handwerksbetriebs (45 MA). Er hat ein guenstigeres Angebot bekommen und fuehlt sich verpflichtet fair zu sein.",
+      "customer_says": "Ich moechte fair sein: Wir haben ein guenstigeres Angebot bekommen. Ich finde Ihr System toll, aber ich muss auch aufs Budget achten. Was wuerden Sie an meiner Stelle tun?",
+      "customer_behavior": ["Spricht ruhig und entschuldigend", "Betont Fairness", "Will keine Konfrontation", "Fragt nach Ihrem Rat"],
+      "hidden_psychology": "Sucht Erlaubnis die teurere Option zu waehlen. Will dass jemand die Entscheidung fuer ihn leichter macht. Die Fairness-Frage ist eine Einladung.",
+      "correct_approach": {
+        "module": "Vertrauensaufbau + Beratende Haltung",
+        "strategy": "Seine Fairness honorieren und ihm als vertrauenswuerdiger Berater die Entscheidung erleichtern",
+        "sample_response": "Das schaetze ich sehr, Herr [Name]. Ehrlich? An Ihrer Stelle wuerde ich mir drei Fragen stellen: Was passiert wenn etwas schieflaeuft - wer hilft mir dann? Wie viel Zeit verbringe ich mit Verwaltung die ich besser nutzen koennte? Und: Will ich in 2 Jahren nochmal wechseln muessen? Guenstiger heisst oft: Weniger Service, mehr Eigenarbeit, hoehere Fehlerquote. Lassen Sie uns gemeinsam durchrechnen was langfristig die sicherere Wahl ist. Einverstanden?",
+        "key_techniques": ["Fairness wertschaetzen", "Beraterfunktion einnehmen", "Drei Sicherheitsfragen", "Langfristig denken"]
+      },
+      "wrong_responses": [
+        {"text": "Nehmen Sie ruhig den Guenstigeren, Sie werden schon sehen.", "why_wrong": "Passiv-aggressiv. S-Typ fuehlt sich schlecht."},
+        {"text": "Wir koennen auch im Preis runtergehen.", "why_wrong": "S-Typ hat nicht nach Rabatt gefragt. Er will Orientierung."},
+        {"text": "Der andere Anbieter ist nicht so zuverlaessig wie wir.", "why_wrong": "Schlechtmachen wirkt unfair. S-Typ legt Wert auf Fairness."}
+      ],
+      "success_signals": ["Sagt 'Das sind gute Fragen'", "Will die Langfrist-Rechnung sehen", "Erwaehnt eigene schlechte Erfahrungen"],
+      "fail_signals": ["Entschuldigt sich und legt auf", "Sagt 'Ich muss das erstmal sacken lassen'", "Fragt ob spaeter nochmal reden koennen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Vor-Ort-Termin bei einem Familienbetrieb (80 MA). Die Inhaberin hat ein guenstigeres Angebot und ihr Mann (Mitinhaber) draengt auf den Billigeren. Sie ist hin- und hergerissen und moechte beide Seiten zufriedenstellen.",
+      "customer_says": "Mein Mann sagt wir sollen das Guenstigere nehmen... er versteht nicht warum wir mehr ausgeben sollten. Und ich will keinen Streit deswegen. Aber die Mitarbeiter waeren mit Ihrem System besser dran, das spuer ich.",
+      "customer_behavior": ["Schaut mehrfach zur Tuer", "Senkt die Stimme", "Spielt mit dem Ehering", "Wirkt zerrissen"],
+      "hidden_psychology": "Familiendynamik ueberlagert Geschaeftsentscheidung. Sie vertraut ihrer Intuition, aber der Mann hat die finanzielle Autoritaet. Sie braucht ein Argument das den Mann ueberzeugt OHNE Konflikt.",
+      "correct_approach": {
+        "module": "Familien-Mediator + Fakten-Bridge",
+        "strategy": "Ihre Intuition bestaerken und ihr ein einfaches, unwiderlegbares Argument fuer den Mann mitgeben",
+        "sample_response": "Frau [Name], Ihr Gefuehl truegt Sie nicht - Sie kennen Ihre Mitarbeiter am besten. Und Ihr Mann hat auch recht Budget im Blick zu haben - das ist wichtig. Was wenn ich Ihnen eine einfache Rechnung mitgebe? Eine Seite, drei Zahlen: Was Sie jetzt fuer Workwear ausgeben, was der Billigere wirklich kostet wenn Fehler und Aufwand dazukommen, und was Sie mit uns sparen. Damit kann Ihr Mann selbst sehen: Das Teurere ist am Ende das Guenstigere. Kein Streit noetig - nur Fakten. Soll ich das vorbereiten?",
+        "key_techniques": ["Intuition der Frau bestaerken", "Mann nicht als Gegner framen", "Eine-Seite-Drei-Zahlen fuer den Mann", "Konfliktvermeidung"]
+      },
+      "wrong_responses": [
+        {"text": "Ihr Mann sollte vielleicht mal dabei sein damit ich es erklaeren kann.", "why_wrong": "S-Typ will nicht dass Verkaeufer in ihre Ehe kommt."},
+        {"text": "Letztendlich muessen Sie die Entscheidung treffen die fuer Sie stimmt.", "why_wrong": "Hilft nicht. Sie sucht konkrete Unterstuetzung, nicht Allgemeinplaetze."},
+        {"text": "Der billigere Anbieter wird Ihre Mitarbeiter enttaeuschen.", "why_wrong": "Emotionale Manipulation. S-Typ erkennt das und vertraut nicht mehr."}
+      ],
+      "success_signals": ["Laechelt erleichtert", "Will die Eine-Seite-Rechnung", "Erzaehlt mehr ueber den Mann und seine Prioritaeten"],
+      "fail_signals": ["Sagt 'Mein Mann entscheidet'", "Wird leiser und zurueckhaltender", "Schaut auf die Uhr"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Meeting mit dem gesamten Fuehrungsteam eines Bauunternehmens (200 MA). Der Einkaufsleiter hat drei Angebote eingeholt und praesentiert. Zwei Teamleiter bevorzugen den Billigsten, der Personalleiter (Ihr Champion) kaempft fuer Sie. Die Geschaeftsfuehrerin will Konsens und hat Sie eingeladen Ihr System vorzustellen.",
+      "customer_says": "Wir kommen hier nicht weiter. Die Haelfte will das Guenstigere, die andere Haelfte Ihres. Ich moechte eine Entscheidung die alle mittragen koennen. Koennen Sie uns helfen?",
+      "customer_behavior": ["Schaut in die Runde", "Zwei Teamleiter verschraenken die Arme", "Personalleiter nickt Ihnen zu", "Geschaeftsfuehrerin wartet geduldig"],
+      "hidden_psychology": "S-Typ-Geschaeftsfuehrerin will keinen im Team uebergehen. Sie braucht eine Loesung die ALLE Parteien einbindet. Ein reiner Preisvergleich wird das nicht loesen.",
+      "correct_approach": {
+        "module": "Konsens-Building + Stakeholder-Value-Map",
+        "strategy": "Jeden Teilnehmer abholen, deren individuelle Beduerfnisse adressieren, und eine Loesung finden die JEDER als seinen Gewinn sieht",
+        "sample_response": "Vielen Dank fuer die Offenheit. Darf ich einen Vorschlag machen? Lassen Sie uns kurz jeden am Tisch fragen: Was ist IHNEN persoenlich am wichtigsten? [Runde] Herr [Einkauf], Sie achten auf Kosten - richtig. Frau [Team1], schnelle Lieferung. Herr [Team2], einfache Bedienung. Herr [Personal], zufriedene Mitarbeiter. Frau [GF], alle zufrieden. Jetzt die ehrliche Frage: Welcher Anbieter erfuellt ALLE fuenf Punkte? [Vergleich zeigen] Der Guenstigere schafft zwei von fuenf. Wir schaffen fuenf von fuenf. Die 8.000 Euro Differenz verteilt auf 200 MA und 12 Monate sind 3,33 Euro pro Person pro Monat. Ist das den Konsens wert?",
+        "key_techniques": ["Jeden Stakeholder einzeln abholen", "Beduerfnisse sammeln und visualisieren", "5-von-5 vs. 2-von-5 Vergleich", "Pro-Kopf-Pro-Monat Rechnung"]
+      },
+      "wrong_responses": [
+        {"text": "Die Zahlen sprechen eine klare Sprache fuer uns.", "why_wrong": "Ignoriert die Teamdynamik. Es geht nicht nur um Zahlen sondern um Konsens."},
+        {"text": "Vielleicht sollten die kritischen Kollegen mal unsere Referenzen besuchen.", "why_wrong": "Zu langwierig. Die Entscheidung muss JETZT fallen."},
+        {"text": "Ihr Personalleiter kennt die Vorteile am besten, hoeren Sie auf ihn.", "why_wrong": "Waehlt Seite. S-Typ-GF will Konsens, nicht Parteinahme."}
+      ],
+      "success_signals": ["Alle beteiligen sich an der Runde", "Teamleiter nicken bei 3,33 Euro/Monat", "GF laechelt", "Einkaufsleiter fragt nach Zahlungskonditionen"],
+      "fail_signals": ["Teamleiter stehen auf", "GF sagt 'Wir vertagen das'", "Diskussion eskaliert"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem IT-Leiter eines Industrieunternehmens (100 MA). Er hat eine Excel-Tabelle mit dem Vergleich von drei Anbietern erstellt.",
+      "customer_says": "Anbieter Y: 27% unter Ihrem Preis. Vergleichbare Features. Erklaeren Sie mir den Aufpreis.",
+      "customer_behavior": ["Dreht Laptop mit Excel-Vergleich zu Ihnen", "Hat jede Zeile farblich markiert", "Spricht ruhig und praezise", "Wartet auf datenbasierte Antwort"],
+      "hidden_psychology": "Echte Analyse, keine Taktik. Er will verstehen WARUM der Preis hoeher ist. Wenn die Erklaerung logisch ist, akzeptiert er den Aufpreis.",
+      "correct_approach": {
+        "module": "Feature-Gap-Analyse",
+        "strategy": "Seine Excel als Basis nehmen und die fehlenden Spalten ergaenzen die den wahren Vergleich zeigen",
+        "sample_response": "Gute Analyse. Darf ich zwei Spalten ergaenzen? [Zeigt auf Excel] Hier fehlt: Implementierungskosten - bei Y nicht inkludiert, bei uns inklusive. Fehlerquoten-Kosten - Y hat keine automatische Bestandskontrolle, das bedeutet bei 100 MA etwa 6.000 Euro Fehlerkosten pro Jahr. Und: Support-SLA - Y bietet 48h, wir 4h. Bei einem Lieferengpass auf der Baustelle kann 48h einen ganzen Tag Produktionsausfall bedeuten. Wenn ich diese drei Spalten in Ihre Excel einbaue, liegt Y 14% UEBER uns. Soll ich Ihnen die korrigierte Tabelle schicken?",
+        "key_techniques": ["In seinem Tool weiterarbeiten", "Fehlende Vergleichsspalten", "Quantifizierte Luecken", "Korrigierte Tabelle anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Features sind nicht alles, es geht um den Gesamtnutzen.", "why_wrong": "Zu vage. G-Typ hat eine Excel - er will Spalten, nicht Phrasen."},
+        {"text": "27% klingt viel, aber bei unserer Qualitaet...", "why_wrong": "Qualitaet ist kein messbares Argument fuer den G-Typ."},
+        {"text": "Unsere Kunden sagen immer dass sich der Aufpreis lohnt.", "why_wrong": "Anekdotisch. G-Typ will Daten, nicht Testimonials."}
+      ],
+      "success_signals": ["Laesst Sie die Excel ergaenzen", "Rechnet selbst nach", "Sagt 'Das fehlte im Vergleich'"],
+      "fail_signals": ["Sagt 'Die Features sind vergleichbar genug'", "Schliesst den Laptop", "Fragt nach schriftlichem Angebot ohne Termin"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem Controlling-Leiter eines Bauunternehmens (160 MA). Er hat BEIDE Wettbewerber eingeladen und laesst sie gegeneinander antreten. Er hat einen standardisierten Fragenkatalog mit 47 Kriterien.",
+      "customer_says": "Ich habe 47 Vergleichskriterien definiert. Ihr Wettbewerber erfuellt 39, Sie erfuellen 42. Aber er ist 22% guenstiger. Bei einem Score von 42 zu 39 rechtfertigen die 3 zusaetzlichen Features nicht den Aufpreis von 18.000 Euro. Aendern Sie meine Meinung.",
+      "customer_behavior": ["Hat ausgedruckten Bewertungskatalog", "Jedes Kriterium gewichtet", "Sachlich bis kuehl", "Stift bereit fuer Notizen"],
+      "hidden_psychology": "Sein Scoring-System gewichtet alle Features gleich. Die 3 Extra-Features sind aber potentiell die wertvollsten (z.B. Echtzeit-Budgetkontrolle, Compliance-Tracking). Er ist offen fuer eine Gewichtungs-Diskussion.",
+      "correct_approach": {
+        "module": "Kriterien-Gewichtung + Risiko-Quantifizierung",
+        "strategy": "Nicht die Anzahl der Features diskutieren sondern die GEWICHTUNG der Kriterien. Die 3 Zusatzfeatures haben ueberproportionalen Wert.",
+        "sample_response": "Exzellente Methodik. Eine Frage zur Gewichtung: Sind alle 47 Kriterien gleich wichtig? [Pause] Nehmen wir Kriterium 23: Echtzeit-Budgetkontrolle. Das fehlt beim Wettbewerber. Was kostet Sie eine Budget-Ueberschreitung bei 160 MA? [Rechnet] Geschaetzt 12.000 Euro pro Vorfall, durchschnittlich 1,5 mal pro Jahr = 18.000 Euro. Das eine Feature allein deckt den Preisunterschied. Sollen wir die 47 Kriterien nach Euro-Impact gewichten statt nach Check-Haken?",
+        "key_techniques": ["Scoring-Methodik hinterfragen", "Gewichtung statt Anzahl", "Euro-Impact pro Kriterium", "Gemeinsam neu gewichten"]
+      },
+      "wrong_responses": [
+        {"text": "42 zu 39 ist doch ein klarer Vorteil fuer uns!", "why_wrong": "Er hat gerade argumentiert dass 3 Features nicht 18.000 Euro wert sind. Wiederholung hilft nicht."},
+        {"text": "Manche Features sind wichtiger als andere.", "why_wrong": "Zu allgemein. G-Typ will wissen WELCHE und WARUM in Euro."},
+        {"text": "Lassen Sie mich Ihnen zeigen was der Wettbewerber nicht kann.", "why_wrong": "Er WEISS was der Wettbewerber nicht kann - Kriterien 40-42. Die Frage ist der WERT."}
+      ],
+      "success_signals": ["Oeffnet seinen Bewertungskatalog zur Ueberarbeitung", "Stimmt der Gewichtungs-Idee zu", "Rechnet den Euro-Impact selbst nach"],
+      "fail_signals": ["Sagt 'Mein System ist objektiv genug'", "Beharrt auf der Gleichgewichtung", "Fordert Preisnachlass statt Wert-Diskussion"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P003_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Finales Entscheidungsmeeting beim CFO eines Konzerns (450 MA). Der CFO hat von einer renommierten Beratung eine TCO-Analyse erstellen lassen. Die Beratung hat drei Anbieter verglichen und Sie als zweitbesten hinter einem guenstigeren Wettbewerber eingestuft. Der Report ist 60 Seiten lang.",
+      "customer_says": "McKinsey hat uns beraten. Hier der Report: 60 Seiten, 3 Anbieter, 12 Bewertungsdimensionen. Sie sind Zweiter. Der Erstplatzierte ist 340.000 Euro guenstiger ueber 5 Jahre. Ich treffe keine Entscheidung gegen McKinsey ohne wasserdichte Gegenargumente. Sie haben 10 Minuten.",
+      "customer_behavior": ["Legt den McKinsey-Report auf den Tisch", "Hat den Report komplett durchgelesen und annotiert", "Lehnt sich zurueck", "Stoppuhr-App offen auf dem Handy"],
+      "hidden_psychology": "Der CFO respektiert McKinsey, muesste aber gegen die Empfehlung entscheiden wenn Sie ueberzeugend genug sind. Er braucht einen Fehler in der McKinsey-Analyse den er dem Board zeigen kann. Sonst kann er gegen den Report nicht entscheiden.",
+      "correct_approach": {
+        "module": "Beratungs-Audit + Methodenkritik",
+        "strategy": "McKinsey nicht angreifen sondern einen systematischen Fehler in deren Methodik finden der die Gesamtbewertung kippt",
+        "sample_response": "10 Minuten, fair. McKinsey macht exzellente Arbeit. Aber jede Analyse hat Annahmen. Darf ich den Report sehen? [Blaettert] Hier - Seite 34, Risiko-Bewertung: McKinsey hat Lieferausfaelle mit 2% Wahrscheinlichkeit bewertet. In der Baubranche mit Sicherheitskleidung liegt die Rate bei 8-12%. Das allein verschiebt den erwarteten Schaden um 280.000 Euro ueber 5 Jahre. Zweiter Punkt: Seite 41, Compliance-Kosten. Nicht beruecksichtigt: Ab 2027 neue EU-Richtlinie fuer PSA-Dokumentation. Ohne System: geschaetzt 45.000 Euro Anpassungskosten. Mit unserem System: inkludiert. McKinsey hat die Zukunftskosten nicht einberechnet. Korrigiert man diese zwei Punkte, sind wir nicht 340.000 Euro teurer - sondern 15.000 Euro guenstiger. Soll ich Ihnen eine korrigierte Analyse erstellen die Sie dem Board vorlegen koennen?",
+        "key_techniques": ["McKinsey respektieren, nicht angreifen", "Methodische Luecke finden", "Branchenspezifische Risiken aufdecken", "Zukunftskosten einbeziehen", "Board-faehige Korrektur anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "McKinsey versteht die Workwear-Branche nicht wirklich.", "why_wrong": "Direkter Angriff auf McKinsey = Angriff auf den CFO der sie beauftragt hat."},
+        {"text": "60 Seiten koennen trotzdem falsch liegen.", "why_wrong": "Pauschal. G-Typ-CFO will WELCHE Seite und WARUM falsch."},
+        {"text": "Vielleicht sollten wir McKinsey zu einem gemeinsamen Meeting einladen.", "why_wrong": "Unrealistisch und verzoegert. Die Entscheidung muss jetzt fallen."}
+      ],
+      "success_signals": ["CFO blaettert im Report zu den genannten Seiten", "Macht sich Notizen", "Sagt 'Das hat McKinsey nicht beruecksichtigt'", "Stoppt die Stoppuhr"],
+      "fail_signals": ["Sagt 'Interessant, aber McKinsey ist McKinsey'", "Laesst Stoppuhr weiterlaufen", "Fragt nicht nach der korrigierten Analyse"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

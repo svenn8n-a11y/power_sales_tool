@@ -1,0 +1,201 @@
+{
+  "id": "P089",
+  "title": "Konzernstrukturen komplex",
+  "category_id": 6,
+  "category": "Implementierung & Prozess",
+  "objection": "Unsere Konzernstrukturen sind zu komplex fuer so eine Loesung.",
+  "scenarios": [
+    {
+      "id": "P089_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Einkaufsleiter sagt kurz angebunden: 'Wir sind ein Konzern mit 5 Toechtern. Jede hat eigene Prozesse. Das kriegen Sie nie unter einen Hut.'",
+      "customer_context": "Konzern mit 5 Tochtergesellschaften, 800 Mitarbeiter gesamt. Einkaufsleiter ist fuer den Gesamtkonzern zustaendig.",
+      "correct_response": "Genau dafuer ist unser System gebaut. Mandantenfaehig - jede Tochter bekommt ihren eigenen Bereich mit eigenen Regeln. Sie sehen alles zentral im Dashboard. Die Schwarz-Gruppe hat 7 Toechter, 1.200 Mitarbeiter - laeuft seit einem Jahr. Soll ich Ihnen den Konzern-View zeigen?",
+      "wrong_responses": [
+        "Wir koennen das System flexibel an Ihre Strukturen anpassen.",
+        "Vielleicht sollten wir erstmal mit einer Tochtergesellschaft starten und dann erweitern?",
+        "Unsere Berater analysieren zuerst Ihre Strukturen und entwickeln ein massgeschneidertes Konzept."
+      ],
+      "explanation": "D-Typen wollen sofort wissen: Geht das oder nicht? Mandantenfaehigkeit und konkrete Konzern-Referenz beantworten die Frage direkt. Kein Analysephase-Gerede.",
+      "key_technique": "Direkte Feature-Antwort mit Konzern-Referenz"
+    },
+    {
+      "id": "P089_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der CFO eines Konzerns sagt ungeduldig: 'Wir haben 12 Gesellschaften, 4 Laender, 3 verschiedene Tarifvertraege und Betriebsvereinbarungen. Zeigen Sie mir einen Anbieter, der das abbilden kann.'",
+      "customer_context": "Internationaler Baukonzern, 2.500 Mitarbeiter, komplexe rechtliche und tarifliche Strukturen. CFO will Beweis, nicht Versprechen.",
+      "correct_response": "Kann ich. Die Bauer International AG: 14 Gesellschaften, 5 Laender, unterschiedliche Tarifvertraege inklusive polnischem und oesterreichischem Arbeitsrecht. Live seit 9 Monaten. Hier ist die Nummer des dortigen CFO - rufen Sie heute noch an. Und zum Tarifthema: Unser Regelwerk bildet pro Gesellschaft individuelle Budgets, Kontingente und Genehmigungsworkflows ab. In 2 Stunden zeige ich Ihnen Ihren Konzern im System.",
+      "wrong_responses": [
+        "Das ist natuerlich eine Herausforderung, aber wir haben Erfahrung mit komplexen Strukturen.",
+        "Wir muessen uns die Details genau anschauen - jeder Konzern ist anders.",
+        "Vielleicht koennen wir die Komplexitaet schrittweise abbilden?"
+      ],
+      "explanation": "D-Typ CFO auf Expert-Level: Beweis durch vergleichbare Referenz, die man anrufen kann. Konkrete Feature-Nennung zu Tarifvertraegen und sofortiges Demo-Angebot.",
+      "key_technique": "Vergleichbare Referenz + Direkter Beweis"
+    },
+    {
+      "id": "P089_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Vorstandsvorsitzende sagt kalt: 'Wir haben gerade eine Akquisition abgeschlossen. 3.000 Mitarbeiter kommen dazu, eigene Systeme, eigene Kultur. Mein Integration-Team hat keinerlei Kapazitaet fuer weitere Projekte. Thema erledigt.'",
+      "customer_context": "Grosskonzern mitten in einer Post-Merger-Integration. 5.000 Mitarbeiter gesamt, IT und Organisation sind am Limit.",
+      "correct_response": "Herr Vorsitzender, genau jetzt ist der richtige Zeitpunkt - nicht trotz, sondern wegen der Akquisition. Sie muessen die Arbeitskleidung fuer 3.000 neue Mitarbeiter sowieso harmonisieren. Ohne System wird das Chaos. Mit unserem System schaffen Sie in 4 Wochen einheitliche Prozesse fuer alle 5.000 Mitarbeiter. Ihr Integration-Team braucht null Kapazitaet - wir machen das. Die Koehler-Gruppe hat das bei ihrer Uebernahme genauso gemacht: Workwear-Integration als Quick Win, der dem Vorstand in Woche 6 einen Erfolg auf den Tisch legen konnte, waehrend die ERP-Integration noch Monate dauerte.",
+      "wrong_responses": [
+        "Wir koennen warten, bis die Integration abgeschlossen ist.",
+        "Unser System koennte sogar bei der Integration helfen - als verbindendes Element.",
+        "Verstehe. Wann waere denn ein besserer Zeitpunkt fuer Sie?"
+      ],
+      "explanation": "Expert-Level bei D-Typen: Die Post-Merger-Situation als Chance reframen. Quick Win fuer den Vorstand ist der Koeder. Zero Kapazitaetsbedarf entschaerft den Ressourcen-Einwand.",
+      "key_technique": "Post-Merger-Quick-Win ohne Ressourcenbedarf"
+    },
+    {
+      "id": "P089_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Die Konzern-Personalerin seufzt: 'Oh je, bei uns ist alles so verzweigt! Jede Niederlassung kocht ihr eigenes Sueppchen. Das ist schon im Alltag kompliziert - und jetzt noch ein neues System?'",
+      "customer_context": "Konzern mit 6 Niederlassungen, 500 Mitarbeiter. Personalerin ist ueberfordert mit der Komplexitaet.",
+      "correct_response": "Frau Meier, genau DAS ist doch der Schmerz! Jede Niederlassung macht ihr Ding, und Sie sitzen in der Mitte und muessen alles zusammenfuehren. Stellen Sie sich vor: EIN System, EIN Dashboard, EINE Wahrheit - und trotzdem darf jede Niederlassung ihre Besonderheiten behalten. Sie werden zur Heldin, die das Chaos endlich geloest hat! Bei der Firma Schuster hat die Personalerin nach der Einfuehrung gesagt: 'Zum ersten Mal habe ich den Ueberblick - und freitags gehe ich puenktlich!'",
+      "wrong_responses": [
+        "Unser System ist mandantenfaehig und kann verschiedene Strukturen abbilden.",
+        "Wir koennen die Komplexitaet schrittweise reduzieren.",
+        "Jede Niederlassung kann individuell konfiguriert werden."
+      ],
+      "explanation": "I-Typen emotional abholen: Den Schmerz spiegeln und dann das System als Befreiung positionieren. Die 'Freitags puenktlich'-Story trifft den Work-Life-Balance-Nerv.",
+      "key_technique": "Pain-Point-Spiegelung mit Befreiungs-Story"
+    },
+    {
+      "id": "P089_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der Konzern-HR-Direktor erzaehlt begeistert: 'Wir haben gerade eine tolle Employer-Branding-Kampagne gestartet! Aber ehrlicherweise - unsere internen Prozesse sind Steinzeit. In jeder Tochter laeuft alles anders. Das passt nicht zur modernen Aussendarstellung.'",
+      "customer_context": "Konzern mit 1.000 Mitarbeitern, investiert in Employer Branding, aber interne Prozesse hinken hinterher.",
+      "correct_response": "Das ist genau der Gap, Herr Kraft! Aussen modern, innen Zettelwirtschaft - das merken die Mitarbeiter. Unser System ist der perfekte Baustein fuer Ihre Employer-Branding-Story: Mitarbeiter bestellen per App, alles digital, moderne User Experience. Das koennen Sie sogar auf Ihrer Karriereseite zeigen! Die Firma Adler hat unser System in ihrem Recruiting-Video gezeigt - Zitat Bewerber: 'Wow, das ist ja wie bei Amazon bestellen.' So schliessen Sie den Gap zwischen Aussendarstellung und Realitaet. Und zwar konzernweit einheitlich.",
+      "wrong_responses": [
+        "Employer Branding und interne Prozesse sind natuerlich zwei verschiedene Themen.",
+        "Wir koennen die Prozesse harmonisieren, bevor wir das System einfuehren.",
+        "Unser System hat ein modernes Interface, das gut zur Marke passt."
+      ],
+      "explanation": "I-Typ mit Branding-Fokus: Das System als Employer-Branding-Baustein positionieren. Die Amazon-Analogie und das Recruiting-Video sind fuer I-Typen starke Bilder.",
+      "key_technique": "Employer-Branding-Verknuepfung mit Image-Boost"
+    },
+    {
+      "id": "P089_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Die Konzern-Geschaeftsfuehrerin erzaehlt leidenschaftlich: 'Unser Familienunternehmen hat ueber Generationen gewachsen - 8 Toechter, 15 Standorte, 2.000 Mitarbeiter. Jeder Standort hat seine Geschichte, seine Identitaet. Ich will nicht, dass ein zentrales System die Vielfalt kaputt macht.'",
+      "customer_context": "Gewachsener Familienkonzern, starke lokale Identitaeten. Geschaeftsfuehrerin in 4. Generation, stolz auf Geschichte und Vielfalt.",
+      "correct_response": "Frau von Stein, das ist genau die richtige Haltung! Vielfalt ist Staerke, nicht Chaos. Unser System bewahrt die Identitaet jedes Standorts: eigene Sortimente, eigene Regeln, eigene Ansprechpartner. Aber es verbindet sie mit einer gemeinsamen Plattform - wie ein Familientreffen, bei dem jeder er selbst sein darf, aber alle an einem Tisch sitzen. Die Familiengruppe Berger - auch 4. Generation, 12 Standorte - hat es genau so gemacht. Der Seniorchef hat mir geschrieben: 'Endlich ein System, das unsere Werte respektiert.' Soll ich den Kontakt herstellen? Die Geschichte der beiden Familien passt perfekt zusammen!",
+      "wrong_responses": [
+        "Zentralisierung bedeutet nicht Gleichmacherei - jeder Standort behaelt seine Freiheiten.",
+        "Wir koennen das System sehr flexibel an jeden Standort anpassen.",
+        "Vielfalt ist schoen, aber einheitliche Prozesse sparen enorm viel Geld."
+      ],
+      "explanation": "Expert-Level bei I-Typen: Familiengeschichte wertschaetzen und mit der Familientisch-Metapher arbeiten. Kontaktangebot zwischen zwei Familienunternehmen schafft emotionale Verbindung.",
+      "key_technique": "Familien-Metapher mit emotionalem Peer-Kontakt"
+    },
+    {
+      "id": "P089_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Verwaltungsleiter sagt zoegerlich: 'Wir sind Teil eines groesseren Konzerns. Da muss alles abgestimmt werden - mit der Holding, mit den Schwestergesellschaften. Das dauert ewig.'",
+      "customer_context": "Tochtergesellschaft eines Konzerns, 200 Mitarbeiter. Verwaltungsleiter hat begrenzte Entscheidungskompetenz.",
+      "correct_response": "Herr Bauer, das verstehe ich. Deshalb gehen wir das pragmatisch an: Wir starten bei Ihnen als Pilot - fuer Ihre Gesellschaft, in Ihrem Verantwortungsbereich. Kein grosses Konzernprojekt, keine endlosen Abstimmungen. Wenn es bei Ihnen laeuft, koennen die Schwestergesellschaften spaeter andocken. Die Firma Held hat das genauso gemacht: Eine Tochter hat angefangen, nach 3 Monaten haben die anderen von selbst gefragt: 'Koennen wir das auch haben?'",
+      "wrong_responses": [
+        "Wir koennen auch direkt mit der Holding sprechen, um die Entscheidung zu beschleunigen.",
+        "Konzernprojekte brauchen halt ihre Zeit - das kennen wir.",
+        "Vielleicht gibt es einen Weg, die Holding von Anfang an einzubinden?"
+      ],
+      "explanation": "S-Typen in Konzernstrukturen: Den Druck rausnehmen, indem man den Scope auf den eigenen Bereich reduziert. Pull-Effekt durch Erfolg ist ueberzeugender als Push von oben.",
+      "key_technique": "Scope-Reduktion auf eigenen Bereich mit Pull-Effekt"
+    },
+    {
+      "id": "P089_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Die Leiterin Shared Services sagt nachdenklich: 'Ich muss 4 Geschaeftsbereiche mit unterschiedlichen Beduerfnissen bedienen. Wenn ich ein System einfuehre, das einem nicht passt, habe ich ein Problem mit allen.'",
+      "customer_context": "Konzern mit Shared-Services-Modell, 1.200 Mitarbeiter. Leiterin steht zwischen den Beduerfnissen der Geschaeftsbereiche.",
+      "correct_response": "Frau Schneider, ich verstehe Ihre Position - Sie muessen es allen recht machen, und keiner darf sich benachteiligt fuehlen. Genau deshalb binden wir alle vier Geschaeftsbereiche von Anfang an ein: Jeder benennt einen Vertreter, der bei der Konfiguration mitgestaltet. So entsteht ein System, das alle mittragen, weil alle mitentschieden haben. Und technisch kann jeder Bereich seine eigenen Regeln haben - unterschiedliche Sortimente, Budgets, Workflows. Bei der Firma Kramer hatte die Shared-Services-Leiterin die gleiche Sorge - nach der Einfuehrung hat sie zum ersten Mal von allen vier Bereichen positives Feedback bekommen.",
+      "wrong_responses": [
+        "Unser System ist so flexibel, dass es fuer jeden Geschaeftsbereich passt.",
+        "Wir koennen eine Anforderungsanalyse pro Geschaeftsbereich machen.",
+        "Vielleicht starten wir mit dem Bereich, der am aufgeschlossensten ist?"
+      ],
+      "explanation": "S-Typen in Vermittlerposition: Partizipation aller Bereiche gibt Sicherheit. Das Versprechen, dass alle mitentscheiden, nimmt die Angst vor Konflikten.",
+      "key_technique": "Partizipatives Vorgehen mit Bereichsautonomie"
+    },
+    {
+      "id": "P089_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der COO sagt offen: 'Wir haben 3 Joint Ventures mit unterschiedlichen Partnern, Beteiligungsgesellschaften und Minderheitsanteile. Jede Struktur hat eigene Compliance-Anforderungen. Meine Rechtsabteilung hat schon Bedenken geaeussert.'",
+      "customer_context": "Komplexer Mischkonzern mit Joint Ventures und Beteiligungen, 3.000 Mitarbeiter. COO muss juristische und organisatorische Komplexitaet bewaeltigen.",
+      "correct_response": "Herr Dr. Maier, diese Komplexitaet nehme ich sehr ernst. Deshalb schlage ich einen strukturierten Drei-Stufen-Ansatz vor: Stufe 1 - Wir starten mit den vollkonsolidierten Gesellschaften, wo Sie volle Entscheidungshoheit haben. Das ist der sichere Bereich. Stufe 2 - Joint Ventures mit klar definierten Mandanten, wo jeder Partner nur seine Daten sieht - Compliance gewaehrleistet. Stufe 3 - Beteiligungen optional spaeter. Fuer Ihre Rechtsabteilung habe ich eine Datenschutz-Dokumentation, Auftragsverarbeitungsvertraege und Referenz-Compliance-Gutachten von vergleichbaren Strukturen. Wir haben das bei der Gruener Holding mit 4 Joint Ventures erfolgreich umgesetzt - inklusive kartellrechtlicher Freigabe.",
+      "wrong_responses": [
+        "Compliance-Anforderungen koennen wir alle abbilden - das ist Standardfunktionalitaet.",
+        "Wir sollten zuerst mit Ihrer Rechtsabteilung sprechen, um die Bedenken zu verstehen.",
+        "Bei Joint Ventures ist es tatsaechlich komplexer - da muessen wir genauer hinschauen."
+      ],
+      "explanation": "Expert-Level bei S-Typen: Strukturierter Stufenplan von sicher zu komplex gibt Kontrolle. Fertige Compliance-Dokumentation und Referenz-Gutachten nehmen juristische Bedenken vorweg.",
+      "key_technique": "Compliance-sicherer Stufenplan mit Referenzgutachten"
+    },
+    {
+      "id": "P089_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "situation": "Der Controller fragt: 'Wie bildet Ihr System unterschiedliche Kostenstellenstrukturen ab? Wir haben 47 Kostenstellen mit 12 verschiedenen Kontierungslogiken.'",
+      "customer_context": "Konzern mit 600 Mitarbeitern. Controller braucht saubere Kostenstellenzuordnung fuer das Reporting.",
+      "correct_response": "Unser System unterstuetzt beliebig viele Kostenstellen mit individuellen Kontierungslogiken. Sie koennen pro Mandant eigene Hierarchien definieren: Kostenstelle, Kostentraeger, Profitcenter, Projektbezug. Die Zuordnung erfolgt automatisch ueber Regelwerke oder manuell bei Sonderfaellen. Exportformate: DATEV, SAP-FI-kompatibel, CSV mit frei definierbaren Feldern. Ihre 47 Kostenstellen mit 12 Logiken sind Standardkonfiguration - die richten wir in einem halben Tag ein.",
+      "wrong_responses": [
+        "Kostenstellen sind kein Problem - das System ist sehr flexibel.",
+        "Wir muessen uns Ihre Kontierungslogiken im Detail anschauen.",
+        "Unsere meisten Kunden haben auch komplexe Kostenstellenstrukturen."
+      ],
+      "explanation": "G-Typen wollen technische Praezision. Genaue Feature-Beschreibung mit Exportformaten und konkreter Aufwandsschaetzung fuer die Einrichtung.",
+      "key_technique": "Technische Feature-Praezision mit Aufwandsschaetzung"
+    },
+    {
+      "id": "P089_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "situation": "Der IT-Architekt analysiert: 'Ihre mandantenfaehige Architektur - ist das Multi-Tenant mit logischer Trennung oder echte Mandantentrennung? Wie sieht es mit Cross-Tenant-Reporting aus, ohne Datenschutzverletzungen?'",
+      "customer_context": "Konzern-IT, 1.500 Mitarbeiter. IT-Architekt evaluiert technische Architektur fuer Konzern-Einsatz.",
+      "correct_response": "Multi-Tenant mit logischer Trennung auf Datenbankebene - Row-Level-Security. Jeder Mandant hat eigene Encryption Keys. Cross-Tenant-Reporting laeuft ueber eine separate Reporting-Schicht mit aggregierten, anonymisierbaren Daten. Der Konzern-Admin sieht konsolidierte Zahlen, ohne auf personenbezogene Daten der Einzelmandanten zugreifen zu koennen. DSGVO-konform, zertifiziert nach ISO 27001. Die technische Architektur-Dokumentation mit Datenflussdiagrammen und Security-Konzept kann ich Ihnen nach NDA zusenden.",
+      "wrong_responses": [
+        "Unsere Cloud-Architektur ist state-of-the-art und sicher.",
+        "Datenschutz ist bei uns hoechste Prioritaet - wir halten alle Standards ein.",
+        "Das koennen wir in einem technischen Deep Dive im Detail besprechen."
+      ],
+      "explanation": "G-Typ IT-Architekt: Technische Architektur auf seinem Level erklaeren. Row-Level-Security, separate Reporting-Schicht, ISO-Zertifizierung und NDA-gestuetzte Dokumentation.",
+      "key_technique": "Architektur-Level-Kommunikation mit NDA-Dokumentation"
+    },
+    {
+      "id": "P089_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "situation": "Der Konzerndatenschutzbeauftragte legt ein 20-seitiges Anforderungsdokument vor: 'Hier sind unsere Datenschutz- und Compliance-Anforderungen fuer Konzern-Software. Binding Corporate Rules, Schrems-II-Konformitaet, Datenlokalisation in der EU. Koennen Sie das unterschreiben?'",
+      "customer_context": "Internationaler Konzern, 4.000 Mitarbeiter, strenge Datenschutzanforderungen. Datenschutzbeauftragter hat Vetorecht bei jeder Softwareeinfuehrung.",
+      "correct_response": "Herr Dr. Schmidt, ich nehme Ihr Anforderungsdokument ernst und beantworte die Kernpunkte direkt: Binding Corporate Rules - wir unterzeichnen Ihre BCR als Sub-Processor. Schrems-II - alle Daten in EU-Rechenzentren Frankfurt und Amsterdam, kein Transfer in Drittlaender, keine US-Cloud-Subprocessors. Datenlokalisation - garantiert vertraglich. Wir haben 23 Konzerne mit vergleichbaren Anforderungsprofilen, darunter 3 mit eigenen BCR. Mein Vorschlag: Ich lasse unser Legal-Team Ihr Dokument Punkt fuer Punkt beantworten. Sie bekommen innerhalb von 5 Werktagen eine vollstaendige Compliance-Stellungnahme mit Nachweisen. Ist das ein fairer Prozess?",
+      "wrong_responses": [
+        "Wir sind DSGVO-konform und haben alle gaengigen Zertifizierungen.",
+        "Ich leite Ihr Dokument an unsere Rechtsabteilung weiter und melde mich dann.",
+        "Die meisten Punkte koennen wir erfuellen - die Details klaeren wir im Projekt."
+      ],
+      "explanation": "Expert-Level bei G-Typen mit juristischem Fokus: Kernpunkte sofort beantworten, dann strukturierten Prozess vorschlagen. 5-Werktage-Commitment zeigt Serositaet. Niemals vage bleiben bei Compliance-Themen.",
+      "key_technique": "Sofort-Beantwortung Kernpunkte + strukturierter Compliance-Prozess"
+    }
+  ]
+}

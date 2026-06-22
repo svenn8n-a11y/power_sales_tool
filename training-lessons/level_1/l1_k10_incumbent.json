@@ -1,0 +1,122 @@
+{
+  "slug": "l1_k10_incumbent",
+  "title": "Einwand: Unser bisheriger Lieferant ist im Vorteil",
+  "level": 1,
+  "tile_group": "7-12",
+  "category": "Wettbewerb & Vergleich",
+  "industry": "Bau/Industrie",
+  "product": "Kleidungsmanagement-System",
+  "source_objection": "P076",
+  "items": [
+    {
+      "id": "l1_k10_D",
+      "correct_type": "D",
+      "context": "Der Entscheider verweist auf einen langjährigen Lieferanten und testet Ihre Standfestigkeit.",
+      "core": {
+        "customer_quote": "Unser Lieferant ist seit 8 Jahren bei uns. Der kennt unsere Leute. Warum sollte ich wechseln?",
+        "tone": "Schnell, kurze Sätze, fallende Melodie, fordernd.",
+        "body_language": [
+          "Vorgebeugt, direkter Blick über 70 Prozent",
+          "Tippt ungeduldig"
+        ],
+        "signal_words": ["seit 8 Jahren", "warum sollte ich", "wechseln"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, knapp, fallende Melodie, direkte Herausforderung 'Warum sollte ich?'.",
+          "body": "Ungeduldiges Tippen bei direktem Blick - Dominanz, nicht Rückzug.",
+          "question_type": "Fordert sofort den überlegenen Grund, kein Detail."
+        },
+        "hidden_psychology": "Kontrolle; 40 Prozent echter Zufriedenheitstest, 40 Prozent Verhandlungshebel, 20 Prozent Test Ihres Durchsetzungsvermögens."
+      },
+      "wrong_type_hints": {
+        "I": "'der kennt unsere Leute' klingt beziehungsorientiert, aber er sagt es knapp, fordernd, ungeduldig - I erzählte warm und ausführlich von der Beziehung.",
+        "S": "Kein Zögern, kein leiser Ton; er fordert und testet statt sich abzusichern.",
+        "G": "Keine Kennzahl, kein Rechenweg; er will den Schlagvorteil, nicht den Beleg."
+      }
+    },
+    {
+      "id": "l1_k10_I",
+      "correct_type": "I",
+      "context": "Gleicher Einwand. Der Gesprächspartner verweist auf eine persönliche Freundschaft.",
+      "core": {
+        "customer_quote": "Ach wissen Sie, unser jetziger Anbieter - den kenne ich persönlich. Der Peter und ich spielen Golf zusammen. Da wechselt man nicht einfach so.",
+        "tone": "Schnell, warm, melodisch schwankend; nostalgisch.",
+        "body_language": [
+          "Lächelt nostalgisch",
+          "Gestikuliert warm",
+          "Erzählt Anekdoten"
+        ],
+        "signal_words": ["kenne ich persönlich", "Golf zusammen", "nicht einfach so"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, Anekdote mit Eigennamen 'der Peter', emotionaler Bezug.",
+          "body": "Nostalgisches Lächeln, warme Gestik.",
+          "question_type": "Keine Sachfrage; die Beziehung selbst ist das Argument."
+        },
+        "hidden_psychology": "50 Prozent echte Beziehung, 30 Prozent Bequemlichkeit, 20 Prozent Angst vor der Konfrontation mit Peter - emotionale Bindung schlägt Fakten."
+      },
+      "wrong_type_hints": {
+        "S": "Beide hängen am Bestehenden, aber I erzählt schnell, warm und persönlich von einer Freundschaft (Beziehung/Status), S spräche langsam und leise über Teamstabilität und Risiko.",
+        "D": "Kein Tempo-Druck, keine Ergebnisfrage; er schwelgt in der Beziehung.",
+        "G": "Keine Daten, keine Erfüllungsquote; reine persönliche Bindung."
+      }
+    },
+    {
+      "id": "l1_k10_S",
+      "correct_type": "S",
+      "context": "Gleicher Einwand. Der Gesprächspartner sorgt sich um die Ruhe im Team.",
+      "core": {
+        "customer_quote": "Unsere Leute kennen den Lieferanten. Die wissen, wie das läuft. Eine Umstellung würde Unruhe ins Team bringen.",
+        "tone": "Langsam, besorgt; erwähnt das Team ständig.",
+        "body_language": [
+          "Schaut besorgt",
+          "Verschränkt die Hände"
+        ],
+        "signal_words": ["unsere Leute", "wie das läuft", "Unruhe ins Team"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, wiederholter Team-Bezug, Sorge-Wortwahl 'Unruhe'.",
+          "body": "Besorgter Blick, verschränkte Hände als Selbstberuhigung - Schutz, nicht Dominanz.",
+          "question_type": "Keine Frage; Sorge um Teamstabilität."
+        },
+        "hidden_psychology": "Sicherheit; 50 Prozent echte Sorge um die Teamstabilität, 30 Prozent eigene Veränderungsangst, 20 Prozent Bequemlichkeit."
+      },
+      "wrong_type_hints": {
+        "I": "Auch hier geht es um 'unsere Leute', aber S spricht langsam, besorgt, schützend statt schnell, warm, nostalgisch - S fürchtet Unruhe, I pflegt eine Freundschaft.",
+        "D": "Kein Tempo, keine Forderung; er sorgt sich und bremst.",
+        "G": "'wissen, wie das läuft' ist eingespielte Sicherheit, keine Kennzahl - G nennt eine Quote (siehe 10-G)."
+      }
+    },
+    {
+      "id": "l1_k10_G",
+      "correct_type": "G",
+      "context": "Gleicher Einwand. Der Entscheider belegt die Zufriedenheit mit einer Kennzahl.",
+      "core": {
+        "customer_quote": "Unser aktueller Lieferant hat eine Erfüllungsquote von 94,3 Prozent. Das ist akzeptabel. Warum sollte ich das Risiko eines Wechsels eingehen?",
+        "tone": "Mittleres Tempo, monoton, präzise.",
+        "body_language": [
+          "Zeigt ein KPI-Dashboard",
+          "Erwartet Daten",
+          "Notiert alles"
+        ],
+        "signal_words": ["Erfüllungsquote", "94,3 Prozent", "Risiko"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, exakte Zahl '94,3 Prozent', Fachwort 'Erfüllungsquote'.",
+          "body": "Eigenes Dashboard, notiert mit.",
+          "question_type": "Risiko-Nutzen-Abwägung mit Datenforderung."
+        },
+        "hidden_psychology": "Logik und Qualität; 50 Prozent echter Datenfokus, 30 Prozent Risiko-Aversion, 20 Prozent will seine Benchmark-Arbeit validiert sehen."
+      },
+      "wrong_type_hints": {
+        "D": "'Warum sollte ich das Risiko eingehen?' klingt fordernd wie D, aber er bleibt monoton und stützt sich auf eine Quote - D wäre schnell, laut und zahllos.",
+        "S": "Das Wort 'Risiko' wirkt sicherheitsorientiert wie S, aber er belegt es mit einer Kennzahl statt mit Teamsorge.",
+        "I": "Keine Beziehung, keine Anekdote; nüchterne Datenlage."
+      }
+    }
+  ]
+}

@@ -1,0 +1,296 @@
+{
+  "objection_id": "P007",
+  "objection_text": "Das Risiko ist mir zu hoch.",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P007_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Geschaeftsfuehrer eines Bauunternehmens (95 MA). Nach der Praesentation aeussert er Bedenken zum Risiko.",
+      "customer_says": "Klingt gut auf dem Papier. Aber was wenn's nicht funktioniert? Ich riskiere nicht 50.000 Euro fuer ein Experiment.",
+      "customer_behavior": ["Verschraenkte Arme", "Skeptischer Blick", "Lehnt sich zurueck", "Wartet auf eine starke Antwort"],
+      "hidden_psychology": "D-Typ will keine Schwaeche zeigen, aber das Risiko ist real. Er braucht konkrete Absicherungen die IHM die Kontrolle lassen.",
+      "correct_approach": {
+        "module": "De-Risking-Paket",
+        "strategy": "Maximale Kontrolle zurueckgeben: Pilot, Exit, Garantie, Meilensteine",
+        "sample_response": "Faire Bedenken. Deshalb mein Vorschlag: Kein Experiment. Ein kontrollierter Test. 30 MA, 90 Tage, Exit jederzeit. Wenn nach 90 Tagen die Einsparungen unter 15% liegen: Volle Erstattung. Dazu: Drei Referenzkunden die Sie DIREKT anrufen koennen - keine Marketing-Referenzen, echte Geschaeftsfuehrer wie Sie. Das Risiko liegt komplett bei uns. Ihr Risiko: 90 Tage testen. Mein Risiko: Alles andere.",
+        "key_techniques": ["Pilot mit Exit-Klausel", "Geld-zurueck-Garantie", "Referenzen zum Direktkontakt", "Risikoverteilung klar machen"]
+      },
+      "wrong_responses": [
+        {"text": "Bei unserer Erfahrung ist das Risiko minimal.", "why_wrong": "Leere Beruhigung. D-Typ will konkrete Absicherung, nicht Worte."},
+        {"text": "Andere Kunden hatten die gleichen Bedenken und sind jetzt zufrieden.", "why_wrong": "Anekdotisch. D-Typ will fuer SICH Garantien, nicht fuer 'andere'."},
+        {"text": "50.000 ist keine grosse Summe wenn Sie die Einsparungen bedenken.", "why_wrong": "Bagatellisiert sein Risikogefuehl. Respektlos."}
+      ],
+      "success_signals": ["Fragt nach den Referenzkontakten", "Will Details zum Pilotprojekt", "Sagt 'Geld zurueck klingt fair'"],
+      "fail_signals": ["Sagt 'Trotzdem zu riskant'", "Verweist auf andere Prioritaeten", "Beendet das Gespraech"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem COO eines Industriekonzerns (250 MA). Im Ersttermin war er interessiert, aber seitdem hat ein Wettbewerber-Projekt bei einem befreundeten Unternehmen spektakulaer versagt. Er ist jetzt deutlich vorsichtiger.",
+      "customer_says": "Ein Bekannter hat ein aehnliches System eingefuehrt. Totale Katastrophe - 6 Monate Chaos, 120.000 Euro versenkt. Sagen Sie mir warum das bei uns anders laufen soll.",
+      "customer_behavior": ["Deutlich skeptischer als im Ersttermin", "Hat die Horror-Geschichte verinnerlicht", "Testet Sie haerter", "Sucht konkrete Unterscheidung"],
+      "hidden_psychology": "Die Horror-Story seines Bekannten hat eine emotionale Mauer aufgebaut. Fakten allein reichen nicht - er braucht eine SPEZIFISCHE Erklaerung warum IHR System anders ist als das gescheiterte.",
+      "correct_approach": {
+        "module": "Differenzierungs-Forensik + Meilenstein-Sicherheit",
+        "strategy": "Die Horror-Story ernst nehmen, analysieren WAS schiefging, und dann zeigen warum Ihr Ansatz strukturell anders ist",
+        "sample_response": "Das ist eine wichtige Geschichte. Darf ich fragen was genau schiefgelaufen ist? [Zuhoeren] [Typische Ursachen: Big-Bang-Einfuehrung, kein Change Management, falscher Anbieter] Genau DAS machen wir anders. Erstens: Keine Big-Bang-Einfuehrung. Wir starten mit EINER Abteilung. Zweitens: Meilenstein-basierte Zahlung - Sie zahlen erst wenn Phase 1 erfolgreich ist. Drittens: Schriftliche KPI-Garantie. Und viertens: Ich gebe Ihnen die Nummer des Geschaeftsfuehrers Ihres Bekannten. Fragen Sie ihn was er sich GEWUENSCHT haette. Dann vergleichen Sie das mit unserem Ansatz.",
+        "key_techniques": ["Horror-Story analysieren", "Strukturelle Unterschiede zeigen", "Meilenstein-basierte Zahlung", "Betroffenen als Referenz nutzen"]
+      },
+      "wrong_responses": [
+        {"text": "Das war ein anderer Anbieter, wir sind anders.", "why_wrong": "Jeder sagt er ist anders. Ohne Beweis wertlos."},
+        {"text": "Solche Geschichten hoere ich oft, aber bei uns...", "why_wrong": "Marginalisiert die Erfahrung seines Bekannten."},
+        {"text": "120.000 Euro sind viel, bei uns waere es weniger.", "why_wrong": "Geht ums Risiko, nicht um die Summe. Ob 50.000 oder 120.000 - Scheitern ist Scheitern."}
+      ],
+      "success_signals": ["Erzaehlt Details der Horror-Story", "Fragt nach Meilenstein-Zahlungen", "Will die KPI-Garantie schriftlich"],
+      "fail_signals": ["Sagt 'Einmal reicht'", "Vergleicht Sie mit dem gescheiterten Anbieter", "Bricht ab"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Vorstandsmeeting eines Konzerns (500 MA). Der Vorstand hat gerade ein grosses IT-Projekt abbrechen muessen (800.000 Euro Verlust). Die Stimmung ist angespannt. Jedes neue Projekt steht unter Generalverdacht.",
+      "customer_says": "[Vorstandsvorsitzender] 'Wir haben gerade 800.000 Euro in den Sand gesetzt. Jeder der jetzt ein neues Projekt vorschlaegt riskiert seinen Kopf. Warum sollte ich IHREM Projekt vertrauen wenn mein eigenes IT-Team versagt hat?'",
+      "customer_behavior": ["Wut und Frustration im Raum", "Niemand wagt etwas zu sagen", "Der Betriebsleiter der Sie eingeladen hat schwitzt", "Vorstand ist auf Kriegspfad"],
+      "hidden_psychology": "Post-Trauma. Der Vorstand sucht Schuldige und will kein neues Risiko. Aber gleichzeitig laufen die operativen Kosten weiter. Er braucht jemanden der ihm zeigt dass NICHT handeln auch ein Risiko ist - aber ohne ihn zu provozieren.",
+      "correct_approach": {
+        "module": "Risk-of-Inaction + Minimaler Einstieg",
+        "strategy": "Das Risiko des NICHT-Handelns aufzeigen und einen so kleinen Einstieg anbieten dass das Risiko gegen Null geht",
+        "sample_response": "Herr [Name], 800.000 Euro sind ein harter Schlag. Ich wuerde an Ihrer Stelle genauso reagieren. Lassen Sie mich eines klarstellen: Ich schlage KEIN Projekt vor. Ich schlage eine Analyse vor. 2 Tage, 3.800 Euro, keine Verpflichtung danach. Ergebnis: Ein Report der zeigt ob und wie viel Ihr Unternehmen bei Workwear verliert. Wenn der Report nichts Signifikantes findet - zahlen Sie nur die Haelfte. Wenn er mehr als 50.000 Euro Einsparpotential findet - entscheiden SIE ob Sie handeln oder nicht. Kein Projekt, kein Risiko, nur Klarheit. Kann ein Report von 3.800 Euro schaden nach einem 800.000-Euro-Verlust?",
+        "key_techniques": ["Trauma anerkennen", "Analyse statt Projekt", "Minimaler Einsatz: 3.800 Euro", "Geld-zurueck bei keinem Ergebnis", "Rhetorische Frage am Ende"]
+      },
+      "wrong_responses": [
+        {"text": "Unser Projekt ist viel kleiner und sicherer als ein IT-Projekt.", "why_wrong": "Vergleich mit dem gescheiterten Projekt. Egal wie klein - 'Projekt' ist jetzt ein Trigger-Wort."},
+        {"text": "Gerade JETZT muessen Sie in Effizienz investieren!", "why_wrong": "Druck nach Verlust. Vorstand wird feindlich."},
+        {"text": "Wir haben eine makellose Erfolgsquote.", "why_wrong": "Das IT-Team hatte auch eine gute Quote vor dem Scheitern. Versprechen sind wertlos."}
+      ],
+      "success_signals": ["Vorstand wird ruhiger", "Sagt 'Eine Analyse ist kein Projekt...'", "Fragt was die Analyse beinhaltet"],
+      "fail_signals": ["Sagt 'NICHTS Neues dieses Jahr'", "Betriebsleiter wird aus dem Meeting geschickt", "Vorstand wird lauter"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Gespraech mit der HR-Leiterin eines Handwerksbetriebs (55 MA). Sie findet das System spannend, hat aber ein ungutes Bauchgefuehl.",
+      "customer_says": "Irgendwie hab ich ein komisches Gefuehl dabei... was wenn die Mitarbeiter das nicht annehmen? Das waere mir so peinlich!",
+      "customer_behavior": ["Beisst sich auf die Lippe", "Schaut zur Seite", "Spielt mit dem Kugelschreiber", "Lacht nervoes"],
+      "hidden_psychology": "Ihr Risiko ist nicht finanziell sondern SOZIAL. Sie hat Angst vor Blamage wenn das Projekt scheitert. I-Typen fuerchten Gesichtsverlust mehr als Geldverlust.",
+      "correct_approach": {
+        "module": "Soziale Sicherheit + Erfolgsgeschichte",
+        "strategy": "Ihr soziales Risiko adressieren und eine Geschichte erzaehlen die zeigt wie eine aehnliche Person Erfolg hatte",
+        "sample_response": "Dieses Gefuehl kenne ich von vielen HR-Leiterinnen. Wissen Sie was eine mir erzaehlt hat? Sie hatte genau die gleiche Angst. Dann hat sie einfach 5 Mitarbeiter gefragt: 'Wie waere es wenn ihr eure Workwear selbst bestellen koenntet, in 3 Klicks?' Alle 5 sagten: 'Warum haben wir das nicht laengst?!' Sie hat den Test mit diesen 5 gestartet - und nach 2 Wochen wollte die ganze Firma mitmachen. Ihr Tipp war: 'Fang klein an, mit den Begeisterten.' Koennte das bei Ihnen auch funktionieren?",
+        "key_techniques": ["Gefuehl validieren", "Parallele Geschichte einer aehnlichen Person", "Kleiner Start mit Begeisterten", "Offene Frage am Ende"]
+      },
+      "wrong_responses": [
+        {"text": "Keine Sorge, 95% der Nutzer sind zufrieden!", "why_wrong": "Statistik hilft nicht gegen Bauchgefuehl. I-Typ braucht Geschichten."},
+        {"text": "Die Mitarbeiter werden das lieben, das garantiere ich!", "why_wrong": "Leere Garantie. Und was wenn nicht? Dann ist die Blamage noch groesser."},
+        {"text": "Das Risiko ist objektiv sehr gering.", "why_wrong": "Ihr Risiko ist nicht objektiv sondern emotional. 'Objektiv gering' hilft nicht."}
+      ],
+      "success_signals": ["Sagt 'Die Geschichte klingt wie bei uns!'", "Ueberlegt wer die Begeisterten sind", "Lacht erleichtert statt nervoes"],
+      "fail_signals": ["Sagt 'Trotzdem unsicher'", "Wechselt das Thema", "Wird leiser"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Der Vertriebsleiter eines Bauunternehmens (130 MA) hat in der Vergangenheit ein Software-Projekt vorgeschlagen das gescheitert ist. Seitdem traut er sich nicht mehr Projekte einzubringen.",
+      "customer_says": "Ehrlich gesagt - ich hab mich schon einmal mit so einem Projekt die Finger verbrannt. Die Kollegen machen immer noch Witze darueber. Ich will das nicht nochmal durchmachen.",
+      "customer_behavior": ["Schaut auf den Tisch", "Spricht leiser als ueblich", "Lacht ueber sich selbst als Schutzmechanismus", "Will das Thema eigentlich wechseln"],
+      "hidden_psychology": "Trauma von vergangener Blamage. Das Risiko ist zu 100% emotional/sozial, nicht finanziell. Er braucht Rehabilitation und die Sicherheit dass er diesmal als Held dastehen wird.",
+      "correct_approach": {
+        "module": "Ego-Rehabilitation + Bulletproof-Ansatz",
+        "strategy": "Die vergangene Erfahrung in eine Staerke verwandeln und einen Ansatz vorschlagen der 'bulletproof' gegen Blamage ist",
+        "sample_response": "Wissen Sie was? Dass Sie sich damals die Finger verbrannt haben macht Sie zum perfekten Projektleiter fuer sowas. Warum? Weil Sie wissen was schiefgehen kann. Die Kollegen die Witze machen haben nie etwas riskiert. Sie schon. Und deshalb machen wir es diesmal so dass KEIN Witz moeglich ist: Erstens - Pilot, keine grosse Ansage vorher. Stille Einfuehrung. Zweitens - Die Mitarbeiter testen selbst. WENN sie begeistert sind, erzaehlen SIE es weiter - nicht Sie. Drittens - Falls es nicht klappt: War nur ein Test, kein Projekt. Null Blamage-Potential. Aber wenn es klappt? Dann sind SIE derjenige der es als Erster gesehen hat. Comeback-Story statt Witz.",
+        "key_techniques": ["Scheitern als Staerke framen", "Stille Einfuehrung ohne Ansage", "Mitarbeiter als Botschafter", "Comeback-Story versprechen"]
+      },
+      "wrong_responses": [
+        {"text": "Das war ein anderes Projekt, das hier ist sicher!", "why_wrong": "Invalidiert seine Erfahrung. Er hat gerade sein verletzliches Ich gezeigt."},
+        {"text": "Die Kollegen vergessen das, wenn das hier klappt.", "why_wrong": "Ungewiss. Was wenn es NICHT klappt? Dann wird es schlimmer."},
+        {"text": "Vielleicht sollte jemand anderes das Projekt leiten?", "why_wrong": "Nimmt ihm die letzte Chance auf Rehabilitation."}
+      ],
+      "success_signals": ["Richtet sich auf", "Sagt 'Comeback-Story, das gefaellt mir'", "Uebelegt wer testen koennte"],
+      "fail_signals": ["Schuettelt den Kopf", "Sagt 'Lieber nicht'", "Wechselt definitiv das Thema"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Mittagessen mit dem Personalvorstand eines Konzerns (400 MA). Er soll in 2 Wochen dem Gesamtvorstand das Projekt vorschlagen. Aber ein Vorstandskollege (der CFO) hat oeffentlich gesagt dass 'HR immer teure Spielzeuge kauft'. Der Personalvorstand hat Angst vor der Bloesstellung.",
+      "customer_says": "Unter uns - der CFO hat letztens vor dem ganzen Vorstand gesagt, HR kauft nur teure Spielzeuge. Wenn ich jetzt mit einem Workwear-System komme, wird er mich zerfleischen. Und der CEO wird lachen. Ich kann das nicht riskieren.",
+      "customer_behavior": ["Fluestert fast", "Schaut ob jemand zuhoert", "Trinkt mehr als er isst", "Wirkt angespannt und mutlos"],
+      "hidden_psychology": "Politische Angst. Der CFO ist sein interner Rivale. Jedes Projekt das er vorschlaegt wird vom CFO torpediert - nicht wegen der Sache, sondern wegen der Person. Er braucht eine Strategie die den CFO zum Verbündeten macht.",
+      "correct_approach": {
+        "module": "Politische Judo-Strategie",
+        "strategy": "Den CFO nicht umgehen sondern EINBINDEN - ihn zum Co-Sponsor machen, dann kann er nicht mehr dagegen sein",
+        "sample_response": "Verstehe - der CFO ist der Schluessel. Statt gegen ihn zu kaempfen, machen wir ihn zum Partner. Hier mein Vorschlag: Gehen Sie ZUERST zum CFO. Nicht mit einem Projekt, sondern mit einer Frage: 'Ich habe gehoert dass wir bei Workwear hohe versteckte Kosten haben. Koennten wir das gemeinsam untersuchen?' Der CFO LIEBT Kosten-Aufdeckung - das ist sein Ding. Wenn er die Analyse mit initiiert, kann er nicht dagegen sein wenn die Ergebnisse ein System empfehlen. Er wird es sogar als SEINEN Erfolg verkaufen. Und Sie haben was Sie wollen. Darf ich Ihnen die Fragen vorbereiten die Sie dem CFO stellen?",
+        "key_techniques": ["CFO zum Partner machen", "Seine Staerke nutzen: Kosten-Aufdeckung", "Gemeinsame Initiative statt HR-Projekt", "Politische Judo-Taktik"]
+      },
+      "wrong_responses": [
+        {"text": "Der CFO versteht den Wert nicht, gehen Sie ueber den CEO.", "why_wrong": "Eskalation macht den CFO zum Feind. Politisch toedlich."},
+        {"text": "Bringen Sie einfach die Zahlen mit, die sprechen fuer sich.", "why_wrong": "Zahlen schuetzen nicht vor politischen Angriffen. Der CFO wird Loecher finden."},
+        {"text": "Ihr HR-Projekt ist kein Spielzeug, das muessen Sie klarstellen.", "why_wrong": "Defensiv. Und 'klarstellen' gegenueber dem CFO eskaliert den Konflikt."}
+      ],
+      "success_signals": ["Setzt sich aufrechter hin", "Sagt 'Den CFO ZUERST fragen... das ist schlau'", "Fragt nach den vorbereiteten Fragen"],
+      "fail_signals": ["Schuettelt den Kopf", "Sagt 'Der CFO wuerde mir nie zuhoeren'", "Bestellt den Nachtisch als Ablenkung"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefonat mit dem Betriebsleiter eines Familienbetriebs (50 MA). Er ist grundsaetzlich interessiert, aber sehr vorsichtig.",
+      "customer_says": "Was wenn das Ganze schiefgeht? Wir koennen uns keinen Fehler leisten. Unser Betrieb laeuft stabil, warum sollte ich das aufs Spiel setzen?",
+      "customer_behavior": ["Spricht langsam und bedaechtig", "Betont 'stabil'", "Will nichts kaputt machen", "Fragt mehrfach nach Sicherheiten"],
+      "hidden_psychology": "S-Typ maximiert Sicherheit, nicht Rendite. Der aktuelle stabile Zustand ist mehr wert als eine potentielle Verbesserung. Er braucht absolute Rueckfall-Sicherheit.",
+      "correct_approach": {
+        "module": "Dreifach-Sicherheitsnetz",
+        "strategy": "Drei aufeinanderfolgende Sicherheitsebenen anbieten die jedes Risiko eliminieren",
+        "sample_response": "Herr [Name], Ihre Stabilitaet ist das Wichtigste. Deshalb mein dreifaches Sicherheitsnetz: Erstens - Pilot mit nur 10 Mitarbeitern. Ihr Kernbetrieb laeuft weiter wie bisher, null Risiko. Zweitens - Parallelbbetrieb: Das alte System bleibt AKTIV waehrend wir testen. Kein Umschalten, kein Ausfall. Drittens - jederzeit Stopp: Sie sagen Halt, wir stoppen sofort und alles ist wie vorher. Kein Vertrag, keine Kuendigungsfrist waehrend des Pilots. Wollen Sie es sich mal anschauen? Ohne Verpflichtung, einfach nur schauen.",
+        "key_techniques": ["Dreifaches Sicherheitsnetz", "Parallelbetrieb betonen", "Jederzeit Stopp", "Nur schauen, keine Verpflichtung"]
+      },
+      "wrong_responses": [
+        {"text": "Wer nicht wagt, der nicht gewinnt!", "why_wrong": "Das Gegenteil von dem was ein S-Typ hoeren will."},
+        {"text": "Das Risiko ist wirklich minimal.", "why_wrong": "Fuer IHN ist es nicht minimal. Sein Betrieb steht auf dem Spiel."},
+        {"text": "Ihre Wettbewerber optimieren schon laengst.", "why_wrong": "Druck und FOMO. S-Typ reagiert allergisch auf Dringlichkeit."}
+      ],
+      "success_signals": ["Fragt nach dem Parallelbetrieb", "Sagt 'Nur schauen koennte ich'", "Erkundigt sich nach den 10 Mitarbeitern"],
+      "fail_signals": ["Sagt 'Lieber nicht'", "Betont nochmal die Stabilitaet", "Beendet freundlich aber bestimmt"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Vor-Ort bei einem Bauunternehmen (120 MA). Die Personalleiterin ist Ihre Championin, aber ihr Mann (der in der Branche arbeitet) hat ihr abgeraten weil 'solche Systeme nie funktionieren'.",
+      "customer_says": "Mein Mann arbeitet bei einem Wettbewerber und sagt, diese Systeme machen nur Aerger. Er kennt sich aus. Und ich will keinen Stress zu Hause UND in der Firma. Verstehen Sie?",
+      "customer_behavior": ["Spricht leise", "Schaut unsicher", "Will Harmonie auf allen Ebenen", "Erwaehnt den Mann mehrfach"],
+      "hidden_psychology": "Doppelte Loyalitaet: Firma UND Ehemann. S-Typ wird nie eine Entscheidung treffen die in einem dieser Bereiche Konflikt erzeugt. Loesung muss BEIDE Bereiche beruecksichtigen.",
+      "correct_approach": {
+        "module": "Familien-kompatible Beweisfuehrung",
+        "strategy": "Dem Ehemann indirekt Recht geben und gleichzeitig zeigen warum IHR System die Ausnahme ist - mit Beweisen die SIE ihm zeigen kann",
+        "sample_response": "Ihr Mann hat nicht ganz unrecht - viele Systeme halten nicht was sie versprechen. Das zeigt dass er sich Sorgen um Sie macht. Was wenn wir ihm die Sorge nehmen? Mein Vorschlag: Ich gebe Ihnen einen kurzen Vergleich - eine halbe Seite - der zeigt worin sich unser System von den Problemfaellen unterscheidet. Und eine Referenz eines Ehepaars das gemeinsam ein Bauunternehmen fuehrt und unser System nutzt. Frau [Referenz] hat gesagt: 'Mein Mann war auch skeptisch. Nach 3 Monaten hat er zugegeben dass er falsch lag.' Darf ich Ihnen das zuschicken?",
+        "key_techniques": ["Mann nicht widersprechen", "Sorge als Fuersorglichkeit framen", "Material fuer den Mann mitgeben", "Ehepaar-Referenz"]
+      },
+      "wrong_responses": [
+        {"text": "Ihr Mann kennt unser System nicht.", "why_wrong": "Greift den Ehemann an. S-Typ schuetzt Familie ueber alles."},
+        {"text": "Sie muessen doch nicht Ihren Mann fragen!", "why_wrong": "Missachtet ihre Familiendynamik. Respektlos."},
+        {"text": "Die meisten Partner aendern ihre Meinung wenn sie die Ergebnisse sehen.", "why_wrong": "Zu pauschal. Sie braucht konkretes Material, nicht Versprechen."}
+      ],
+      "success_signals": ["Will den Vergleich fuer den Mann", "Interessiert sich fuer die Ehepaar-Referenz", "Laechelt erleichtert"],
+      "fail_signals": ["Sagt 'Lieber nicht, mein Mann wird sauer'", "Zieht sich zurueck", "Wechselt das Thema"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Meeting mit dem gesamten Verwaltungsteam (4 Personen) eines Bauunternehmens (180 MA). Die Teamleiterin hat das Projekt vorangetrieben, aber eine Kollegin hat recherchiert und negative Bewertungen gefunden. Das Team ist gespalten und verunsichert.",
+      "customer_says": "[Teamleiterin, S-Typ] 'Meine Kollegin hat Bewertungen gefunden wo Kunden unzufrieden waren. [Kollegin legt Ausdrucke hin] Wenn das stimmt, riskieren wir unsere ganze Abteilung. Und ich moechte nicht diejenige sein die das verantwortet. Das Team ist verunsichert und ich auch.'",
+      "customer_behavior": ["Alle 4 schauen auf die negativen Bewertungen", "Kollegin hat Arme verschraenkt", "Teamleiterin schaut hilfesuchend", "Angespannte Stimmung"],
+      "hidden_psychology": "Negative Bewertungen wirken auf S-Typen 3x staerker als positive. Die Kollegin hat (unbewusst oder bewusst) das Projekt sabotiert. Die Teamleiterin will Konsens aber kann die negativen Bewertungen nicht entkraeften.",
+      "correct_approach": {
+        "module": "Bewertungs-Transparenz + Team-Sicherheit",
+        "strategy": "Die negativen Bewertungen nicht wegdiskutieren sondern ernst nehmen, erklaeren, und das gesamte Bild zeigen. Die Kollegin einbinden statt sie zu uebergehen.",
+        "sample_response": "Danke fuer die Offenheit - und Frau [Kollegin], danke dass Sie so gruendlich recherchiert haben. Das ist wichtig. Darf ich die Bewertungen sehen? [Liest] Zwei Punkte: Erstens - diese Bewertung ist von 2023, vor unserem grossen Update. Der Kunde nutzt heute noch unser System und hat die Bewertung korrigiert. Hier der aktuelle Stand. Zweitens - bei 47 Kunden haben wir 3 negative Bewertungen. Das sind 6%. 94% sind zufrieden bis sehr zufrieden. Mein Vorschlag an das gesamte Team: Waehlen Sie SELBST 3 unserer Kunden aus - ich gebe Ihnen die komplette Liste. Rufen Sie die an. Nicht die die ich vorschlage, sondern die SIE waehlen. Dann entscheiden Sie als Team. Fair?",
+        "key_techniques": ["Kollegin loben statt widerlegen", "Bewertungen konkret adressieren", "Gesamtbild zeigen", "Team waehlt selbst Referenzen", "Demokratische Entscheidung"]
+      },
+      "wrong_responses": [
+        {"text": "Online-Bewertungen sind oft nicht repraesentativ.", "why_wrong": "Invalidiert die Recherche der Kollegin. Sie fuehlt sich nicht ernst genommen."},
+        {"text": "Schauen Sie lieber auf die positiven Bewertungen.", "why_wrong": "Cherry-Picking. Das Team sieht die negativen und die ignorieren ist unglaubwuerdig."},
+        {"text": "Jedes System hat ein paar unzufriedene Kunden.", "why_wrong": "Bagatellisiert. S-Typ-Team nimmt JEDE negative Bewertung ernst."}
+      ],
+      "success_signals": ["Kollegin nickt bei der Erklaerung", "Team diskutiert welche Kunden sie anrufen wollen", "Teamleiterin entspannt sich"],
+      "fail_signals": ["Kollegin findet neue Einwaende", "Teamleiterin sagt 'Wir muessen nochmal drueber nachdenken'", "Meeting loest sich auf"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Ersttermin mit dem IT-Leiter eines Industrieunternehmens (70 MA). Er will eine systematische Risikoanalyse bevor er weitermacht.",
+      "customer_says": "Ich brauche eine vollstaendige Risikoanalyse. Technische Risiken, Datenmigration, Ausfallzeiten, Abhaengigkeiten. Ohne die mache ich keinen Schritt.",
+      "customer_behavior": ["Hat Checkliste dabei", "Tippt auf jeden Punkt", "Will Dokumentation", "Kein Verhandlungsspielraum"],
+      "hidden_psychology": "G-Typ braucht vollstaendige Information bevor er eine Entscheidung trifft. Das ist kein Blocker sondern eine Einladung: Liefern Sie die Analyse, und der Weg ist frei.",
+      "correct_approach": {
+        "module": "Risiko-Matrix-Workshop",
+        "strategy": "Die Risikoanalyse nicht SCHICKEN sondern GEMEINSAM erarbeiten - damit er die Kontrolle behaelt",
+        "sample_response": "Perfekter Ansatz. Ich habe eine Standard-Risiko-Matrix mit 23 Kategorien. Aber statt Ihnen meine zu schicken, schlage ich vor: Wir fuellen sie GEMEINSAM aus. 90 Minuten Workshop. Sie bewerten das Risiko aus Ihrer Perspektive, ich ergaenze unsere Erfahrungswerte und Mitigationsstrategien. Am Ende haben Sie ein Dokument das IHREN Standards entspricht, nicht meinem Marketing. Wann passt Ihnen der Workshop?",
+        "key_techniques": ["Gemeinsame Erarbeitung", "Seine Standards, nicht Ihre", "Strukturierte Risiko-Matrix", "Konkreter Termin"]
+      },
+      "wrong_responses": [
+        {"text": "Kein Risiko bei uns, wir haben 100% Erfolgsquote!", "why_wrong": "Unglaubwuerdig. Jedes Projekt hat Risiken. G-Typ erkennt Marketing sofort."},
+        {"text": "Ich schicke Ihnen unsere Risikoanalyse per Mail.", "why_wrong": "IHRE Analyse ist voreingenommen. Er will SEINE Analyse."},
+        {"text": "Die technischen Details klaeren wir in der Implementierung.", "why_wrong": "G-Typ klaert VORHER, nicht waehrend. Ohne Analyse kein Start."}
+      ],
+      "success_signals": ["Oeffnet den Kalender fuer den Workshop", "Fragt nach der 23-Kategorien-Matrix", "Sagt 'Gemeinsam ist der richtige Ansatz'"],
+      "fail_signals": ["Sagt 'Schicken Sie mir erstmal was Schriftliches'", "Will keinen Termin machen", "Verweist auf interne Pruefung"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem CFO und Datenschutzbeauftragten eines Mittelstaendlers (150 MA). Der DSB hat erhebliche Bedenken wegen DSGVO und Datenverarbeitung. Der CFO wartet auf das OK des DSB.",
+      "customer_says": "[DSB] 'Ich habe drei kritische DSGVO-Punkte identifiziert: 1) Wo werden personenbezogene MA-Daten gespeichert? 2) Wer hat Zugriff auf Bestellhistorien? 3) Wie ist die Loeschfrist geregelt? Ohne zufriedenstellende Antworten blockiere ich das Projekt.'",
+      "customer_behavior": ["DSB hat DSGVO-Checkliste", "CFO schaut zum DSB", "DSB ist der Gatekeeper", "Beide warten auf praezise Antworten"],
+      "hidden_psychology": "Der DSB ist der Schluessel. Wenn er zufrieden ist, gibt der CFO frei. Er braucht EXAKTE, dokumentierte Antworten - keine allgemeinen Datenschutz-Versprechen.",
+      "correct_approach": {
+        "module": "DSGVO-Compliance-Paket",
+        "strategy": "Jeden der 3 Punkte praezise und mit Dokumentation beantworten, plus DPA anbieten",
+        "sample_response": "Exzellente Punkte. Hier die Antworten: Zu 1) Daten liegen in Frankfurt, AWS EU-West, ISO 27001 zertifiziert. Kein Transfer ausserhalb EU. Hier unser Zertifikat. Zu 2) Rollenbasiertes Zugriffskonzept: Nur HR-Admin sieht personenbezogene Daten. Teamleiter sehen nur aggregierte Bestellungen. Technisch: RBAC mit Audit-Log. Zu 3) Automatische Loeschung 24 Monate nach Austritt des MA, konfigurierbar auf 6/12/36 Monate nach Ihren Anforderungen. Ich habe ausserdem unsere DPA (Datenverarbeitungsvereinbarung) mitgebracht - 14 Seiten, juristisch geprueft, sofort unterschriftsreif. Moechten Sie die durchgehen?",
+        "key_techniques": ["Punkt-fuer-Punkt Beantwortung", "Zertifikate und Dokumentation", "DPA vorbereitet dabei", "Technische Praezision"]
+      },
+      "wrong_responses": [
+        {"text": "Wir sind DSGVO-konform, keine Sorge.", "why_wrong": "Allgemein und unbelegt. DSB braucht SPEZIFISCHE Nachweise."},
+        {"text": "Unsere Rechtsabteilung kann das mit Ihrem DSB klaeren.", "why_wrong": "Verzoegerung. Und der DSB will JETZT Antworten, nicht spaeter."},
+        {"text": "Wir haben noch nie DSGVO-Probleme gehabt.", "why_wrong": "Irrelevant. Die Frage ist nicht ob Sie Probleme HATTEN sondern wie Sie sie VERHINDERN."}
+      ],
+      "success_signals": ["DSB oeffnet die DPA", "Stellt Nachfragen zu den Loeschfristen", "Sagt 'Das ist solide'"],
+      "fail_signals": ["DSB sagt 'Reicht nicht'", "Will externe Pruefung beauftragen", "Blockiert formal"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P007_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Audit durch den externen IT-Sicherheitsberater eines Konzerns (500 MA). Der Berater hat Zugang zu Ihrer technischen Dokumentation erhalten und einen 45-seitigen Sicherheits-Report erstellt. Er hat 12 Risiken identifiziert, davon 3 als 'kritisch' eingestuft.",
+      "customer_says": "[IT-Sicherheitsberater, per Videocall] 'Mein Report identifiziert 12 Sicherheitsrisiken. 3 davon stufe ich als kritisch ein: 1) Ihre API-Authentifizierung nutzt OAuth 2.0 ohne PKCE - angreifbar durch Authorization Code Interception. 2) Die Verschluesselung der Bestelldaten nutzt AES-128, nicht AES-256. 3) Kein SOC-2-Audit dokumentiert. Bis diese 3 Punkte geloest sind, empfehle ich dem Kunden GEGEN eine Implementierung.'",
+      "customer_behavior": ["Teilt Bildschirm mit dem Report", "Markiert kritische Stellen rot", "Sachlich und methodisch", "Wartet auf technische Antworten"],
+      "hidden_psychology": "Der Berater macht seinen Job. Er ist nicht gegen Sie, aber seine Reputation haengt an der Gruendlichkeit. Er WILL dass Sie die Punkte loesen - dann kann er seine Empfehlung aendern.",
+      "correct_approach": {
+        "module": "Technischer Deep-Dive + Sofort-Massnahmen",
+        "strategy": "Jeden kritischen Punkt technisch praezise adressieren: Wo er recht hat, sofortige Loesung anbieten. Wo er falsch liegt, mit Beweisen korrigieren.",
+        "sample_response": "Vielen Dank fuer den gruendlichen Report. Zu den 3 kritischen Punkten: Punkt 1 - OAuth ohne PKCE: Korrekt identifiziert. Wir haben PKCE im aktuellen Release 4.2.1 implementiert, der Report basiert auf unserer Dokumentation von 4.1. Hier das aktuelle Security Changelog. Punkt 2 - AES-128: Unsere Datenbankschicht nutzt AES-128, die Transportschicht AES-256/TLS 1.3. Fuer die Datenbankschicht koennen wir auf AES-256 upgraden - Aufwand: 2 Wochen, keine Kosten fuer den Kunden. Ich committe das schriftlich. Punkt 3 - SOC-2: Unser SOC-2 Typ I Audit laeuft aktuell, Abschluss in 6 Wochen. Interim: Hier unser Pen-Test-Bericht von [Firma], durchgefuehrt vor 3 Monaten. Soll ich Ihnen Zugang zu unserem Security-Portal geben fuer die restlichen 9 Punkte?",
+        "key_techniques": ["Punkt-fuer-Punkt technisch", "Wo richtig: Sofortloesung anbieten", "Wo veraltet: Aktuelles Dokument zeigen", "Security-Portal-Zugang anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Diese Risiken sind theoretisch und in der Praxis irrelevant.", "why_wrong": "Beleidigt den Berater und seine Expertise. Er wird GEGEN Sie empfehlen."},
+        {"text": "Wir koennen die Details bilateral mit Ihrem IT-Team klaeren.", "why_wrong": "Er IST das IT-Security-Team. Es gibt kein 'bilateral' an ihm vorbei."},
+        {"text": "Unsere anderen Kunden hatten keine Sicherheitsprobleme.", "why_wrong": "Anekdotisch. Keine Sicherheitsprobleme in der Vergangenheit sagt nichts ueber aktuelle Schwachstellen."}
+      ],
+      "success_signals": ["Berater akzeptiert die PKCE-Korrektur", "Notiert das AES-256-Commitment", "Fragt nach dem SOC-2-Zeitplan"],
+      "fail_signals": ["Haelt an 'kritisch'-Einstufung fest", "Will zusaetzliches externes Audit", "Empfiehlt weiterhin dagegen"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

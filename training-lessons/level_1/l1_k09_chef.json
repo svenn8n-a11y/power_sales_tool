@@ -1,0 +1,124 @@
+{
+  "slug": "l1_k09_chef",
+  "title": "Einwand: Muss mit Chef abstimmen",
+  "level": 1,
+  "tile_group": "7-12",
+  "category": "Autorität & Entscheidung",
+  "industry": "Bau/Verwaltung",
+  "product": "Berufsbekleidungs-Service",
+  "source_objection": "P063",
+  "items": [
+    {
+      "id": "l1_k09_D",
+      "correct_type": "D",
+      "context": "Projektleiter im Straßenbau, ergebnisorientiert, will schnell zu einem Ergebnis.",
+      "core": {
+        "customer_quote": "Finde ich gut, aber ich muss das kurz mit meinem Chef abstimmen. Ich melde mich.",
+        "tone": "Schnell, knapp, bestimmt; fallende Satzmelodie.",
+        "body_language": [
+          "Steht bereits halb auf",
+          "Schaut auf die Uhr",
+          "Will das Gespräch beenden"
+        ],
+        "signal_words": ["finde ich gut", "kurz abstimmen", "ich melde mich"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Knapp, schnell, fallende Melodie, verkürztes 'kurz abstimmen'.",
+          "body": "Halbes Aufstehen, Uhrblick - Tempo- und Kontrollsignal.",
+          "question_type": "Keine Frage, sondern Gesprächsabschluss; 'Ich melde mich' als Tempo-Manöver."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; das 'Ich melde mich' ist oft eine höfliche Absage, er will den schnellen Abschluss."
+      },
+      "wrong_type_hints": {
+        "S": "Der Chef-Verweis klingt nach S-Absicherung, aber Tempo schnell und Haltung drängend statt leise/loyal-zögerlich - S bliebe sitzen und fragte vorsichtig nach.",
+        "I": "Keine Begeisterung, keine Chef-Anekdote; knapp und abschließend.",
+        "G": "Keine technische Freigabe, keine Datenfrage; will weg, nicht prüfen."
+      }
+    },
+    {
+      "id": "l1_k09_I",
+      "correct_type": "I",
+      "context": "Gleiche Delegation. Die Sachbearbeiterin ist sichtlich begeistert.",
+      "core": {
+        "customer_quote": "Das ist ja klasse! Ich rede auf jeden Fall mit meinem Chef drüber. Der ist eigentlich auch offen für Neues. Ich hoffe, er findet es genauso gut wie ich!",
+        "tone": "Schnell, enthusiastisch, melodisch schwankend; optimistisch, unstrukturiert.",
+        "body_language": [
+          "Lebhaft, expressiv",
+          "Erzählt persönliche Geschichten über den Chef",
+          "Will gefallen und helfen"
+        ],
+        "signal_words": ["klasse", "offen für Neues", "genauso gut wie ich"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, emotionale Adjektive 'klasse', subjektives 'wie ich'.",
+          "body": "Lebhafte Mimik, Anekdoten über den Chef.",
+          "question_type": "Keine Sachfrage; sie sucht Zustimmung und will helfen."
+        },
+        "hidden_psychology": "Anerkennung; begeistert, aber ohne Plan, das Thema strukturiert zu präsentieren - ohne Unterstützung wird der Chef-Bericht enthusiastisch, aber unkonkret."
+      },
+      "wrong_type_hints": {
+        "D": "'auf jeden Fall, ich rede mit dem Chef' wirkt entschlossen, aber sie ist warm, ausschweifend und will gefallen - D wäre knapp und ergebnisgetrieben.",
+        "S": "Sie zögert nicht und fürchtet keinen Fehler; sie sprudelt vor Begeisterung statt vorsichtig abzusichern.",
+        "G": "Keine technische Prüfung, keine Daten; reine Stimmung."
+      }
+    },
+    {
+      "id": "l1_k09_S",
+      "correct_type": "S",
+      "context": "Gleiche Delegation. Der Magazinverwalter ist vorsichtig und loyal.",
+      "core": {
+        "customer_quote": "Das hört sich schon gut an. Aber ich muss unbedingt erstmal meinen Chef fragen. Ich möchte nichts ohne seine Zustimmung machen.",
+        "tone": "Vorsichtig, leise, langsam; freundlich.",
+        "body_language": [
+          "Nickt viel, sagt wenig",
+          "Will keinen Fehler machen",
+          "Loyal-zurückhaltend"
+        ],
+        "signal_words": ["unbedingt erst fragen", "nichts ohne Zustimmung", "möchte"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Leise, langsam, Absicherungsformel 'nichts ohne seine Zustimmung', Konjunktiv-Nähe 'möchte'.",
+          "body": "Vieles Nicken bei wenig Eigenaussage.",
+          "question_type": "Keine eigene Frage; sucht Rückendeckung der Autorität."
+        },
+        "hidden_psychology": "Sicherheit; Angst, eigenmächtig zu handeln und kritisiert zu werden - braucht die Gewissheit, dass der Chef einverstanden ist."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Tempo, kein Drängen; er sichert ab statt abzuschließen.",
+        "I": "Keine Begeisterung, keine Anekdote; leise und vorsichtig statt überschwänglich.",
+        "G": "'Zustimmung des Chefs' ist Sicherheits-/Loyalitätswunsch, keine technische Freigabe oder Datenprüfung."
+      }
+    },
+    {
+      "id": "l1_k09_G",
+      "correct_type": "G",
+      "context": "Gleiche Delegation. Der Systemadministrator hat die Lösung bereits selbst getestet.",
+      "core": {
+        "customer_quote": "Die API-Schnittstelle passt zu unserer Infrastruktur. Aber die Freigabe muss mein IT-Leiter erteilen. Ohne seine Unterschrift läuft nichts.",
+        "tone": "Mittleres Tempo, monoton, technisch präzise.",
+        "body_language": [
+          "Sachlich und fokussiert",
+          "Hat eigene Tests durchgeführt",
+          "Denkt in Prozessen und Freigaben"
+        ],
+        "signal_words": ["API-Schnittstelle", "Freigabe", "Unterschrift"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Fachterminologie 'API-Schnittstelle', konditionale Struktur 'ohne ... läuft nichts'.",
+          "body": "Eigene Tests, sachlicher Fokus.",
+          "question_type": "Verweist auf einen formalen Freigabeprozess, nicht auf eine Person als Schutz."
+        },
+        "hidden_psychology": "Logik und Qualität; will fachlich einwandfrei agieren und den IT-Leiter mit lückenloser Dokumentation überzeugen."
+      },
+      "wrong_type_hints": {
+        "S": "Der Verweis auf eine höhere Instanz klingt wie S-Loyalität, aber er hat selbst getestet und argumentiert über Prozess und Schnittstelle, nicht über Angst - S sucht Schutz, G sucht Korrektheit.",
+        "D": "Kein Tempo, kein Ergebnis-Sofort; er prüft und dokumentiert.",
+        "I": "Keine Begeisterung, keine Beziehung; rein technisch."
+      }
+    }
+  ]
+}

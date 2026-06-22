@@ -1,0 +1,126 @@
+{
+  "slug": "l1_k03_büro",
+  "title": "Termin im Büro des Kunden",
+  "level": 1,
+  "tile_group": "1-6",
+  "category": "Erstkontakt",
+  "industry": "Workwear",
+  "product": "Kleidungsmanagement-System",
+  "items": [
+    {
+      "id": "l1_k03_D",
+      "correct_type": "D",
+      "context": "Sie betreten das Büro für einen ersten Termin. Der Gastgeber bleibt stehen, deutet kurz auf Ihren Platz.",
+      "core": {
+        "customer_quote": "Setzen Sie sich. Ich habe zwölf Minuten. Kommen Sie zum Punkt - was bringt mir das?",
+        "tone": "Schnell, knappe Sätze, fallende Satzmelodie, raumfüllend.",
+        "body_language": [
+          "Vorwärtsneigung",
+          "Fester Blick",
+          "Zeigegeste bei 'Punkt'",
+          "Uhrblick, sobald Sie zögern"
+        ],
+        "signal_words": ["zwölf Minuten", "zum Punkt", "was bringt mir das"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Knapp, schnell, fallende Melodie, 'zum Punkt'.",
+          "body": "Vorwärtsneigung, fester Blick.",
+          "question_type": "'Was bringt mir das?' - Ergebnis sofort."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; die Zeitvorgabe ist Dominanzsignal, kein Stress."
+      },
+      "wrong_type_hints": {
+        "I": "Kein Smalltalk, keine Anekdote; rein ergebnisgetrieben.",
+        "S": "Schnell und fordernd statt langsam/zögerlich; setzt selbst das Tempo.",
+        "G": "Will den Nutzen sofort, nicht den Rechenweg; bleibt nicht monoton, sondern drängt."
+      }
+    },
+    {
+      "id": "l1_k03_I",
+      "correct_type": "I",
+      "context": "Sie betreten das Büro. Der Gastgeber kommt um den Tisch, schüttelt beidhändig die Hand und zeigt erst Fotos vom Betriebsfest.",
+      "core": {
+        "customer_quote": "Schön, dass Sie da sind! Schauen Sie, das war unser Sommerfest - großartige Truppe. Wer aus der Branche, von dem man spricht, arbeitet eigentlich mit Ihnen?",
+        "tone": "Sehr schnell, stark schwankende Tonhöhe, lacht, springt vom Thema.",
+        "body_language": [
+          "Beidhändiger warmer Händedruck",
+          "Ausladende Gestik",
+          "Duchenne-Lächeln",
+          "Lehnt sich vor"
+        ],
+        "signal_words": ["schön dass Sie da sind", "großartige Truppe", "von dem man spricht"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnellstes Tempo, melodisch, Anekdote zuerst.",
+          "body": "Beidhändiger Händedruck, ausladende Gestik, Duchenne-Lächeln.",
+          "question_type": "Status- und Anerkennungsbezug 'von dem man spricht'."
+        },
+        "hidden_psychology": "Anerkennung und Begeisterung; Beziehung vor Sache."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Zeitdruck, kein Ergebnis-Sofort; er investiert Zeit ins Aufwärmen.",
+        "S": "Status-Frage statt Sicherheits-Frage; schnell und expressiv statt langsam und leise.",
+        "G": "Keine Daten, kein Beleg; Fotos und soziale Referenzen statt Kennzahlen."
+      }
+    },
+    {
+      "id": "l1_k03_S",
+      "correct_type": "S",
+      "context": "Sie sitzen im Büro. Die Gastgeberin hält ihre Tasse mit beiden Händen und spricht von sich aus wenig.",
+      "core": {
+        "customer_quote": "Hmm ... das klingt eigentlich gut. Ich müsste das aber erst mit meinem Team besprechen. Wir haben uns an das jetzige System gewöhnt.",
+        "tone": "Langsam, leise, lange Pausen, flache Satzmelodie mit leichtem Anstieg.",
+        "body_language": [
+          "Zurückgelehnt, geschlossen",
+          "Hält sich an der Tasse fest",
+          "Blick weicht aus",
+          "Nickt auch bei Bedenken"
+        ],
+        "signal_words": ["mit meinem Team besprechen", "gewöhnt", "jetzige System"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, leise, Pausen; 'Team', 'gewöhnt'.",
+          "body": "Zurückgelehnt, festhaltend, ausweichender Blick.",
+          "question_type": "Keine direkte Frage, sondern Aufschub und Absicherung."
+        },
+        "hidden_psychology": "Sicherheit und Gruppenkonsens; der Team-Verweis ist Rückendeckungsbedarf."
+      },
+      "wrong_type_hints": {
+        "D": "Langsam und zurückhaltend statt schnell/fordernd; kein Tempo.",
+        "I": "Kein Status, keine Begeisterung; leise und vorsichtig statt überschwänglich.",
+        "G": "'Team gewöhnt' ist Konsens, nicht Datenlogik; keine Zahl, keine Kirchturmgeste."
+      }
+    },
+    {
+      "id": "l1_k03_G",
+      "correct_type": "G",
+      "context": "Sie sitzen im Büro. Der Gastgeber hat eine eigene Mappe vorbereitet und legt sie sortiert vor sich.",
+      "core": {
+        "customer_quote": "Ich habe mir das angesehen. Bevor wir tiefer einsteigen: Wie ist die Fehlerquote, und worauf stützt sich die Zahl?",
+        "tone": "Mittleres Tempo, monoton, Denkpausen 2-3 Sekunden, kontrollierte Lautstärke.",
+        "body_language": [
+          "Aufrecht, distanziert",
+          "Kirchturmgeste",
+          "Sortierte Unterlagen, macht Notizen"
+        ],
+        "signal_words": ["Fehlerquote", "worauf stützt sich", "angesehen"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Denkpausen, Frage nach Quelle.",
+          "body": "Aufrecht, Kirchturmgeste, eigene sortierte Mappe.",
+          "question_type": "Kennzahl plus Datengrundlage statt Ergebnis-Sofort."
+        },
+        "hidden_psychology": "Logik und Qualität; die Vorbereitung ist Prüfhaltung, kein Misstrauen."
+      },
+      "wrong_type_hints": {
+        "D": "Monoton und prüfend statt laut und drängend; will den Beleg, nicht das Tempo.",
+        "I": "Kein Status, keine Wärme; nüchterne Sachfrage.",
+        "S": "Prüft aktiv mit eigener Mappe statt abzuwarten; kein Team-/Konsens-Verweis."
+      }
+    }
+  ]
+}

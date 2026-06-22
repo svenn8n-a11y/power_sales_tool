@@ -1,0 +1,673 @@
+{
+  "objection_id": "P021",
+  "objection_text": "Zufrieden mit aktuellem Anbieter.",
+  "category": "Bedarf, Nutzen & Status Quo",
+  "category_id": 2,
+  "scenarios": [
+    {
+      "id": "P021_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Geschaeftsfuehrer eines mittelstaendischen Bauunternehmens (120 MA). Er hat einen laufenden Vertrag mit einem regionalen Textildienstleister und sieht keinen Grund, etwas zu aendern.",
+      "customer_says": "Wir haben einen Anbieter, der liefert. Laeuft. Warum soll ich wechseln?",
+      "customer_behavior": [
+        "Lehnt sich zurueck, verschraenkt die Arme",
+        "Spricht schnell und bestimmt",
+        "Blickkontakt fordernd"
+      ],
+      "hidden_psychology": "Will keine Zeit verschwenden. Ist grundsaetzlich offen fuer bessere Ergebnisse, aber nur wenn der Vorteil sofort klar wird. Fuerchtet Umstellungsaufwand.",
+      "correct_approach": {
+        "module": "Status-Quo-Heuristik & Ankertechnik",
+        "strategy": "Nicht den Anbieter angreifen, sondern den unsichtbaren Kostenfaktor sichtbar machen. ROI-Anker setzen.",
+        "sample_response": "Bottom Line: Kein Anbieterwechsel noetig, um 25.000 Euro versteckte Kosten pro Jahr zu finden. Die meisten Unternehmen Ihrer Groesse haben allein durch fehlende Transparenz bei Bestandsfuehrung und Schwund Verluste, die kein Textildienstleister adressiert. Darf ich Ihnen in 3 Minuten zeigen, wo diese Kosten typischerweise liegen?",
+        "key_techniques": [
+          "ROI-Anker mit konkreter Zahl",
+          "Reframing: Nicht Anbieterwechsel, sondern Kostenluecke",
+          "Zeitlimit setzen (3 Minuten)"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Unser Service ist aber deutlich besser als der Ihrer aktuellen Firma.",
+          "why_wrong": "Direkter Angriff auf bestehende Entscheidung. D-Typ fuehlt sich in seiner Wahl kritisiert und blockt."
+        },
+        {
+          "text": "Vielleicht sollten Sie sich mal verschiedene Angebote einholen, bevor Sie sich festlegen.",
+          "why_wrong": "Belehrend und bevormundend. D-Typ entscheidet selbst und hasst Ratschlaege."
+        },
+        {
+          "text": "Wir haben ueber 100 Jahre Erfahrung und sind Marktfuehrer in diesem Segment.",
+          "why_wrong": "Irrelevant fuer D-Typ. Er will Ergebnisse sehen, keine Firmengeschichte hoeren."
+        }
+      ],
+      "success_signals": [
+        "Kunde fragt nach konkreten Zahlen",
+        "Kunde beugt sich nach vorn",
+        "Kunde fragt: 'Welche versteckten Kosten meinen Sie genau?'"
+      ],
+      "fail_signals": [
+        "Kunde schaut auf die Uhr",
+        "Kunde sagt: 'Schicken Sie mir was zu'",
+        "Kunde beendet das Gespraech abrupt"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweites Telefonat mit einem Bauunternehmer (200 MA). Er hatte beim ersten Gespraech Interesse gezeigt, hat aber inzwischen seinen aktuellen Anbieter kontaktiert, der ihm ein Gegenangebot gemacht hat. Jetzt fuehlt er sich bestaetigt.",
+      "customer_says": "Ich hab mit unserem Lieferanten gesprochen. Die haben nachgebessert. Thema erledigt fuer mich.",
+      "customer_behavior": [
+        "Klingt siegessicher am Telefon",
+        "Spricht abgehackt, will auflegen",
+        "Ton: 'Ich hab gewonnen'"
+      ],
+      "hidden_psychology": "Ist stolz, ein besseres Angebot herausgeholt zu haben. Hat aber nur Preiskonditionen verhandelt, nicht den Systemmangel adressiert. Will als cleverer Verhandler dastehen.",
+      "correct_approach": {
+        "module": "Reframing-Heuristik & Differenzierungstechnik",
+        "strategy": "Erfolg anerkennen, dann den Unterschied zwischen Preisoptimierung und Systemoptimierung aufzeigen. Die blinden Flecken benennen, die kein Textildienstleister abdeckt.",
+        "sample_response": "Guter Move - Preis druecken ist immer richtig. Resultat: Sie sparen vielleicht 5% beim Textilpreis. Die 25.000 Euro, die durch Schwund, manuelle Verwaltung und fehlende Bestandstransparenz verloren gehen, hat Ihr Lieferant aber nicht adressiert, oder? Genau da liegt der Unterschied zwischen einem Textillieferanten und einem Workwear-Management-System.",
+        "key_techniques": [
+          "Erfolg anerkennen statt entwerten",
+          "Differenzierung Preis vs. System",
+          "Rhetorische Frage als Eye-Opener"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Gegenangebote sind meistens nur kurzfristige Zugestaendnisse, die nach einem Jahr wieder zurueckgenommen werden.",
+          "why_wrong": "Entwertet seinen Verhandlungserfolg. D-Typ fuehlt sich angegriffen."
+        },
+        {
+          "text": "Koennen wir nicht trotzdem nochmal sprechen? Wir haben wirklich viel zu bieten.",
+          "why_wrong": "Bittend und schwach. D-Typ verliert sofort Respekt."
+        },
+        {
+          "text": "Das Gegenangebot koennen Sie ja mal mit unserem Angebot vergleichen.",
+          "why_wrong": "Bleibt auf Preisebene und verpasst den Systemvorteil zu kommunizieren."
+        }
+      ],
+      "success_signals": [
+        "Kunde wird nachdenklich und fragt: 'Was meinen Sie mit Bestandstransparenz?'",
+        "Kunde sagt: 'Stimmt, Schwund ist bei uns ein Thema'",
+        "Kunde gibt zu, nur ueber Preise gesprochen zu haben"
+      ],
+      "fail_signals": [
+        "Kunde sagt: 'Trotzdem, Thema durch'",
+        "Kunde legt auf",
+        "Kunde wird aggressiv: 'Hoeren Sie auf, meine Entscheidung infrage zu stellen'"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Praesentation vor der Geschaeftsleitung eines Industrieunternehmens (350 MA). Der CEO ist zufrieden mit dem aktuellen Anbieter. Der CFO sitzt daneben und hat Kostendruck. Der Einkaufsleiter hat den Termin arrangiert, wird aber vom CEO oeffentlich fuer die Zeitverschwendung kritisiert.",
+      "customer_says": "Herr Mueller, ich schaetze Ihre Initiative, aber wir arbeiten seit 8 Jahren mit Firma Schmitt zusammen. Die kennen uns, die liefern. Ich verstehe nicht, warum wir hier sitzen. [CEO blickt vorwurfsvoll zum Einkaufsleiter]",
+      "customer_behavior": [
+        "CEO demonstriert Macht im Raum",
+        "CFO blickt auf Unterlagen und vermeidet Blickkontakt",
+        "Einkaufsleiter wird sichtbar nervoes"
+      ],
+      "hidden_psychology": "CEO will keine Schwaeche zeigen, indem er zugibt, etwas uebersehen zu haben. CFO weiss um die Kosten, traut sich aber nicht, dem CEO zu widersprechen. Einkaufsleiter hat echte Probleme im Alltag, die er nicht offen ansprechen kann.",
+      "correct_approach": {
+        "module": "Stakeholder-Heuristik & Face-Saving-Technik",
+        "strategy": "CEO Gesicht wahren lassen, Einkaufsleiter schuetzen, CFO als Verbuendeten aktivieren. Nicht den Anbieter, sondern die Systemluecke adressieren.",
+        "sample_response": "Herr CEO, genau deshalb bin ich hier - WEIL Sie einen guten Lieferanten haben. Firma Schmitt liefert Textilien. Punkt. Was kein Textillieferant der Welt kann: Ihnen sagen, dass Sie bei 350 Mitarbeitern statistisch 43.000 Euro pro Jahr durch Bestandsblindheit, manuelle Prozesse und unkontrollierten Schwund verlieren. Herr Einkaufsleiter hat das erkannt. Herr CFO, diese Zahl - passt die in Ihre aktuelle Kostenanalyse?",
+        "key_techniques": [
+          "Face-Saving fuer CEO: Lieferant ist gut, Problem liegt woanders",
+          "Einkaufsleiter schuetzen und aufwerten",
+          "CFO direkt mit Zahlen ansprechen",
+          "Stakeholder triangulieren"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Mit Verlaub, 8 Jahre mit dem gleichen Anbieter ist keine Strategie, das ist Gewohnheit.",
+          "why_wrong": "Frontalangriff auf CEO-Entscheidung vor versammelter Mannschaft. Toedlich."
+        },
+        {
+          "text": "Herr Einkaufsleiter hat mich eingeladen, weil er Verbesserungspotenzial sieht.",
+          "why_wrong": "Bringt den Einkaufsleiter in eine noch schwierigere Position gegenueber dem CEO."
+        },
+        {
+          "text": "Lassen Sie mich Ihnen einfach mal unser System zeigen, dann sehen Sie den Unterschied.",
+          "why_wrong": "Ignoriert die Machtdynamik im Raum und geht nicht auf die Beziehungssituation ein."
+        }
+      ],
+      "success_signals": [
+        "CFO hebt den Kopf und fragt nach der Kostenberechnung",
+        "CEO lehnt sich zurueck und laesst das Gespraech weiterlaufen",
+        "Einkaufsleiter entspannt sich sichtbar"
+      ],
+      "fail_signals": [
+        "CEO steht auf und beendet das Meeting",
+        "CEO sagt: 'Herr Mueller, wir melden uns' (Buerstung)",
+        "Einkaufsleiter bekommt oeffentlich eine Ruege"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Messegespraech mit dem Personalleiter eines Bauunternehmens (80 MA). Freundlich und offen, erwaehnt beilaeufig, dass sie schon versorgt sind. Steht am Stand und schaut sich die Displays an.",
+      "customer_says": "Sieht ja spannend aus, was ihr macht! Aber wir haben schon jemanden, der uns die Klamotten liefert. Sind eigentlich ganz happy damit.",
+      "customer_behavior": [
+        "Laechelt freundlich",
+        "Bleibt stehen und zeigt Neugier",
+        "Spricht locker und verwendet 'wir' und 'Team'"
+      ],
+      "hidden_psychology": "Ist sozial motiviert und geniesst das Gespraech. Will niemanden vor den Kopf stossen. Koennte durch eine gute Story begeistert werden, weil er seine Mitarbeiter wirklich gut versorgen will.",
+      "correct_approach": {
+        "module": "Story-Heuristik & Beziehungsaufbau",
+        "strategy": "Bestaetigung geben, dann mit einer konkreten Kundengeschichte emotionalen Anker setzen. Fokus auf Mitarbeiterzufriedenheit.",
+        "sample_response": "Super, dass euer Team gut versorgt ist - das ist die Basis! Stell dir vor: Ein Bauunternehmen aehnlicher Groesse hat letztes Jahr festgestellt, dass 30% ihrer Monteure mit falschen Groessen oder abgenutzter PSA unterwegs waren - ohne dass es jemand gemerkt hat. Seit sie unser digitales System nutzen, bestellt jeder Mitarbeiter selbst, die richtige Groesse kommt automatisch, und der Personalleiter spart 8 Stunden pro Woche. Magst du mal sehen, wie das aussieht?",
+        "key_techniques": [
+          "Bestaetigung und Wertschaetzung",
+          "Storytelling mit vergleichbarem Unternehmen",
+          "Emotionaler Trigger: Mitarbeiterwohl",
+          "Einladende Frage statt Druck"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Na ja, Klamotten liefern kann jeder. Wir sind ein digitales Management-System.",
+          "why_wrong": "Korrigierend und besserwisserisch. I-Typ fuehlt sich zurechtgewiesen."
+        },
+        {
+          "text": "Hier sind unsere aktuellen Zahlen und Referenzen - schauen Sie sich das mal an.",
+          "why_wrong": "Zu sachlich und unpersoenlich. I-Typ will Beziehung, keine Datenblaetter."
+        },
+        {
+          "text": "Wie heisst denn Ihr aktueller Anbieter? Vielleicht kenne ich die Schwachstellen.",
+          "why_wrong": "Wirkt wie Spionage. I-Typ will Harmonie, nicht Konkurrenzdenken."
+        }
+      ],
+      "success_signals": [
+        "Kunde sagt: 'Oh, das klingt interessant, erzaehl mal mehr!'",
+        "Kunde fragt nach dem Referenzkunden aus der Story",
+        "Kunde zieht einen Kollegen dazu"
+      ],
+      "fail_signals": [
+        "Kunde sagt hoeflich: 'Nett, danke!' und geht weiter",
+        "Kunde wechselt das Thema",
+        "Gespraech bleibt an der Oberflaeche"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Online-Meeting mit dem HR-Manager einer Baufirma (150 MA). Er wurde von einem Kollegen empfohlen und ist grundsaetzlich wohlwollend. Allerdings hat er gerade eine Vertragsverlaengerung mit dem aktuellen Anbieter unterschrieben und fuehlt sich dadurch gebunden.",
+      "customer_says": "Der Klaus hat nur Gutes erzaehlt ueber euch! Aber wir haben erst letzte Woche den Vertrag mit unserem Anbieter verlaengert. Bloed gelaufen, ne? Vielleicht naechstes Jahr!",
+      "customer_behavior": [
+        "Lacht verlegen",
+        "Entschuldigt sich fast fuer die Situation",
+        "Will die Beziehung erhalten, aber hat eine klare Ausrede"
+      ],
+      "hidden_psychology": "Fuehlt sich schlecht, weil er die Empfehlung nicht nutzen kann. Will aber den Kontakt zum Empfehlungsgeber nicht beschaedigen. Der Vertrag ist ein echtes Hindernis, aber die Laufzeit koennte kurz sein.",
+      "correct_approach": {
+        "module": "Beziehungs-Heuristik & Timing-Strategie",
+        "strategy": "Die Beziehung ueber den Empfehlungsgeber staerken, den Vertrag respektieren, aber einen Fuss in der Tuer lassen. Unverbindlichen Mehrwert anbieten.",
+        "sample_response": "Der Klaus ist ein Klasse-Typ - der haette dich nicht verbunden, wenn er nicht wuesste, dass das einen echten Unterschied machen kann! Und weisst du was: Der Vertrag ist gar kein Problem. Stell dir vor, wir machen einfach mal eine kostenlose Bestandsanalyse fuer euch - ganz unabhaengig vom Vertrag. Dann siehst du, wo ihr steht, und wenn der Vertrag auslaeuft, hast du schon alle Fakten auf dem Tisch. Klaus hat das genauso gemacht. Was meinst du?",
+        "key_techniques": [
+          "Empfehlungsgeber als Bruecke nutzen",
+          "Vertrag respektieren statt umgehen",
+          "Kostenlosen Mehrwert anbieten",
+          "Social Proof ueber gemeinsamen Kontakt"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Vertraege kann man kuendigen. Soll ich mal in die Kuendigungsfristen schauen?",
+          "why_wrong": "Zu aggressiv. I-Typ will keine Konfrontation mit bestehendem Anbieter."
+        },
+        {
+          "text": "Naechstes Jahr ist okay, ich melde mich dann wieder.",
+          "why_wrong": "Verliert den Kontakt komplett. Kein Fuss in der Tuer."
+        },
+        {
+          "text": "Schade, dass Sie so frueh verlaengert haben. Haetten Sie mal vorher mit uns gesprochen.",
+          "why_wrong": "Vorwurfsvoll. I-Typ fuehlt sich schuldig gemacht."
+        }
+      ],
+      "success_signals": [
+        "Kunde sagt: 'Eine kostenlose Analyse? Klingt gut!'",
+        "Kunde fragt: 'Was genau hat der Klaus gemacht?'",
+        "Kunde schlaegt vor, den Klaus mal zum naechsten Gespraech dazuzuholen"
+      ],
+      "fail_signals": [
+        "Kunde bleibt bei 'Naechstes Jahr' ohne konkreten Termin",
+        "Kunde bricht das Gespraech hoeflich ab",
+        "Kunde sagt: 'Ich sag dem Klaus Bescheid'"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Workshop-Situation bei einer Baufirma (250 MA). Der HR-Leiter (I-Typ) hat den Termin organisiert, aber sein Chef (der Geschaeftsfuehrer) hat den aktuellen Anbieter persoenlich ausgewaehlt. Die Assistentin des GF sitzt auch im Raum und notiert alles. Der HR-Leiter will nicht illoyal wirken.",
+      "customer_says": "Also, ich find euer Konzept echt toll! Aber unser Chef hat die Firma Bauer persoenlich ausgewaehlt, die kennen sich noch vom Rotary Club. Das ist... ja... eine besondere Beziehung. Ich will da nicht reingraetschen, verstehst du?",
+      "customer_behavior": [
+        "Schaut nervoes zur Assistentin",
+        "Senkt die Stimme bei 'Rotary Club'",
+        "Gestikuliert viel, ist sichtbar im Konflikt",
+        "Laechelt unsicher"
+      ],
+      "hidden_psychology": "Weiss, dass der aktuelle Anbieter nicht optimal ist, aber die persoenliche Beziehung des Chefs blockiert ihn. Will weder seinen Chef veraeergern noch eine gute Loesung verpassen. Sucht nach einem Weg, der fuer alle funktioniert.",
+      "correct_approach": {
+        "module": "Politische-Navigation-Heuristik & Win-Win-Framing",
+        "strategy": "Die persoenliche Beziehung respektieren, den HR-Leiter schuetzen und einen Weg aufzeigen, der den GF gut aussehen laesst statt ihn zu uebergehen.",
+        "sample_response": "Das verstehe ich total - und ehrlich gesagt zeigt das, dass du ein kluger Teamplayer bist. Stell dir mal Folgendes vor: Was waere, wenn du deinem Chef nicht sagst 'Lass uns den Anbieter wechseln', sondern 'Ich habe eine Ergaenzung gefunden, die uns 40.000 Euro im Jahr spart - und Firma Bauer kann weiter liefern'? Wir ersetzen niemanden. Wir sind das digitale System drumherum. Dein Chef sieht gut aus, Firma Bauer bleibt, und du bist der, der die Einsparung gefunden hat. Sollen wir zusammen ueberlegen, wie du das intern pitchen koenntest?",
+        "key_techniques": [
+          "Loyalitaet wertschaetzen",
+          "Komplementaer-Positionierung statt Ersatz",
+          "Chef gut aussehen lassen",
+          "HR-Leiter als Held der Geschichte positionieren",
+          "Gemeinsames Strategisieren anbieten"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Rotary-Club-Beziehungen sollten bei Geschaeftsentscheidungen keine Rolle spielen.",
+          "why_wrong": "Moralisch urteilend. Gefaehrdet die Vertrauensbasis mit dem I-Typ."
+        },
+        {
+          "text": "Vielleicht koennen wir direkt mit deinem Chef sprechen und ihn ueberzeugen.",
+          "why_wrong": "Uebergeht den HR-Leiter und bringt ihn in Erklaerungsnot."
+        },
+        {
+          "text": "Wir sind objektiv besser als Firma Bauer. Hier sind die Vergleichszahlen.",
+          "why_wrong": "Ignoriert die emotionale und politische Dimension komplett."
+        }
+      ],
+      "success_signals": [
+        "HR-Leiter sagt: 'Das ist clever - so hab ich das noch nicht gesehen!'",
+        "HR-Leiter fragt: 'Kannst du mir was vorbereiten, das ich dem Chef zeigen kann?'",
+        "Assistentin notiert positiv mit"
+      ],
+      "fail_signals": [
+        "HR-Leiter sagt: 'Ich muss da erstmal drueber nachdenken'",
+        "Assistentin interveniert: 'Das muesste der Chef entscheiden'",
+        "HR-Leiter zieht sich emotional zurueck"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefongespraech mit dem Lagerleiter eines Industriebetriebs (90 MA). Er verwaltet die Arbeitskleidung seit 15 Jahren und hat eine eingespieltes System mit dem aktuellen Lieferanten.",
+      "customer_says": "Wir arbeiten schon sehr lange mit unserem Anbieter zusammen. Das ist eingespielt, da weiss jeder, wie es laeuft. Ich moechte da eigentlich ungern etwas aendern.",
+      "customer_behavior": [
+        "Spricht langsam und bedaechtig",
+        "Betont das Wort 'eingespielt' mehrfach",
+        "Klingt freundlich, aber bestimmt"
+      ],
+      "hidden_psychology": "Angst vor Veraenderung und dem damit verbundenen Mehraufwand. Hat sich ueber Jahre ein funktionierendes System aufgebaut und fuerchtet, dass eine Umstellung Chaos verursacht. Will sein Team schuetzen.",
+      "correct_approach": {
+        "module": "Sicherheits-Heuristik & Schrittweise-Annaeherung",
+        "strategy": "Sicherheitsbeduerfnis respektieren, bestehende Routine wertschaetzen. Schritt fuer Schritt zeigen, dass die Umstellung sanft ist.",
+        "sample_response": "Das verstehe ich sehr gut - 15 Jahre Zusammenarbeit, da hat man seine Ablaeufe perfektioniert. Und genau das soll auch so bleiben. Gemeinsam koennten wir schauen, ob es Bereiche gibt, wo Sie und Ihr Team im Alltag trotzdem noch Zeit verlieren - zum Beispiel bei der Groessenerfassung oder wenn jemand Neues anfaengt. Wir haben das bei aehnlichen Betrieben Schritt fuer Schritt eingefuehrt, ohne den laufenden Betrieb zu stoeren. Waere es okay, wenn ich Ihnen einmal zeige, wie so eine sanfte Ergaenzung aussieht?",
+        "key_techniques": [
+          "Wertschaetzung der bestehenden Routine",
+          "Gemeinsam statt gegen ihn",
+          "Schritt fuer Schritt betonen",
+          "Sanfte, erlaubnisbasierte Frage"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "15 Jahre sind lang - vielleicht ist es Zeit fuer einen Wechsel?",
+          "why_wrong": "Impliziert, dass seine Treue falsch ist. S-Typ fuehlt sich angegriffen."
+        },
+        {
+          "text": "Unser System ist so einfach, das braucht kaum Umstellung!",
+          "why_wrong": "Bagatellisiert seine berechtigte Sorge. S-Typ glaubt das nicht."
+        },
+        {
+          "text": "Ihre Wettbewerber nutzen bereits modernere Loesungen.",
+          "why_wrong": "Druckaufbau durch Vergleich. S-Typ reagiert mit Rueckzug, nicht mit Aktion."
+        }
+      ],
+      "success_signals": [
+        "Kunde sagt: 'Zeigen koennen Sie es mir schon mal...'",
+        "Kunde fragt: 'Und das Team muesste nichts Neues lernen?'",
+        "Kunde erwaehnt ein konkretes Alltagsproblem"
+      ],
+      "fail_signals": [
+        "Kunde sagt: 'Ich moechte wirklich nichts aendern'",
+        "Kunde wird einsilbig",
+        "Kunde verweist auf 'den Chef, der das entscheidet'"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Vor-Ort-Besuch bei einem Tiefbauunternehmen (130 MA). Die Disponentin verwaltet die Arbeitskleidung und hat eine enge persoenliche Beziehung zum Aussendienst des aktuellen Anbieters. Sie trifft sich regelmaessig mit ihm zum Kaffee, wenn er Ware liefert.",
+      "customer_says": "Also, der Herr Weber von unserer Firma ist wirklich ein feiner Mensch. Der kennt jeden bei uns mit Namen, weiss welche Groessen die Jungs brauchen. Das kann kein System ersetzen, finden Sie nicht?",
+      "customer_behavior": [
+        "Laechelt warm, wenn sie ueber Herrn Weber spricht",
+        "Zeigt Fotos vom letzten Betriebsfest mit dem Aussendienstler",
+        "Ton: persoenlich und fast beschuetzend"
+      ],
+      "hidden_psychology": "Die Beziehung zum Aussendienstler ist ihr wichtiger als die Effizienz. Sie fuerchtet, dass ein digitales System die menschliche Komponente ersetzt und sie selbst weniger gebraucht wird.",
+      "correct_approach": {
+        "module": "Beziehungs-Wertschaetzungs-Heuristik & Ergaenzungsstrategie",
+        "strategy": "Die persoenliche Beziehung nicht angreifen, sondern als Staerke bestaetigen. Das System als Unterstuetzung positionieren, das ihr MEHR Zeit fuer die zwischenmenschlichen Aufgaben gibt.",
+        "sample_response": "Das merkt man sofort, wie sehr Sie sich um Ihre Leute kuemmern - und dass Herr Weber so engagiert ist, spricht fuer beide Seiten. Gemeinsam koennten wir dafuer sorgen, dass Sie noch mehr Zeit fuer genau solche Dinge haben. Stellen Sie sich vor: Die ganzen Listen, die Groessenerfassung, die Nachbestellungen - das laeuft automatisch. Und Sie haben den Kopf frei, sich um die Sonderfaelle zu kuemmern, wo es wirklich auf den persoenlichen Kontakt ankommt. Herr Weber bleibt Ihr Ansprechpartner - unser System ergaenzt ihn nur im Hintergrund. Darf ich Ihnen zeigen, wie das bei einem aehnlichen Betrieb funktioniert?",
+        "key_techniques": [
+          "Persoenliches Engagement wertschaetzen",
+          "System als Ergaenzung, nicht Ersatz positionieren",
+          "Zeitgewinn fuer zwischenmenschliche Aufgaben",
+          "Referenzbeispiel anbieten"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Herr Weber kennt vielleicht die Namen, aber kennt er auch Ihre Bestandszahlen?",
+          "why_wrong": "Stellt den geschaetzten Kontaktmann in Frage. S-Typ fuehlt sich persoenlich angegriffen."
+        },
+        {
+          "text": "Persoenliche Beziehungen sind nett, aber Effizienz ist wichtiger.",
+          "why_wrong": "Entwertet ihr gesamtes Wertesystem. S-Typ sieht Beziehungen als essentiell."
+        },
+        {
+          "text": "Was passiert denn, wenn Herr Weber mal die Firma wechselt?",
+          "why_wrong": "Angstmacherei. S-Typ fuehlt sich bedroht statt unterstuetzt."
+        }
+      ],
+      "success_signals": [
+        "Kundin sagt: 'Ergaenzen klingt gut, nicht ersetzen...'",
+        "Kundin fragt: 'Und die Jungs auf der Baustelle - wie funktioniert das fuer die?'",
+        "Kundin erzaehlt von einem konkreten Zeitproblem"
+      ],
+      "fail_signals": [
+        "Kundin sagt: 'Nee, der Herr Weber macht das schon'",
+        "Kundin verschliesst sich emotional",
+        "Kundin sagt: 'Das muss ich mit Herrn Weber besprechen'"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Betriebsversammlung eines Stahlbauunternehmens (200 MA). Der Betriebsratsvorsitzende (S-Typ) hat Bedenken, weil der aktuelle Anbieter auch Arbeitsplaetze im regionalen Umfeld sichert. Mehrere Betriebsraete sitzen im Raum. Die Stimmung ist skeptisch, weil vor 2 Jahren ein Softwareprojekt gescheitert ist.",
+      "customer_says": "Verstehen Sie, wir haben da eine Verantwortung. Firma Bauer ist ein regionaler Arbeitgeber, die beschaeftigen 40 Leute hier im Ort. Und ausserdem: Das letzte Mal, als jemand mit einem 'digitalen System' kam, hat das ein halbes Jahr Chaos verursacht. Unsere Leute haben genug Veraenderung mitgemacht.",
+      "customer_behavior": [
+        "Spricht stellvertretend fuer die Belegschaft",
+        "Mehrere Betriebsraete nicken zustimmend",
+        "Verschraenkte Arme im ganzen Raum",
+        "Misstrauische Grundstimmung"
+      ],
+      "hidden_psychology": "Echte Sorge um regionale Arbeitsplaetze und Angst vor erneutem Digitalisierungs-Desaster. Aber auch Frustration ueber manuelle Prozesse, die er nicht zugeben kann, weil er damit sein eigenes System infrage stellen wuerde.",
+      "correct_approach": {
+        "module": "Vertrauens-Heuristik & Stufenmodell",
+        "strategy": "Regionale Verantwortung anerkennen, vergangenes Trauma validieren, dann schrittweisen Ansatz mit Sicherheitsnetz anbieten. Betriebsrat als Partner einbinden.",
+        "sample_response": "Diese Verantwortung fuer die Region - das spricht fuer Sie und Ihr Unternehmen. Und ich verstehe die Skepsis nach der Erfahrung vor zwei Jahren absolut. Deshalb moechte ich Ihnen etwas Wichtiges sagen: Firma Bauer bleibt Ihr Lieferant. Wir ersetzen niemanden. Wir ergaenzen. Und gemeinsam koennten wir das so aufsetzen, dass der Betriebsrat von Anfang an mit am Tisch sitzt und jeden Schritt mitbestimmt. Kein Big-Bang, sondern eine Abteilung zuerst - als Pilotprojekt. Wenn es nicht funktioniert, gehen Sie zurueck zum alten Weg. Null Risiko. Darf ich vorschlagen, dass wir uns zu dritt - Sie, die Geschaeftsleitung und ich - einmal zusammensetzen und schauen, wie ein sicherer Testlauf aussehen koennte?",
+        "key_techniques": [
+          "Regionale Verantwortung wertschaetzen",
+          "Vergangenes Scheitern validieren",
+          "Ergaenzung statt Ersatz",
+          "Betriebsrat als Mitgestalter",
+          "Pilotprojekt mit Rueckfahrkarte",
+          "Dreier-Gespraech vorschlagen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Digitalisierung ist unvermeidlich - irgendwann muessen Sie diesen Schritt gehen.",
+          "why_wrong": "Drohkulisse. Bestaetigt die Angst vor unkontrollierter Veraenderung."
+        },
+        {
+          "text": "Das gescheiterte Projekt hatte sicher andere Gruende. Unser System ist anders.",
+          "why_wrong": "Bagatellisiert die traumatische Erfahrung. Verliert sofort Vertrauen."
+        },
+        {
+          "text": "Die 40 Arbeitsplaetze bei Firma Bauer sind nicht Ihr Problem.",
+          "why_wrong": "Zeigt fehlende soziale Verantwortung. S-Typ und Betriebsrat werden feindlich."
+        }
+      ],
+      "success_signals": [
+        "Betriebsratsvorsitzender sagt: 'Ein Pilotprojekt... da koennte ich mitgehen'",
+        "Andere Betriebsraete entspannen sich sichtbar",
+        "Jemand fragt: 'Welche Abteilung wuerde man zuerst nehmen?'"
+      ],
+      "fail_signals": [
+        "Betriebsrat blockt geschlossen: 'Wir lehnen das ab'",
+        "Verweis auf das gescheiterte Projekt wird wiederholt",
+        "Stimmung kippt in offene Feindseligkeit"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Controlling-Leiter eines Industriebetriebs (100 MA). Er hat die aktuellen Kosten analysiert und haelt den bestehenden Anbieter fuer ausreichend. Er will Fakten und Daten.",
+      "customer_says": "Wir haben unsere Textilkosten im Griff. Unser Anbieter liefert zuverlaessig, die Preise sind marktkonform. Ich sehe keinen quantifizierbaren Vorteil in einem Wechsel.",
+      "customer_behavior": [
+        "Hat eine Excel-Tabelle mit Kostenvergleichen vor sich",
+        "Spricht praezise und ohne Emotion",
+        "Wartet auf Daten als Antwort"
+      ],
+      "hidden_psychology": "Vertraut seinen eigenen Zahlen. Hat aber nur die direkten Textilkosten erfasst, nicht die indirekten Prozesskosten. Ist offen fuer Argumente, wenn sie datenbasiert sind.",
+      "correct_approach": {
+        "module": "Daten-Heuristik & TCO-Analyse",
+        "strategy": "Seine Analyse respektieren, dann die fehlende Dimension (indirekte Kosten) mit konkreten Zahlen aufzeigen.",
+        "sample_response": "Die Daten zeigen, dass Ihre direkten Textilkosten optimiert sind - das sehe ich an Ihrer Analyse. Der blinde Fleck liegt bei den Prozesskosten, die in keiner Textilrechnung auftauchen: Prozess: Manuelle Bestandserfassung, Groessenmanagement, Fehlbestellungen, Schwundquote, Personalaufwand fuer Verwaltung. Bei 100 Mitarbeitern liegen diese versteckten Kosten erfahrungsgemaess bei 25.875 Euro pro Jahr. Darf ich Ihnen unsere TCO-Berechnung zeigen, damit Sie das mit Ihren eigenen Zahlen abgleichen koennen?",
+        "key_techniques": [
+          "Vorhandene Analyse wertschaetzen",
+          "Fehlende Dimension benennen",
+          "Konkrete Zahlen liefern",
+          "TCO-Vergleich anbieten"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Ihre Analyse beruecksichtigt nicht alle Faktoren.",
+          "why_wrong": "Direkter Angriff auf seine Kompetenz. G-Typ fuehlt sich fachlich angegriffen."
+        },
+        {
+          "text": "Vertrauen Sie mir, unser System spart Ihnen Geld.",
+          "why_wrong": "G-Typ vertraut nicht auf Versprechen, sondern auf Daten."
+        },
+        {
+          "text": "Unsere anderen Kunden sparen zwischen 20 und 30 Prozent.",
+          "why_wrong": "Zu vage. G-Typ will exakte Zahlen, nicht Spannen und Pauschalaussagen."
+        }
+      ],
+      "success_signals": [
+        "Kunde fragt: 'Wie berechnen Sie die 25.875 Euro genau?'",
+        "Kunde oeffnet seine Excel-Tabelle und beginnt mitzurechnen",
+        "Kunde sagt: 'Diese indirekten Kosten haben wir tatsaechlich nicht erfasst'"
+      ],
+      "fail_signals": [
+        "Kunde sagt: 'Schicken Sie mir Unterlagen, ich pruefe das'",
+        "Kunde hinterfragt die Berechnungsgrundlage ohne Interesse",
+        "Kunde sagt: 'Das sind Schaetzwerte, keine belastbaren Zahlen'"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweitgespraech mit dem Qualitaetsmanager eines Metallbauunternehmens (170 MA). Er hat nach dem Erstgespraech eigene Recherchen durchgefuehrt und mehrere Wettbewerber verglichen. Er hat eine detaillierte Vergleichsmatrix erstellt und sieht den aktuellen Anbieter vorne.",
+      "customer_says": "Ich habe mir Ihre Unterlagen angesehen und drei weitere Anbieter verglichen. Unser aktueller Anbieter schneidet in 7 von 10 Kriterien gleich gut oder besser ab. Hier ist meine Vergleichsmatrix. Wo genau sehen Sie einen messbaren Vorteil?",
+      "customer_behavior": [
+        "Legt gedruckte Vergleichsmatrix auf den Tisch",
+        "Hat Fragen mit Seitenzahlen vorbereitet",
+        "Pen und Notizblock bereit"
+      ],
+      "hidden_psychology": "Will Bestaetigung, dass seine gruendliche Analyse korrekt ist. Ist aber offen fuer Kriterien, die er nicht beruecksichtigt hat. Respektiert Kompetenz und Vorbereitung.",
+      "correct_approach": {
+        "module": "Analytische-Heuristik & Kriterien-Erweiterung",
+        "strategy": "Seine Arbeit anerkennen, die fehlenden Kriterien identifizieren und mit Daten belegen. Die Matrix um Prozess-Dimensionen erweitern.",
+        "sample_response": "Beeindruckende Analyse - die ist gruendlicher als das, was wir bei den meisten Unternehmen sehen. Die Daten zeigen: In den Textil-Kriterien liegen Sie richtig. Was in Ihrer Matrix fehlt, sind drei messbare Dimensionen: Erstens, die Schwundquote - durchschnittlich 12% in Betrieben ohne digitales Tracking. Zweitens, der Verwaltungsaufwand in Stunden pro Woche. Drittens, die PSA-Compliance-Quote. Prozess: Darf ich Ihre Matrix um diese drei Kriterien ergaenzen und wir fuellen die Zahlen gemeinsam aus - fuer alle Anbieter fair?",
+        "key_techniques": [
+          "Analytische Arbeit aufrichtig anerkennen",
+          "Fehlende Dimensionen praezise benennen",
+          "Gemeinsames Ergaenzen statt Korrigieren",
+          "Fairness gegenueber Wettbewerbern zeigen"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Vergleichsmatrizen bilden nie die ganze Realitaet ab.",
+          "why_wrong": "Entwertet seine sorgfaeltige Arbeit. G-Typ fuehlt sich nicht ernst genommen."
+        },
+        {
+          "text": "Lassen Sie mich Ihnen unsere eigene Vergleichsmatrix zeigen.",
+          "why_wrong": "Arrogant. G-Typ will seine eigene Analyse erweitern, nicht eine fremde aufgedrueckt bekommen."
+        },
+        {
+          "text": "Die wirklichen Vorteile kann man nicht in einer Matrix erfassen.",
+          "why_wrong": "Toedlich fuer G-Typ. Alles muss messbar und dokumentierbar sein."
+        }
+      ],
+      "success_signals": [
+        "Kunde nimmt den Stift und ergaenzt die Matrix",
+        "Kunde sagt: 'Schwundquote haben wir tatsaechlich nicht gemessen'",
+        "Kunde fragt: 'Haben Sie Benchmarkdaten fuer unsere Branche?'"
+      ],
+      "fail_signals": [
+        "Kunde sagt: 'Diese Kriterien sind nicht entscheidungsrelevant'",
+        "Kunde beharrt auf seiner urspruenglichen Matrix",
+        "Kunde fordert schriftliche Belege und vertagt"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    },
+    {
+      "id": "P021_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Ausschreibungssituation bei einem Konzern-Tochterunternehmen im Anlagenbau (400 MA). Der Leiter Beschaffung (G-Typ) hat eine formale Ausschreibung durchgefuehrt und der aktuelle Anbieter hat gewonnen. Sie wurden als Zweitplatzierter informiert. Der IT-Leiter hat jedoch Bedenken zur digitalen Faehigkeit des Gewinners und hat ein Nachgespraech ermoeglicht.",
+      "customer_says": "Herr Meier, ich will transparent sein: Sie sind Zweiter geworden. Die Ausschreibung war regelkonform, die Bewertungsmatrix ist dokumentiert. Der aktuelle Anbieter hat bei Preis und Referenzen gepunktet. Der IT-Leiter hat Fragen zur Digitalisierung, aber das Ergebnis steht. Was wollen Sie mir noch sagen?",
+      "customer_behavior": [
+        "Sitzt aufrecht, Aktenordner vor sich",
+        "IT-Leiter sitzt daneben, hat Laptop offen",
+        "Beschaffungsleiter wirkt fair, aber prozesstreue",
+        "Tonfall sachlich-distanziert"
+      ],
+      "hidden_psychology": "Steht unter Druck, den formalen Prozess zu verteidigen. Weiss aber, dass der IT-Leiter valide Punkte hat. Braucht eine faktische Grundlage, um den Prozess nochmal zu oeffnen, ohne seine eigene Integritaet zu beschaedigen.",
+      "correct_approach": {
+        "module": "Prozess-Integritaets-Heuristik & Compliance-Argument",
+        "strategy": "Den Ausschreibungsprozess respektieren, dann eine faktische Basis liefern, die eine Neubewertung rechtfertigt. Dem IT-Leiter Raum geben und den Beschaffungsleiter prozesskonform absichern.",
+        "sample_response": "Ich respektiere Ihren Prozess vollstaendig - eine saubere Ausschreibung verdient eine saubere Antwort. Die Daten zeigen: Ihre Bewertungsmatrix hat zwei Kriterien nicht abgebildet, die fuer die Konzern-IT-Strategie relevant sind. Erstens: ISO-27001-konforme Schnittstellenanbindung an Ihr ERP-System. Zweitens: Automatisierte PSA-Compliance-Dokumentation gemaess EN 13688. Prozess: Wenn diese Kriterien nachtraeglich aufgenommen werden, aendert sich die Bewertung moeglicherweise. Herr IT-Leiter, koennen Sie bestaetigen, dass diese Anforderungen fuer Ihre Digitalisierungsstrategie relevant sind?",
+        "key_techniques": [
+          "Prozessrespekt demonstrieren",
+          "Fehlende Kriterien mit Normen belegen",
+          "IT-Leiter als Fachexperten einbinden",
+          "Formale Grundlage fuer Neubewertung schaffen",
+          "Compliance-Argument statt Verkaufsargument"
+        ]
+      },
+      "wrong_responses": [
+        {
+          "text": "Die Ausschreibung war nicht vollstaendig - Sie haben wichtige Kriterien vergessen.",
+          "why_wrong": "Direkte Kritik am Prozess. Beschaffungsleiter verliert sein Gesicht."
+        },
+        {
+          "text": "Unser Preis ist verhandelbar - vielleicht koennen wir nochmal nachbessern.",
+          "why_wrong": "Unterwandert den formalen Ausschreibungsprozess. Compliance-Risiko."
+        },
+        {
+          "text": "Der IT-Leiter sieht das Problem ja auch. Hoeren Sie auf ihn.",
+          "why_wrong": "Spielt Abteilungen gegeneinander aus. G-Typ wertet das als Manipulation."
+        }
+      ],
+      "success_signals": [
+        "IT-Leiter bestaetigt die Relevanz der Kriterien",
+        "Beschaffungsleiter notiert die Normreferenzen",
+        "Beschaffungsleiter sagt: 'Wir muessten pruefen, ob eine Nachtragsbewertung moeglich ist'"
+      ],
+      "fail_signals": [
+        "Beschaffungsleiter sagt: 'Das Ergebnis steht, daran aendert sich nichts'",
+        "IT-Leiter schweigt und unterstuetzt nicht",
+        "Beschaffungsleiter verweist auf Vergaberecht als Blocker"
+      ],
+      "scoring": {
+        "framework_adherence": 40,
+        "disg_adaptation": 30,
+        "roi_quantification": 20,
+        "closing_technique": 10
+      }
+    }
+  ]
+}

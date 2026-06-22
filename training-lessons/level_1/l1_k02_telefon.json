@@ -1,0 +1,123 @@
+{
+  "slug": "l1_k02_telefon",
+  "title": "Telefon-Erstkontakt",
+  "level": 1,
+  "tile_group": "1-6",
+  "category": "Erstkontakt",
+  "industry": "Workwear",
+  "product": "Berufsbekleidungs-Service",
+  "items": [
+    {
+      "id": "l1_k02_D",
+      "correct_type": "D",
+      "context": "Sie rufen erstmals an. Der Angerufene nimmt nach dem ersten Klingeln ab, nennt nur den Nachnamen.",
+      "core": {
+        "customer_quote": "Ja? - Worum geht's konkret? Ich bin gleich im nächsten Termin.",
+        "tone": "Schnell, knapp, fallende Satzmelodie, unterbricht, Lautstärke überdurchschnittlich.",
+        "body_language": [
+          "Stakkato-Rhythmus (am Telefon hörbar)",
+          "Kein Smalltalk",
+          "Beendet Sätze knapp"
+        ],
+        "signal_words": ["worum geht's", "konkret", "gleich im Termin"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnelles Tempo, fallende Melodie, Unterbrechen, Verknappung 'konkret'.",
+          "body": "Keine Beziehungseröffnung, drängt zum Punkt.",
+          "question_type": "Will sofort den Kern und den Nutzen, kein Vorgeplänkel."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn - die Terminerwähnung setzt das Tempo."
+      },
+      "wrong_type_hints": {
+        "I": "Kein Plaudern, keine Wärme am Telefon; nüchtern aufs Ziel.",
+        "S": "Keine Zurückhaltung, keine Pausen; er treibt statt zu zögern.",
+        "G": "Keine Datenfrage; er will den Kern in einem Satz, nicht den Nachweis."
+      }
+    },
+    {
+      "id": "l1_k02_I",
+      "correct_type": "I",
+      "context": "Sie rufen erstmals an. Der Angerufene begrüßt Sie überschwänglich, als kenne man sich.",
+      "core": {
+        "customer_quote": "Ah, schön, dass Sie anrufen! Sie glauben nicht, was hier gerade los ist - herrlich. Erzählen Sie, mit wem aus der Branche sind Sie denn so unterwegs?",
+        "tone": "Sehr schnell, stark schwankende Tonhöhe, lacht, springt zwischen Themen.",
+        "body_language": [
+          "Spricht lebhaft (erschließbar)",
+          "Hörbar lächelnd",
+          "Assoziative Themensprünge"
+        ],
+        "signal_words": ["schön dass Sie anrufen", "herrlich", "mit wem unterwegs"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnellstes Tempo, melodisch, emotionale Adjektive 'herrlich', Themensprünge.",
+          "body": "Sofortige Beziehungseröffnung, kein Geschäftsfokus.",
+          "question_type": "Mit wem aus der Branche - Status und sozialer Anschluss."
+        },
+        "hidden_psychology": "Anerkennung und Neuheit; er sucht den sozialen Draht vor der Sache."
+      },
+      "wrong_type_hints": {
+        "D": "Keine Zeitknappheit, kein Worum-geht's; er hält das Gespräch warm und offen.",
+        "S": "Frage nach 'mit wem unterwegs' ist Status, nicht Sicherheit; Tempo schnell/melodisch statt langsam/leise.",
+        "G": "Keine Sachfrage, keine Daten; pure Beziehung und Status."
+      }
+    },
+    {
+      "id": "l1_k02_S",
+      "correct_type": "S",
+      "context": "Sie rufen erstmals an. Der Angerufene reagiert freundlich, aber zurückhaltend.",
+      "core": {
+        "customer_quote": "Oh ... ja, hallo. Das müsste ich eigentlich erst mit meinen Kollegen besprechen. Wir sind mit dem, was wir haben, eigentlich ganz zufrieden.",
+        "tone": "Langsam (2,5-3,5 Silben/s), leise, 'Hmm'/Pausen, flache warme Stimme.",
+        "body_language": [
+          "Zögert (erschließbar)",
+          "Weiche Rückfragen",
+          "Vermeidet Festlegung"
+        ],
+        "signal_words": ["Kollegen besprechen", "eigentlich zufrieden", "was wir haben"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, leise, Füllpausen 'Oh ... ja', Konjunktiv 'müsste ich eigentlich'.",
+          "body": "Schiebt Entscheidung an die Gruppe, lobt den Status quo.",
+          "question_type": "Keine Frage, sondern Aufschub und Absicherung."
+        },
+        "hidden_psychology": "Sicherheit und Gruppenkonsens; der Kollegen-Verweis ist Rückendeckungsbedarf."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Tempo, kein Drängen; er bremst statt zu treiben.",
+        "I": "Keine Begeisterung, kein Status; leise und vorsichtig statt überschwänglich.",
+        "G": "'Kollegen besprechen' ist Konsens, nicht Datenprüfung; keine Zahl, keine Studie."
+      }
+    },
+    {
+      "id": "l1_k02_G",
+      "correct_type": "G",
+      "context": "Sie rufen erstmals an. Der Angerufene lässt Sie ausreden und antwortet nach einer kurzen Pause sachlich.",
+      "core": {
+        "customer_quote": "Verstehe. Bevor wir weitersprechen: Auf welcher Datengrundlage sagen Sie das? Und mit welcher Genauigkeit?",
+        "tone": "Mittleres Tempo, monoton, Denkpause vor der Antwort, kontrollierte Lautstärke.",
+        "body_language": [
+          "Präzise Wortwahl (erschließbar)",
+          "Selbstkorrektur",
+          "Keine emotionale Färbung"
+        ],
+        "signal_words": ["Datengrundlage", "Genauigkeit", "verstehe"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Denkpause, direkte Beleg-Frage.",
+          "body": "Hört vollständig zu, prüft die Aussage.",
+          "question_type": "Datengrundlage und Genauigkeit - Logik vor Fortgang."
+        },
+        "hidden_psychology": "Logik und Qualität; er prüft, ob die Behauptung trägt."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Zeitdruck, keine Ungeduld; er fragt nach Beleg, nicht nach dem schnellsten Ergebnis.",
+        "I": "Keine Wärme, kein Status; nüchtern und prüfend.",
+        "S": "Keine Zurückhaltung, kein Kollegen-Verweis; er konfrontiert die Aussage direkt mit einer Sachfrage."
+      }
+    }
+  ]
+}

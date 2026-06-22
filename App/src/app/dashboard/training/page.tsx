@@ -2,6 +2,7 @@ import { createClient } from '@/utils/supabase/server'
 import Link from 'next/link'
 import { BookOpen, CheckCircle, Star, Lock, Trophy, HandMetal, MessageCircle, Brain } from 'lucide-react'
 import GamificationStats from '@/components/dashboard/GamificationStats'
+import LevelProgress from '@/components/dashboard/LevelProgress'
 
 export const dynamic = 'force-dynamic'
 export const revalidate = 0
@@ -36,6 +37,12 @@ const LevelSection = ({ title, color, icon: Icon, items, description, isLocked, 
                 // Default Points per Level (approx)
                 const maxScore = lesson.level === 1 ? 20 : lesson.level === 2 ? 40 : 80
 
+                // Mastery-Stufen: motivieren statt bestrafen
+                // mastery_score = Bestwert der Erste-Versuch-Quote (0..100), 100 = fehlerfrei
+                const masteryScore = typeof progress?.mastery_score === 'number' ? progress.mastery_score : undefined
+                const isGold = isCompleted && masteryScore === 100
+                const isPassed = isCompleted && !isGold // bestanden, aber noch Luft nach oben
+
                 // Color Logic for Bar
                 const getTypeColor = (type: string) => {
                     switch (type) {
@@ -51,9 +58,11 @@ const LevelSection = ({ title, color, icon: Icon, items, description, isLocked, 
                     <div
                         key={lesson.id}
                         className={`group rounded-2xl p-6 hover:shadow-xl transition-all duration-300 hover:-translate-y-1 flex flex-col h-full relative
-                            ${isCompleted
+                            ${isGold
                                 ? 'bg-amber-50 dark:bg-amber-900/10 border-2 border-amber-400 dark:border-amber-600 shadow-amber-100 dark:shadow-none'
-                                : 'bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-sm'
+                                : isPassed
+                                    ? 'bg-emerald-50 dark:bg-emerald-900/10 border-2 border-emerald-400 dark:border-emerald-600 shadow-emerald-100 dark:shadow-none'
+                                    : 'bg-white dark:bg-zinc-900 border border-zinc-200 dark:border-zinc-800 shadow-sm'
                             }
                         `}
                     >
@@ -62,10 +71,11 @@ const LevelSection = ({ title, color, icon: Icon, items, description, isLocked, 
 
                         {/* Status Badge Top Right */}
                         <div className="absolute top-4 right-4 flex items-center gap-1 bg-zinc-100 dark:bg-zinc-800 px-2 py-1 rounded-lg text-xs font-bold z-20">
-                            <span className={isCompleted ? 'text-yellow-500' : 'text-zinc-400'}>
+                            <span className={isGold ? 'text-yellow-500' : isPassed ? 'text-emerald-600 dark:text-emerald-400' : 'text-zinc-400'}>
                                 {currentScore}/{maxScore}
                             </span>
-                            {isCompleted && <Star className="w-3 h-3 fill-yellow-500 text-yellow-500" />}
+                            {isGold && <Star className="w-3 h-3 fill-yellow-500 text-yellow-500" />}
+                            {isPassed && <CheckCircle className="w-3 h-3 text-emerald-500" />}
                         </div>
 
                         <div className="mb-4">
@@ -86,8 +96,18 @@ const LevelSection = ({ title, color, icon: Icon, items, description, isLocked, 
                             </div>
                             <div className="flex justify-between text-xs text-zinc-400">
                                 <span>{completedTypes.length}/4 Typen</span>
-                                {isCompleted ? <span className="text-green-500 font-bold">Meister!</span> : <span>In Arbeit</span>}
+                                {isGold
+                                    ? <span className="text-amber-500 font-bold flex items-center gap-1">Meister · Fehlerfrei!</span>
+                                    : isPassed
+                                        ? <span className="text-emerald-600 dark:text-emerald-400 font-bold">Bestanden</span>
+                                        : <span>In Arbeit</span>
+                                }
                             </div>
+                            {isPassed && typeof masteryScore === 'number' && (
+                                <p className="text-xs text-emerald-600/80 dark:text-emerald-400/80">
+                                    Bestleistung: {masteryScore}% sofort erkannt — auf 100 % für den Meister-Status!
+                                </p>
+                            )}
                         </div>
                     </div>
                 )
@@ -177,6 +197,17 @@ export default async function TrainingPage() {
 
     const progressMap = new Map(allProgress?.map(p => [p.lesson_id, p]))
 
+    // 2b. Load cumulative XP/Level (EINE Quelle: profiles.xp)
+    let profile: { xp: number; level: number; pp: number } | null = null
+    if (user) {
+        const { data } = await supabase.from('profiles').select('xp, level, pp').eq('id', user.id).single()
+        profile = data as { xp: number; level: number; pp: number } | null
+    }
+    const profileXp = profile?.xp ?? 0
+    const profileLevel = profile?.level ?? 1
+    const profilePp = profile?.pp ?? 0
+    const profileMaxXp = profileLevel * 1000
+
     // 3. Stats Calculation
     const totalLessons = lessons?.length || 0
     const completedLessons = allProgress?.filter(p => p.completed).length || 0
@@ -191,17 +222,11 @@ export default async function TrainingPage() {
         l.slug.length >= 4
     ) || []
 
-    // Level 1: 12 Placeholders ("Typ erkennen") - Requested by User
-    const level1 = Array.from({ length: 12 }).map((_, i) => ({
-        id: `dummy-l1-${i}`,
-        title: `Typ-Erkennung ${i + 1} (Coming Soon)`,
-        category: 'Awareness',
-        slug: '#',
-        level: 1,
-        created_at: new Date().toISOString(),
-        wording: 'Platzhalter',
-        is_active: false
-    }))
+    // Level 1: Real Lessons (l1_k01 ... l1_k12) loaded from Supabase
+    const level1 = validLessons.filter(l => {
+        const s = l.slug.toLowerCase()
+        return l.level === 1 || s.startsWith('l1_')
+    })
 
     // Level 2 (Placeholders for 'Coming Soon')
     const level2 = Array.from({ length: 12 }).map((_, i) => ({
@@ -264,8 +289,11 @@ export default async function TrainingPage() {
                 </div>
             </div>
 
-            {/* GAMIFICATION WIDGET */}
-            <GamificationStats streak={streakData} badges={badgesData} totalXp={totalPoints} />
+            {/* XP-PROGRESS-BAR mit Milestones (prominent oben, gespeist aus profiles.xp) */}
+            <LevelProgress xp={profileXp} level={profileLevel} maxXp={profileMaxXp} />
+
+            {/* GAMIFICATION WIDGET — Total XP aus derselben Quelle (profiles.xp) */}
+            <GamificationStats streak={streakData} badges={badgesData} totalXp={profileXp} pp={profilePp} />
 
             {/* LEVELS */}
             <LevelSection
@@ -307,24 +335,6 @@ export default async function TrainingPage() {
                 progressMap={progressMap}
                 isLocked={false}
             />
-
-            {/* DEBUG SECTION (User Requested) */}
-            <div className="mt-20 p-8 bg-zinc-100 border border-zinc-300 rounded overflow-auto font-mono text-xs">
-                <h3 className="font-bold mb-2 text-red-600">🛠 DEBUG INFO</h3>
-                <p>Total Lessons: {lessons?.length}</p>
-                <p>Level 1 Count: {level1.length}</p>
-                <p>Level 2 Count: {level2.length}</p>
-                <p>Level 3 Count: {level3.length}</p>
-                <p>Level 4 Count: {level4.length}</p>
-                <div className="mt-4">
-                    <strong>Sample Slugs (First 10):</strong>
-                    <ul className="list-disc pl-4">
-                        {lessons?.slice(0, 10).map(l => (
-                            <li key={l.id}>{l.slug} (Level in DB: {l.level})</li>
-                        ))}
-                    </ul>
-                </div>
-            </div>
 
         </div>
     )

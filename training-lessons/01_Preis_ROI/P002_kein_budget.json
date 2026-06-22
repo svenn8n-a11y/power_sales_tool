@@ -1,0 +1,296 @@
+{
+  "objection_id": "P002",
+  "objection_text": "Wir haben kein Budget dafuer.",
+  "category": "Preis & ROI",
+  "category_id": 1,
+  "scenarios": [
+    {
+      "id": "P002_D_beginner",
+      "disg_type": "D",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Betriebsleiter eines Bauunternehmens (80 MA). Nach einer kurzen Praesentation des Workwear-Management-Systems kommt der Einwand sofort.",
+      "customer_says": "Budget verplant. Q2 vielleicht.",
+      "customer_behavior": ["Kurze, abgehackte Saetze", "Blickt auf Laptop", "Signalisiert Zeitdruck", "Lehnt sich zurueck"],
+      "hidden_psychology": "Will Kontrolle behalten. Budget ist vermutlich da, aber anders allokiert. Testet ob Verkaeufer aufgibt oder kreativ wird.",
+      "correct_approach": {
+        "module": "Budget-Reallokation",
+        "strategy": "Budget nicht als Grenze, sondern als Allokationsentscheidung framen",
+        "sample_response": "Verstehe. Kurze Frage: Wenn ich Ihnen zeige, dass Sie durch Optimierung Ihrer bestehenden Workwear-Ausgaben 25.000 Euro im Jahr einsparen - brauchen Sie dann neues Budget oder verschieben wir bestehendes? Bei 80 MA reden wir ueber 68.000 Euro Workwear-Kosten jaehrlich. Die Frage ist: Optimieren oder weiter verschwenden?",
+        "key_techniques": ["Budget-Reallokation statt Neubudget", "Konkrete Zahlen fuer sein Unternehmen", "Direkte Sprache fuer D-Typ"]
+      },
+      "wrong_responses": [
+        {"text": "Kein Problem, ich melde mich Q2 nochmal.", "why_wrong": "Aufgeben beim D-Typ = Respektverlust. Er testet Durchsetzungskraft."},
+        {"text": "Vielleicht koennen wir eine Ratenzahlung vereinbaren?", "why_wrong": "Klingt nach Betteln. D-Typ will keine Almosen, sondern ROI-Argumente."},
+        {"text": "Wir haben auch kleinere Pakete...", "why_wrong": "Downselling entwertet das Produkt sofort. D-Typ will das Beste, nicht das Billigste."}
+      ],
+      "success_signals": ["Fragt nach konkreten Einsparungen", "Will wissen wie Reallokation funktioniert", "Nennt tatsaechliche Budget-Hoehe"],
+      "fail_signals": ["Verweist auf Assistent fuer spaeter", "Beendet Gespraech abrupt", "Sagt 'Schicken Sie was Schriftliches'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_D_advanced",
+      "disg_type": "D",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweites Gespraech mit Geschaeftsfuehrer eines Industrieunternehmens (200 MA). Im Erstgespraech war Interesse da, jetzt hat der CFO das Budget abgelehnt. GF ist frustriert aber will eigentlich das System.",
+      "customer_says": "Budget ist verplant, CFO blockt. Ich hab keine Lust auf interne Kaempfe. Vielleicht naechstes Geschaeftsjahr.",
+      "customer_behavior": ["Wirkt genervt aber nicht abweisend", "Trommelt mit Fingern", "Schaut aus dem Fenster", "Spricht schneller als sonst"],
+      "hidden_psychology": "GF will das System, scheut aber internen Konflikt mit CFO. Braucht Munition fuer interne Argumentation. Ist bereit zu kaempfen wenn die Zahlen stimmen.",
+      "correct_approach": {
+        "module": "CFO-Business-Case",
+        "strategy": "GF zum internen Champion machen und mit CFO-tauglichen Zahlen ausstatten",
+        "sample_response": "Verstehe die Frustration. Lassen Sie mich Ihnen eine Waffe geben: Ich baue Ihnen einen CFO-tauglichen Business Case - EBITDA-Impact, Cash-Flow-Effekt, Payback in 8 Monaten. In CFO-Sprache, nicht in Marketing-Deutsch. Wenn der CFO bei diesen Zahlen immer noch blockt, dann lag es nie am Budget. Wann koennen wir 30 Minuten zu dritt telefonieren?",
+        "key_techniques": ["Champion-Enablement", "CFO-Sprache anbieten", "Dreier-Termin vorschlagen", "Frustration validieren"]
+      },
+      "wrong_responses": [
+        {"text": "Verstehe. Dann melden Sie sich wenn Budget da ist.", "why_wrong": "Verpasst die Chance den GF als Champion zu aktivieren. Deal stirbt."},
+        {"text": "Koennen wir dem CFO nicht gemeinsam einen Brief schreiben?", "why_wrong": "Zu passiv fuer D-Typ. Er will Action, kein Briefeschreiben."},
+        {"text": "Vielleicht starten wir mit einem kleineren Piloten der weniger kostet?", "why_wrong": "D-Typ will nicht klein anfangen. Er will das volle Ergebnis."}
+      ],
+      "success_signals": ["GF will Dreier-Termin", "Fragt nach Business-Case-Vorlage", "Nennt CFO-Kriterien"],
+      "fail_signals": ["Sagt 'Ich meld mich'", "Verweist auf naechstes Jahr", "Wird passiv"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_D_expert",
+      "disg_type": "D",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Meeting mit Vorstand eines Konzerns (500+ MA). Der Vorstand hat Budget-Freeze verhaengt wegen Marktlage. Ihr Sponsor (Betriebsleiter) sitzt mit im Meeting. Der Vorstand kennt Sie nicht und ist skeptisch. Betriebsleiter versucht zu vermitteln.",
+      "customer_says": "Hoeren Sie, wir haben gerade einen unternehmensweiten Budget-Freeze. Ihr Betriebsleiter schwimmt fuer Sie, aber ich kann keine Ausnahmen machen. Das wuerde ein Zeichen setzen, das ich nicht setzen will.",
+      "customer_behavior": ["Autoritaer, kontrolliert den Raum", "Spricht zum Betriebsleiter, nicht zu Ihnen", "Hat Meeting auf 15 Minuten begrenzt", "Haelt Handy in der Hand"],
+      "hidden_psychology": "Vorstand will kein Praezedenzfall schaffen. Muss vor seinem Team konsistent wirken. Ist aber rational - wenn der ROI ueberzeugend genug ist, findet er einen Weg. Braucht eine Bruecke die sein Gesicht wahrt.",
+      "correct_approach": {
+        "module": "Label-Reframing + Executive Positioning",
+        "strategy": "Budget-Freeze respektieren aber Investment als Kostensenkung reframen, die den Freeze UNTERSTUETZT",
+        "sample_response": "Herr [Name], ich respektiere den Budget-Freeze absolut. Deshalb bin ich hier. Was ich vorschlage ist kein neues Budget-Item - es ist eine Kostensenkungsmassnahme. Bei 500 Mitarbeitern sprechen wir ueber 130.000 Euro versteckte Workwear-Kosten pro Jahr. Ein Pilot mit einer Abteilung, 90 Tage, als Analyse-Projekt kategorisiert - nicht als Investment. Wenn die Zahlen nicht stimmen, beenden wir es. Kein Risiko fuer Sie, keine Ausnahme vom Freeze.",
+        "key_techniques": ["Label-Reframing: Investment zu Kostensenkung", "Gesichtswahrung fuer Vorstand", "Pilot als Analyse-Projekt", "Executive-Level Sprache"]
+      },
+      "wrong_responses": [
+        {"text": "Aber Ihr Betriebsleiter hat gesagt dass das Prioritaet hat...", "why_wrong": "Bringt Betriebsleiter in Konflikt mit Vorstand. Katastrophal."},
+        {"text": "Andere Unternehmen in Ihrer Lage investieren trotzdem...", "why_wrong": "Impliziert dass er falsch liegt. D-Typ-Vorstand wird feindlich."},
+        {"text": "Koennten wir das Budget vielleicht aus einem anderen Topf nehmen?", "why_wrong": "Zu operativ fuer Vorstandslevel. Zeigt mangelndes Verstaendnis fuer seine Ebene."}
+      ],
+      "success_signals": ["Vorstand fragt nach dem Analyse-Projekt", "Delegiert an CFO statt abzulehnen", "Gibt 5 Minuten mehr Zeit"],
+      "fail_signals": ["Steht auf", "Sagt 'Mein Betriebsleiter weiss Bescheid'", "Schaut demonstrativ aufs Handy"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_I_beginner",
+      "disg_type": "I",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Netter Ersttermin mit der HR-Leiterin eines Handwerksbetriebs (60 MA). Sie ist begeistert vom System, aber beim Thema Kosten wird sie unsicher.",
+      "customer_says": "Oh je, das Budget... das wird schwierig. Unser Geschaeftsfuehrer ist da sehr streng. Aber ich find's total spannend, ehrlich!",
+      "customer_behavior": ["Lacht nervoes", "Spricht schnell und enthusiastisch", "Gestikuliert viel", "Sucht Augenkontakt und Zustimmung"],
+      "hidden_psychology": "Liebt das Produkt, hat aber Angst vor internem Konflikt mit GF. Will nicht die sein die 'teures Zeug' anschleppt. Braucht emotionale Sicherheit.",
+      "correct_approach": {
+        "module": "Story-Selling + Champion-Building",
+        "strategy": "Begeisterung staerken und ihr Material geben um intern zu ueberzeugen",
+        "sample_response": "Ihre Begeisterung zeigt mir, dass Sie genau sehen was das fuer Ihr Team bedeuten wuerde! Und wissen Sie was? Andere HR-Leiterinnen in Ihrer Position hatten die gleiche Reaktion. Eine hat mir gesagt: 'Ich hab meinem Chef eine einfache Rechnung gezeigt und er hat sofort Ja gesagt.' Soll ich Ihnen genau so eine Rechnung zusammenstellen? Speziell fuer 60 Mitarbeiter, damit Ihr GF schwarz auf weiss sieht was er spart?",
+        "key_techniques": ["Begeisterung validieren", "Social Proof mit aehnlicher Person", "Einfaches Tool fuer interne Ueberzeugung", "Emotional sicher machen"]
+      },
+      "wrong_responses": [
+        {"text": "Na dann fragen Sie mal Ihren Geschaeftsfuehrer und melden sich.", "why_wrong": "I-Typ braucht Unterstuetzung, nicht Abweisung. Ohne Hilfe wird sie es nicht ansprechen."},
+        {"text": "Hier sind die detaillierten ROI-Berechnungen...", "why_wrong": "Zahlen-Overload toetet die Begeisterung des I-Typs. Sie braucht Geschichten, nicht Tabellen."},
+        {"text": "Das Budget ist eigentlich gar nicht so hoch wenn man...", "why_wrong": "Relativieren klingt defensiv. I-Typ will Bestarkung, nicht Argumentation."}
+      ],
+      "success_signals": ["Fragt nach der Erfolgsgeschichte", "Will die Rechnung fuer ihren GF", "Schlaegt vor den GF einzubinden"],
+      "fail_signals": ["Wechselt Thema", "Wird leiser und zieht sich zurueck", "Sagt 'Ich ueberleg mir das'"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_I_advanced",
+      "disg_type": "I",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem Marketing-Leiter eines Industrieunternehmens (150 MA). Er hat das System seinen Kollegen gezeigt, aber der Einkauf hat das Budget abgelehnt. Er fuehlt sich persoenlich brueskiert.",
+      "customer_says": "Ich bin total enttaeuscht. Ich hab das intern vorgestellt und alle fanden's toll, aber der Einkauf sagt kein Budget. Dabei wuerde das unser Employer Branding so aufwerten! Ich weiss einfach nicht weiter...",
+      "customer_behavior": ["Klingt frustriert und emotional", "Redet viel ueber interne Politik", "Sucht Verbuendeten", "Gestikuliert lebhaft"],
+      "hidden_psychology": "Fuehlt sich persoenlich zurueckgewiesen weil sein Vorschlag abgelehnt wurde. Will nicht aufgeben weil sein Ruf auf dem Spiel steht. Braucht emotionalen und strategischen Support.",
+      "correct_approach": {
+        "module": "Stakeholder-Empathie + Reframing",
+        "strategy": "Emotionale Unterstuetzung geben und dann gemeinsam eine neue Strategie entwickeln die den Einkauf umgeht",
+        "sample_response": "Das kann ich total verstehen - Sie haben sich ins Zeug gelegt und dann wird es abgeblockt. Das aergert. Aber wissen Sie was? Das zeigt dass SIE den Mehrwert sehen. Und das ist der erste Schritt. Lassen Sie uns zusammen einen anderen Weg finden: Was wenn wir das nicht als 'neues Budget' framen, sondern als Einsparung bestehender Workwear-Kosten? Der Einkauf spart 15% auf Konditionen - das ist SEIN Erfolg. Wollen wir zusammen eine Praesentation bauen wo jede Abteilung ihren Vorteil sieht?",
+        "key_techniques": ["Emotionale Validierung", "Gemeinsam-Framing", "Win-Win fuer alle Abteilungen", "Einkauf zum Gewinner machen"]
+      },
+      "wrong_responses": [
+        {"text": "Vielleicht sollten wir direkt mit dem Einkauf sprechen.", "why_wrong": "Umgeht den I-Typ und nimmt ihm seine Rolle. Er will mittendrin sein."},
+        {"text": "Budgets aendern sich, probieren wir es naechstes Quartal nochmal.", "why_wrong": "I-Typ verliert Momentum und Motivation. Der Deal stirbt."},
+        {"text": "Ich schicke Ihnen nochmal die Zahlen, vielleicht hilft das.", "why_wrong": "Zahlen haben beim Einkauf schon nicht geholfen. I-Typ braucht Strategie, nicht Daten."}
+      ],
+      "success_signals": ["Will gemeinsame Praesentation bauen", "Wird wieder enthusiastisch", "Nennt konkrete Stakeholder"],
+      "fail_signals": ["Seufzt und wechselt Thema", "Sagt 'Ich glaub das wird nichts'", "Wird leise"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_I_expert",
+      "disg_type": "I",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Mittagessen mit dem Vertriebsleiter eines grossen Baukonzerns (400 MA). Er hat persoenlich fuer das Projekt geworben und wurde vom Vorstand oeffentlich in einem Meeting zurueckgewiesen. Sein Ego ist verletzt, er ueberlegt ob er das Thema fallen laesst.",
+      "customer_says": "Zwischen uns - ich hab mich da vielleicht zu weit aus dem Fenster gelehnt. Der Vorstand hat mich vor versammelter Mannschaft abgeblockt. Budget-Freeze, Sie wissen schon. Ich ueberleg ob ich das Thema lieber begrabe bevor ich mich weiter blamiere.",
+      "customer_behavior": ["Spricht leiser als ueblich", "Vermeidet Augenkontakt", "Trinkt nervoes", "Lacht an falschen Stellen"],
+      "hidden_psychology": "Sein Status in der Firma ist bedroht. Er will nicht als derjenige dastehen der impulsiv teure Projekte anschleppt. Gleichzeitig weiss er dass das System richtig waere. Braucht einen Weg sein Gesicht zu wahren UND das Projekt zu retten.",
+      "correct_approach": {
+        "module": "Ego-Repair + Strategic Repositioning",
+        "strategy": "Erst persoenliches Ego reparieren, dann das Projekt so repositionieren dass er als strategischer Denker dasteht - nicht als impulsiver Kaeufer",
+        "sample_response": "Mal ehrlich - dass Sie das Thema ueberhaupt eingebracht haben zeigt strategisches Denken. Die meisten haetten gar nicht erst hingeschaut. Und wissen Sie was? Der Vorstand hat nicht Nein zum Projekt gesagt, sondern zum Timing. Das ist ein Riesenunterschied. Was wenn wir das so drehen: Sie schlagen einen kostenlosen Analyse-Workshop vor - kein Budget noetig, nur 2 Stunden. Ergebnis: Ein Effizienz-Report fuer den Vorstand. Wenn die Zahlen stimmen, kommt das Budget von allein. Und Sie stehen als derjenige da, der dem Vorstand Einsparungen geliefert hat.",
+        "key_techniques": ["Ego-Repair: Strategisches Denken bestaetigen", "Nein-Reframing: Timing vs. Ablehnung", "Kostenloser Workshop als Bruecke", "Held-der-Geschichte machen"]
+      },
+      "wrong_responses": [
+        {"text": "Das ist doch kein Grund aufzugeben! Sie hatten recht!", "why_wrong": "Zu direkt. Minimiert seinen Schmerz und klingt nach Durchhalteparole."},
+        {"text": "Soll ich direkt mit dem Vorstand sprechen? Ich kann das erklaeren.", "why_wrong": "Umgeht den I-Typ komplett. Er wuerde noch mehr Gesicht verlieren."},
+        {"text": "Wir koennten das Budget ja ueber 3 Jahre strecken...", "why_wrong": "Geht am Problem vorbei. Es geht nicht ums Geld sondern ums Ego."}
+      ],
+      "success_signals": ["Richtet sich auf", "Sagt 'Das koennte funktionieren'", "Wird wieder lebhafter", "Plant naechsten Schritt"],
+      "fail_signals": ["Wechselt zu Smalltalk", "Sagt 'Lassen wir das Thema'", "Bestellt noch ein Getrank als Ablenkung"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_S_beginner",
+      "disg_type": "S",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Telefonat mit der Verwaltungsleiterin eines Handwerksbetriebs (50 MA). Sie hat sich das System online angeschaut und findet es gut, aber ist unsicher wegen der Kosten.",
+      "customer_says": "Das muesste erstmal genehmigt werden... ich weiss nicht ob unser Chef da mitmacht. Wir geben schon so viel aus gerade.",
+      "customer_behavior": ["Spricht langsam und bedaechtig", "Macht viele Pausen", "Fragt ob andere das auch nutzen", "Klingt unsicher"],
+      "hidden_psychology": "Hat Angst eine Fehlentscheidung zu treffen und dafuer verantwortlich gemacht zu werden. Will Sicherheit dass es die richtige Entscheidung ist.",
+      "correct_approach": {
+        "module": "Sicherheits-Audit + Pilot",
+        "strategy": "Risiko minimieren durch kleine Schritte und Sicherheitsgarantien",
+        "sample_response": "Ganz verstaendlich, Frau [Name]. Wissen Sie was? Genau deshalb machen viele unserer Kunden erstmal einen kleinen Test. Eine Abteilung, 90 Tage, minimale Kosten. Kein Risiko fuer Sie persoenlich. Und wenn Ihr Chef die Einsparungen nach 90 Tagen schwarz auf weiss sieht, entscheidet er selbst ob er weitermachen will. Waere das ein Weg mit dem Sie sich wohlfuehlen?",
+        "key_techniques": ["Pilotprojekt als sicheren Einstieg", "Kein persoenliches Risiko betonen", "Chef entscheidet selbst", "Wohlfuehl-Frage am Ende"]
+      },
+      "wrong_responses": [
+        {"text": "Andere Firmen haben sich laengst entschieden, Sie sollten nicht warten!", "why_wrong": "Druck ist Gift fuer S-Typ. Erzeugt Panik statt Vertrauen."},
+        {"text": "Wir koennen ja mal direkt Ihren Chef anrufen und das klaeren.", "why_wrong": "Zu schnell, zu direkt. S-Typ fuehlt sich ueberrumpelt."},
+        {"text": "Die Investition ist wirklich ueberschaubar, das passt schon.", "why_wrong": "Bagatellisiert ihre Bedenken. S-Typ fuehlt sich nicht ernst genommen."}
+      ],
+      "success_signals": ["Fragt nach Details zum Pilotprojekt", "Sagt 'Das koennte ich mal ansprechen'", "Will Referenz von aehnlichem Unternehmen"],
+      "fail_signals": ["Wird noch leiser", "Sagt 'Ich muss darueber nachdenken'", "Fragt ob man spaeter nochmal telefonieren kann"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_S_advanced",
+      "disg_type": "S",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Persoenlicher Termin mit dem Personalleiter eines Familienbetriebs (100 MA). Er arbeitet seit 20 Jahren dort und hat gute Beziehungen zum Inhaber. Das aktuelle Workwear-System ist chaotisch aber 'funktioniert irgendwie'. Er hat Bedenken wegen Budget UND Veraenderung.",
+      "customer_says": "Wissen Sie, unser Chef gibt das Geld lieber fuer Maschinen aus. Workwear war nie Prioritaet. Und ehrlich gesagt hab ich Sorge dass die Umstellung das Team verunsichert. Die sind das Alte gewohnt.",
+      "customer_behavior": ["Spricht bedaechtig", "Erwaehnt oft 'das Team'", "Schaut auf Familienfotos am Schreibtisch", "Nickt viel aber zoegert"],
+      "hidden_psychology": "Doppelter Einwand: Budget UND Change-Angst. Fuehlt sich fuer sein Team verantwortlich. Will niemanden ueberfordern. Gleichzeitig weiss er dass das aktuelle System Probleme macht.",
+      "correct_approach": {
+        "module": "Team-Schutz + Schrittweise Einfuehrung",
+        "strategy": "Beide Einwaende adressieren: Budget als Team-Investition framen und Veraenderung als sanften Prozess darstellen",
+        "sample_response": "Das zeigt wie sehr Ihnen Ihr Team am Herzen liegt - nach 20 Jahren kennen Sie jeden persoenlich. Genau deshalb sollten wir das gemeinsam anschauen. Aktuell verliert Ihr Team Zeit mit Excel-Listen und Telefonaten fuer Bestellungen. Das frustriert. Unser Ansatz: Erst eine kleine Gruppe testen lassen - die, die offen fuer Neues sind. Wenn die begeistert sind, ziehen die anderen nach. Und das Budget? Ihr Chef investiert in Maschinen weil es die Produktivitaet steigert. Dieses System steigert die Produktivitaet Ihrer Verwaltung um 80%. Das ist auch eine Maschine - nur fuer Prozesse.",
+        "key_techniques": ["Wertschaetzung fuer Team-Verantwortung", "Early Adopters statt Big Bang", "Budget als Produktivitaets-Investment", "Maschinen-Analogie fuer Chef"]
+      },
+      "wrong_responses": [
+        {"text": "Ihr Team wird das schon schaffen, keine Sorge!", "why_wrong": "Minimiert seine Bedenken. S-Typ fuehlt sich nicht verstanden."},
+        {"text": "Gerade WEIL das System chaotisch ist, muessen Sie JETZT handeln!", "why_wrong": "Dringlichkeit erzeugt Angst statt Motivation beim S-Typ."},
+        {"text": "Ich kann Ihnen einen Business Case bauen den Ihr Chef nicht ablehnen kann.", "why_wrong": "Zu aggressiv. S-Typ will keinen Kampf mit dem Chef."}
+      ],
+      "success_signals": ["Erwaehnt konkrete Team-Mitglieder die offen waeren", "Fragt wie die Testphase genau aussieht", "Erzaehlt von aktuellen Problemen im Detail"],
+      "fail_signals": ["Sagt 'Vielleicht irgendwann mal'", "Wechselt zu Smalltalk", "Erwaehnt dass er bald in den Ruhestand geht"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_S_expert",
+      "disg_type": "S",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Gespraech mit der kaufmaennischen Leiterin eines Baukonzerns (300 MA) zusammen mit ihrem Team (3 Personen). Die Leiterin war im Ersttermin positiv, aber hat jetzt ihr Team mitgebracht das skeptisch ist. Eine Kollegin hat schlechte Erfahrungen mit einer frueheren Systemumstellung gemacht.",
+      "customer_says": "Also, mein Team und ich haben darueber gesprochen... die letzte Systemumstellung vor zwei Jahren war eine Katastrophe. Drei Monate Chaos, Mitarbeiter frustriert, Budget ueberzogen. Ich moechte das meinen Leuten nicht nochmal zumuten. Und ehrlich gesagt ist das Budget gerade auch nicht da.",
+      "customer_behavior": ["Schaut immer wieder zu ihrem Team", "Die skeptische Kollegin schuettelt den Kopf", "Spricht noch langsamer als sonst", "Haende gefaltet auf dem Tisch"],
+      "hidden_psychology": "Die Leiterin will ihr Team schuetzen und hat PTSD von der letzten Umstellung. Die Budget-Aussage ist sekundaer - der wahre Blocker ist die Angst vor Wiederholung. Das Team beeinflusst ihre Entscheidung stark.",
+      "correct_approach": {
+        "module": "Trauma-Adressierung + Team-Einbindung",
+        "strategy": "Vergangene schlechte Erfahrung ernst nehmen, konkreten Unterschied aufzeigen, Team direkt einbinden und ihnen Kontrolle geben",
+        "sample_response": "Danke dass Sie das so offen teilen. Das klingt wirklich nach einer schwierigen Erfahrung, und ich verstehe komplett warum Sie vorsichtig sind. Darf ich fragen was genau schiefgelaufen ist? [Zuhoeren] Genau das ist der Punkt: Bei uns gibt es keine Big-Bang-Umstellung. Mein Vorschlag - und ich richte mich dabei an Ihr ganzes Team: SIE entscheiden das Tempo. Wir starten mit 10 Mitarbeitern aus EINER Abteilung. Ihre Kollegin [Name] koennte das begleiten und jederzeit Stopp sagen. Null Risiko. Und das Budget? Fuer so einen Test reden wir ueber 2.800 Euro - weniger als ein Monat Ihrer aktuellen Fehlerkosten.",
+        "key_techniques": ["Trauma validieren", "Team direkt ansprechen", "Skeptikerin zur Kontrolle einladen", "Minimaler finanzieller Einstieg"]
+      },
+      "wrong_responses": [
+        {"text": "Unser System ist ganz anders als das was Sie damals hatten.", "why_wrong": "Generische Aussage. Wirkt wie Marketing. Geht nicht auf konkretes Trauma ein."},
+        {"text": "Lassen Sie uns die Vergangenheit hinter uns lassen und nach vorne schauen.", "why_wrong": "Invalidiert die Erfahrung des Teams. S-Typ fuehlt sich nicht gehoert."},
+        {"text": "Ich garantiere Ihnen dass das nicht wieder passiert.", "why_wrong": "Leere Versprechen. G-Typ-Kollegin im Team wird das sofort hinterfragen."}
+      ],
+      "success_signals": ["Die skeptische Kollegin stellt eine Frage", "Leiterin entspannt sich sichtbar", "Team diskutiert untereinander konstruktiv"],
+      "fail_signals": ["Kollegin sagt 'Hab ich doch gesagt'", "Leiterin beendet Meeting frueh", "Team schweigt komplett"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_G_beginner",
+      "disg_type": "G",
+      "difficulty": "beginner",
+      "xp": 10,
+      "context": "Erstgespraech mit dem Controlling-Leiter eines Industrieunternehmens (90 MA). Er hat sich vorab Ihre Website angeschaut und sich Notizen gemacht.",
+      "customer_says": "Die Budgetallokation fuer Q1 ist bereits beschlossen. Workwear-Optimierung steht nicht im Haushaltsplan.",
+      "customer_behavior": ["Hat Notizbuch und Taschenrechner dabei", "Spricht praezise und strukturiert", "Fragt nach Dokumentation", "Macht sich Notizen"],
+      "hidden_psychology": "Denkt in Budgetzyklen und Planungsprozessen. Braucht eine logische Erklaerung warum das JETZT und nicht im naechsten Planungszyklus passieren sollte.",
+      "correct_approach": {
+        "module": "Budget-Logik + Planungszyklus",
+        "strategy": "In seiner Sprache argumentieren: Opportunitaetskosten pro Monat Verzoegerung und Planungszyklus-Alignment",
+        "sample_response": "Nachvollziehbar, Herr [Name]. Darf ich Sie etwas fragen: Wann beginnt die Planung fuer Q3? Denn hier die Rechnung: Jeder Monat ohne Optimierung kostet Sie bei 90 Mitarbeitern rund 1.900 Euro an versteckten Verwaltungs- und Fehlerkosten. Wenn wir jetzt eine Analyse machen - kostenlos - haben Sie bis zum naechsten Planungszyklus alle Zahlen fuer einen fundierten Budgetantrag. Soll ich Ihnen das in einem Excel-Format aufbereiten?",
+        "key_techniques": ["Planungszyklus respektieren", "Opportunitaetskosten pro Monat", "Kostenlose Analyse als Einstieg", "Excel anbieten"]
+      },
+      "wrong_responses": [
+        {"text": "Budget ist ja nur eine Frage der Prioritaeten...", "why_wrong": "G-Typ empfindet das als Respektlosigkeit gegenueber seinem Planungsprozess."},
+        {"text": "Andere Unternehmen haben das Budget einfach umgeschichtet.", "why_wrong": "Zu vage. G-Typ will keine Anekdoten sondern Zahlen."},
+        {"text": "Vertrauen Sie mir, das rechnet sich!", "why_wrong": "'Vertrauen Sie mir' ist das Schlimmste was man einem G-Typ sagen kann."}
+      ],
+      "success_signals": ["Oeffnet den Taschenrechner", "Fragt nach der Excel-Vorlage", "Nennt den naechsten Planungstermin"],
+      "fail_signals": ["Klappt Notizbuch zu", "Sagt 'Das passt prozessual nicht'", "Verweist auf Jahresplanung"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_G_advanced",
+      "disg_type": "G",
+      "difficulty": "advanced",
+      "xp": 15,
+      "context": "Zweiter Termin mit dem IT-Leiter und dem Controlling-Leiter eines Mittelstaendlers (180 MA). Beide sind G-Typen. Sie haben Ihre ROI-Zahlen geprueft und Abweichungen gefunden.",
+      "customer_says": "Wir haben Ihre Zahlen nachgerechnet. Bei unserer Struktur kommen wir auf 40% weniger Einsparung als Sie angeben. Und das reicht nicht fuer eine Budget-Freigabe. Ausserdem fehlt in Ihrer Kalkulation der Integrationsaufwand in unsere SAP-Landschaft.",
+      "customer_behavior": ["Beide haben Laptops offen mit eigenen Berechnungen", "Zeigen auf konkrete Zellen in ihrer Excel", "Wechseln sich ab beim Argumentieren", "Sehr sachlich, keine Emotion"],
+      "hidden_psychology": "Sie WOLLEN das System, haben sich aber die Arbeit gemacht es durchzurechnen. Die Abweichung muss erklaert werden oder die Glaubwuerdigkeit ist weg. Der SAP-Punkt ist legitim und muss adressiert werden.",
+      "correct_approach": {
+        "module": "Transparenz-Audit + Co-Kalkulation",
+        "strategy": "Ihre Berechnung ernst nehmen, Abweichung transparent analysieren, SAP-Integration konkret adressieren und gemeinsam NEU rechnen",
+        "sample_response": "Exzellent - genau so sollte man das angehen. Darf ich Ihre Excel sehen? Lassen Sie uns die Abweichung Zeile fuer Zeile durchgehen. [Analyse] Ich sehe - Sie haben die Fehlerkosten konservativer angesetzt. Das ist fair. Nehmen wir IHRE Zahlen als Basis: Selbst bei 40% weniger sind wir bei 11.200 Euro Einsparung. Zum SAP-Punkt: Wir haben Standard-Konnektoren fuer SAP S/4HANA. Implementierungsaufwand: 3 Tage, 4.200 Euro. Soll ich das in Ihre Excel einbauen damit Sie ein vollstaendiges Bild haben?",
+        "key_techniques": ["Ihre Zahlen als Basis nehmen", "Zeile-fuer-Zeile Transparenz", "SAP-Kosten konkret benennen", "In IHREM Tool weiterarbeiten"]
+      },
+      "wrong_responses": [
+        {"text": "Unsere Referenzkunden bestätigen unsere Zahlen.", "why_wrong": "Anekdotische Evidenz vs. ihre konkrete Berechnung. G-Typen vertrauen Daten, nicht Testimonials."},
+        {"text": "Die SAP-Integration ist erfahrungsgemaess unkompliziert.", "why_wrong": "Zu vage. G-Typen wollen Tage, Kosten, Risiken - nicht 'erfahrungsgemaess'."},
+        {"text": "Selbst mit Ihren Zahlen ist der ROI positiv!", "why_wrong": "Geht ueber den SAP-Punkt hinweg. G-Typen hassen wenn ein Punkt ignoriert wird."}
+      ],
+      "success_signals": ["Drehen Laptop zu Ihnen und zeigen Excel", "Akzeptieren die korrigierte Berechnung", "Fragen nach SAP-Referenzprojekten"],
+      "fail_signals": ["Klappen Laptops zu", "Sagen 'Wir rechnen nochmal intern'", "Fordern schriftliches Angebot ohne Termin"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    },
+    {
+      "id": "P002_G_expert",
+      "disg_type": "G",
+      "difficulty": "expert",
+      "xp": 25,
+      "context": "Drittes Gespraech mit dem CFO eines Baukonzerns (350 MA). Der CFO ist ein harter G-Typ der schon zwei andere Software-Projekte gestoppt hat weil die ROI-Versprechen nicht eingehalten wurden. Er hat ein 15-seitiges Audit Ihrer Unterlagen erstellt.",
+      "customer_says": "Ich habe Ihre Unterlagen gruendlich analysiert. Drei Punkte: Erstens, Ihr TCO-Modell ignoriert die indirekten Personalkosten der Umstellung. Zweitens, Ihre Benchmark-Daten sind von 2024, also veraltet. Drittens, die Amortisation basiert auf Best-Case-Annahmen. Unter realistischen Bedingungen rechnet sich das erst in 28 Monaten. Und dafuer gebe ich kein Budget frei.",
+      "customer_behavior": ["Hat ausgedrucktes Audit dabei", "Markierungen in drei Farben", "Spricht methodisch Punkt fuer Punkt", "Kein Laecheln, kein Smalltalk"],
+      "hidden_psychology": "Der CFO wurde in der Vergangenheit von Anbietern enttaeuscht und schuetzt sich durch Hyper-Analyse. Er ist nicht grundsaetzlich gegen das Projekt, aber wird nur durch lueckenlose Beweise ueberzeugt. Sein Ruf steht auf dem Spiel wenn er ein drittes Projekt freigibt das scheitert.",
+      "correct_approach": {
+        "module": "Forensische Transparenz + Audit-Partnerschaft",
+        "strategy": "Jeden seiner drei Punkte einzeln und ehrlich adressieren, bei berechtigter Kritik zugeben, und ihm anbieten das Audit GEMEINSAM zu vervollstaendigen",
+        "sample_response": "Herr [Name], genau solche Gespraechspartner brauche ich. Lassen Sie mich jeden Punkt adressieren: Punkt 1 - indirekter Personalaufwand: Sie haben recht, der fehlt. Geschaetzt 8.400 Euro. Ich baue das ein. Punkt 2 - Benchmark-Daten: Fair. Ich kann Ihnen unsere Q4-2025-Zahlen liefern, die zeigen sogar hoeheres Einsparpotenzial. Punkt 3 - Amortisation: Ihr 28-Monate-Szenario nutzt Worst-Case. Realcase liegt bei 16 Monaten. Mein Vorschlag: Wir bauen gemeinsam ein Modell mit DREI Szenarien - Ihr Worst Case, Realcase, Best Case. Mit Ihren Zahlen, nicht meinen. Und dann entscheiden Sie auf Datenbasis. Wenn keins der Szenarien funktioniert, sage ich Ihnen das ehrlich.",
+        "key_techniques": ["Punkt-fuer-Punkt Adressierung", "Fehler eingestehen wo berechtigt", "Aktuellere Daten nachliefern", "Drei-Szenarien-Modell anbieten", "Ehrlichkeitsversprechen"]
+      },
+      "wrong_responses": [
+        {"text": "Ihre Analyse ist sehr gruendlich, aber in der Praxis sieht das anders aus.", "why_wrong": "Invalidiert seine Arbeit. CFO wird feindlich. Praxis vs. Theorie ist eine Beleidigung fuer einen G-Typ."},
+        {"text": "Unsere anderen Kunden haben die gleichen Bedenken gehabt und sind jetzt sehr zufrieden.", "why_wrong": "Anekdotisch. Er hat drei konkrete analytische Punkte gemacht und bekommt eine Story. Inakzeptabel."},
+        {"text": "Lassen Sie uns einen Piloten machen und die Zahlen in der Praxis validieren.", "why_wrong": "Der CFO wird keinen Piloten freigeben wenn die Theorie nicht stimmt. Er muss erst im Modell ueberzeugt sein."}
+      ],
+      "success_signals": ["Macht sich neue Notizen", "Fragt nach den Q4-Daten", "Will das Drei-Szenarien-Modell", "Oeffnet sein Audit-Dokument am Laptop"],
+      "fail_signals": ["Legt Audit auf den Stapel 'Erledigt'", "Sagt 'Ich habe genug gesehen'", "Verweist auf andere Prioritaeten"],
+      "scoring": {"framework_adherence": 40, "disg_adaptation": 30, "roi_quantification": 20, "closing_technique": 10}
+    }
+  ]
+}

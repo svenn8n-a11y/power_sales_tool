@@ -58,14 +58,31 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
         disg: disg
     }
 
-    // 4. Load User Progress (for "Completed Types")
+    // 4. Load all lessons for Next Lesson navigation
+    const { data: allLessons } = await supabase
+        .from('lessons')
+        .select('id, slug, title')
+        .order('slug', { ascending: true })
+
+    const validLessons = allLessons?.filter(l =>
+        !l.slug.startsWith('batch') &&
+        l.slug.length >= 4
+    ) || []
+
+    // 5. Load User Progress (for "Completed Types")
     const { data: progress } = await supabase
         .from('user_progress')
         .select('completed_types, completed')
-        .match({ user_id: user.id, lesson_id: lessonId })
+        .match({ user_id: user.id, lesson_id: lesson.id })
         .single()
 
     const completedTypes = progress?.completed_types || []
+
+    // 6. Calculate Next Lesson
+    const currentIndex = validLessons.findIndex(l => l.id === lesson.id)
+    const nextLesson = currentIndex >= 0 && currentIndex < validLessons.length - 1
+        ? validLessons[currentIndex + 1]
+        : null
 
     return (
         <div className="max-w-6xl mx-auto space-y-8 pb-20">
@@ -92,11 +109,13 @@ export default async function LessonPage({ params }: { params: Promise<{ lessonI
 
             {/* NEW INTERACTIVE TYPE TRAINING */}
             <LessonInteractive
-                lessonId={lessonId}
+                lessonId={lesson.id}
                 userId={user.id}
                 disgMatrix={lesson.disg_matrix}
                 fullContent={lesson.content}
                 initialCompletedTypes={completedTypes}
+                level={lesson.level}
+                nextLessonSlug={nextLesson?.slug} // Pass Next Lesson
             />
 
         </div>

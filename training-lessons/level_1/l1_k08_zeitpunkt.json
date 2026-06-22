@@ -1,0 +1,123 @@
+{
+  "slug": "l1_k08_zeitpunkt",
+  "title": "Einwand: Jetzt ist kein guter Zeitpunkt",
+  "level": 1,
+  "tile_group": "7-12",
+  "category": "Timing & Prioritäten",
+  "industry": "Hochbau",
+  "product": "Kleidungsmanagement-System",
+  "source_objection": "P043",
+  "items": [
+    {
+      "id": "l1_k08_D",
+      "correct_type": "D",
+      "context": "Bauleiter (80 MA) mitten im Großprojekt, unter Zeitdruck, will das Gespräch schnell beenden.",
+      "core": {
+        "customer_quote": "Hören Sie, jetzt ist kein guter Zeitpunkt. Wir stecken mitten in einem Großprojekt. Rufen Sie in drei Monaten nochmal an.",
+        "tone": "Schnell, kurze abgehackte Sätze, fallende Satzmelodie, bestimmt.",
+        "body_language": [
+          "Schaut wiederholt auf die Uhr",
+          "Steht bereits halb auf",
+          "Minimaler Blickkontakt"
+        ],
+        "signal_words": ["kein guter Zeitpunkt", "in drei Monaten", "rufen Sie an"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, abgehackt, Imperativ 'Rufen Sie ... an', fallende Melodie.",
+          "body": "Uhrblick und halbes Aufstehen - Tempo- und Kontrollsignal.",
+          "question_type": "Keine Frage, klare Ansage und Terminvorgabe."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn; echter Zeitdruck plus bequemer Vorwand, will keine Entscheidung treffen."
+      },
+      "wrong_type_hints": {
+        "G": "'in drei Monaten' wirkt geplant, aber er bleibt schnell und nennt keine Datengrundlage - G wäre monoton und schickte einen Prüfauftrag, nicht eine Terminvorgabe.",
+        "S": "Kein Team-Verweis, kein Zögern; er treibt und beendet, statt sich abzusichern.",
+        "I": "Keine Anekdote, keine Wärme; knapp und abweisend."
+      }
+    },
+    {
+      "id": "l1_k08_I",
+      "correct_type": "I",
+      "context": "Gleicher Aufschub. Der Gesprächspartner bleibt freundlich und erzählerisch.",
+      "core": {
+        "customer_quote": "Ach, das ist ja alles spannend, aber jetzt ist wirklich kein guter Moment. Wir haben gerade den Betriebsausflug hinter uns und nächste Woche kommt die Betriebsversammlung. Danach reden wir nochmal, ja?",
+        "tone": "Schnell, melodisch schwankend, lacht, erzählt Anekdoten.",
+        "body_language": [
+          "Lächelt viel",
+          "Nickt häufig ohne Festlegung",
+          "Sucht persönliche Verbindung"
+        ],
+        "signal_words": ["spannend", "Betriebsausflug", "danach reden wir"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnell, melodisch, Anekdoten-Einstieg 'Betriebsausflug', emotionales 'spannend'.",
+          "body": "Vieles Lächeln, häufiges Nicken ohne Verbindlichkeit.",
+          "question_type": "Sucht die Beziehung, kein Sach- oder Datenpunkt; 'ja?' als Zustimmungssuche."
+        },
+        "hidden_psychology": "Anerkennung; mag den Verkäufer, will die Beziehung nicht gefährden, versteckt Entscheidungsangst hinter Freundlichkeit - Betriebsversammlung ist Vorwand."
+      },
+      "wrong_type_hints": {
+        "S": "Das Aufschieben wirkt wie S, aber er bleibt schnell, melodisch, erzählend statt langsam/leise - I weicht charmant aus, S weicht ängstlich aus.",
+        "D": "Kein Zeitdruck-Befehl; warm und ausschweifend statt knapp.",
+        "G": "Keine Kapazitätsbegründung mit Zahlen; reine Geschichten und Stimmung."
+      }
+    },
+    {
+      "id": "l1_k08_S",
+      "correct_type": "S",
+      "context": "Gleicher Aufschub. Der Lagerleiter wirkt belastet von der letzten Umstellung.",
+      "core": {
+        "customer_quote": "Das ist sicher alles gut und schön, aber jetzt ist wirklich kein guter Zeitpunkt. Wir haben uns gerade erst an das neue Lagersystem gewöhnt, und die Kollegen sind schon genervt von den ganzen Änderungen. Vielleicht später mal.",
+        "tone": "Langsam, leise, zögerlich, gleichmäßig.",
+        "body_language": [
+          "Reduzierter Blickkontakt (40-50 Prozent), schaut zwischendurch weg",
+          "Nickt höflich, aber unverbindlich",
+          "Verweist auf das Team"
+        ],
+        "signal_words": ["gewöhnt", "Kollegen genervt", "vielleicht später"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, leise, Konjunktiv-nahes 'vielleicht später', Verweis auf Bewährtes 'gerade gewöhnt'.",
+          "body": "Reduzierter Blickkontakt (40-50 Prozent), unverbindliches Nicken.",
+          "question_type": "Keine Frage; schützt das Team vor weiterer Veränderung."
+        },
+        "hidden_psychology": "Sicherheit und Stabilität; die letzte Umstellung war stressig, er will nicht als Störfaktor gelten."
+      },
+      "wrong_type_hints": {
+        "I": "Team-Bezug klingt sozial wie I, aber Tonfall langsam/leise und ängstlich statt schnell/melodisch - S fürchtet Veränderung, I sucht Beziehung.",
+        "D": "Kein Tempo, kein Befehl; er bremst zögerlich statt zu treiben.",
+        "G": "'gewöhnt / genervt' ist emotionale Teamsorge, keine Kapazitäts- oder Datenbegründung."
+      }
+    },
+    {
+      "id": "l1_k08_G",
+      "correct_type": "G",
+      "context": "Gleicher Aufschub. Der Controller ist mitten im Quartalsabschluss.",
+      "core": {
+        "customer_quote": "Wir sind mitten im Quartalsabschluss. Ich habe für sowas jetzt keine Kapazität. Schicken Sie mir Unterlagen, ich schaue mir das an, wenn ich Zeit habe.",
+        "tone": "Mittleres Tempo, monoton, präzise und kurz, kein Smalltalk.",
+        "body_language": [
+          "Blickt auf den Monitor, tippt nebenbei",
+          "Sachlich, keine emotionale Färbung"
+        ],
+        "signal_words": ["Quartalsabschluss", "Kapazität", "Unterlagen schicken"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, sachlicher Kapazitätsgrund 'Quartalsabschluss', Aufforderung nach Unterlagen.",
+          "body": "Parallele Arbeit am Monitor, kein Smalltalk.",
+          "question_type": "Verlangt schriftliches Material zur eigenen Prüfung statt Gespräch."
+        },
+        "hidden_psychology": "Logik und Qualität; echter Zeitmangel, aber 'Unterlagen schicken' ist sein Abwimmel-Standard - er liest sie nur, wenn eine Zahl sofort ins Auge springt."
+      },
+      "wrong_type_hints": {
+        "D": "'keine Kapazität' wirkt bestimmend, aber er bleibt monoton und will Unterlagen prüfen - D wollte das Ergebnis sofort, nicht Papier zum Nachlesen.",
+        "S": "Kein Team-Verweis, keine Veränderungsangst; nüchterner Kapazitätsgrund.",
+        "I": "Keine Wärme, keine Anekdote; rein sachlich und kurz angebunden."
+      }
+    }
+  ]
+}

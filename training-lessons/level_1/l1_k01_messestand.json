@@ -1,0 +1,124 @@
+{
+  "slug": "l1_k01_messestand",
+  "title": "Erstkontakt am Messestand",
+  "level": 1,
+  "tile_group": "1-6",
+  "category": "Erstkontakt",
+  "industry": "Workwear",
+  "product": "Kleidungsmanagement-System",
+  "items": [
+    {
+      "id": "l1_k01_D",
+      "correct_type": "D",
+      "context": "Ein Besucher steuert zielstrebig auf den Stand zu, bleibt frontal vor Ihnen stehen, nimmt keinen Flyer.",
+      "core": {
+        "customer_quote": "Ich habe wenig Zeit. Was machen Sie hier - in einem Satz?",
+        "tone": "Schnell (4,5-6,0 Silben/s), knapp, fallende Satzmelodie am Satzende, raumfüllende Lautstärke.",
+        "body_language": [
+          "Vorwärtsneigung 10-15 Grad",
+          "Fester Blickkontakt über 70 Prozent",
+          "Zeigegeste",
+          "Blick zur Uhr, sobald Sie ausholen"
+        ],
+        "signal_words": ["wenig Zeit", "in einem Satz", "was machen Sie"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Knappes, schnelles Tempo, fallende Satzmelodie, Imperativ-nahe Verkürzung 'in einem Satz'.",
+          "body": "Vorwärtsneigung, fester Blick, Uhrblick bei Ausschweifen.",
+          "question_type": "Will sofort die Quintessenz, kein Detail."
+        },
+        "hidden_psychology": "Kontrolle und Zeitgewinn - die Zeitvorgabe ist Dominanzsignal, kein Stress."
+      },
+      "wrong_type_hints": {
+        "I": "Kein Anekdoten-Einstieg, keine schwankende Melodie, kein Status-Bezug - er drängt aufs Ergebnis, nicht auf Beziehung.",
+        "S": "Tempo schnell statt langsam, drängt statt zögert; S bliebe leise und suchte Absicherung.",
+        "G": "Keine Datenfrage, kein Rechenweg; G bliebe monoton und wollte den Beleg, nicht den Einzeiler."
+      }
+    },
+    {
+      "id": "l1_k01_I",
+      "correct_type": "I",
+      "context": "Eine Besucherin kommt lachend an den Stand, hat schon zwei andere Stände hinter sich und erzählt davon.",
+      "core": {
+        "customer_quote": "Tolle Halle dieses Jahr! Das erinnert mich an die Messe in München - da war was los. Sagen Sie, wer aus der Branche, von dem man spricht, arbeitet schon mit Ihnen?",
+        "tone": "Sehr schnell (5,0-7,0 Silben/s), stark schwankende Tonhöhe, lacht zwischendurch, springt vom Thema.",
+        "body_language": [
+          "Offene Arme, ausladende Gestik",
+          "Duchenne-Lächeln, hochgezogene Brauen",
+          "Lehnt sich beim Erzählen vor"
+        ],
+        "signal_words": ["toll", "das erinnert mich", "von dem man spricht"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Schnellstes Tempo, melodisch schwankend, Anekdoten-Einstieg 'das erinnert mich'.",
+          "body": "Ausladende Gestik, Duchenne-Lächeln.",
+          "question_type": "Wer aus der Branche, von dem man spricht - Status und Anerkennung."
+        },
+        "hidden_psychology": "Anerkennung und Neuheit; der Referenz-Wunsch ist Status, nicht Konsenssuche."
+      },
+      "wrong_type_hints": {
+        "D": "Kein Zeitdruck, kein Ergebnis-Fokus; sie genießt das Gespräch statt es abzukürzen.",
+        "S": "Frage nach 'von dem man spricht' ist Status, nicht Rückversicherung; S fragte langsam und leise nach Sicherheit, nicht nach Glanz.",
+        "G": "Keine Daten, keine Studie - Begeisterung und soziale Beweise statt Kennzahlen."
+      }
+    },
+    {
+      "id": "l1_k01_S",
+      "correct_type": "S",
+      "context": "Ein Besucher bleibt am Rand des Stands stehen, schaut sich um, spricht von sich aus nicht an.",
+      "core": {
+        "customer_quote": "Ich schaue mich erst mal in Ruhe um ... Wie machen das eigentlich andere Betriebe in unserer Größe?",
+        "tone": "Langsam (2,5-3,5 Silben/s), leise, lange Pausen, flache Satzmelodie mit leichtem Anstieg am Ende.",
+        "body_language": [
+          "Zurückgelehnt/abgewandt, geschlossene Haltung",
+          "Kleine selbstberuhigende Gesten",
+          "Blickkontakt 40-50 Prozent"
+        ],
+        "signal_words": ["in Ruhe", "andere Betriebe", "in unserer Größe"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Langsam, leise, Pausen; 'Wie machen das andere?' ist laut Quelle ein S-Cold-Reading-Signal, nicht I.",
+          "body": "Zurückgelehnt, geschlossen, geringer Blickkontakt.",
+          "question_type": "Sucht Orientierung an Vergleichbaren, kein Druck."
+        },
+        "hidden_psychology": "Sicherheit und Gruppenkonsens - er will sehen, dass es bei Ähnlichen bewährt ist."
+      },
+      "wrong_type_hints": {
+        "I": "'andere Betriebe' sucht Rückendeckung, nicht Status; Tonfall langsam/leise statt schnell/melodisch.",
+        "D": "Kein Zeitdruck, kein Ergebnis-Fokus; er hält sich zurück statt zu drängen.",
+        "G": "Fragt nach anderen Betrieben, nicht nach Daten/Studie; keine Kennzahl, keine Kirchturmgeste."
+      }
+    },
+    {
+      "id": "l1_k01_G",
+      "correct_type": "G",
+      "context": "Ein Besucher hat das Standschild gelesen, hält ein eigenes Notizbuch und steht in deutlichem Abstand.",
+      "core": {
+        "customer_quote": "Bevor ich Zeit investiere: Haben Sie belastbare Zahlen, wie sich das in einem Betrieb wie unserem auswirkt?",
+        "tone": "Mittleres Tempo (3,0-4,0 Silben/s), monoton, Denkpausen 2-3 Sekunden, kontrollierte Lautstärke.",
+        "body_language": [
+          "Aufrecht, Distanzzone über 80 cm",
+          "Kirchturmgeste",
+          "Macht Notizen"
+        ],
+        "signal_words": ["belastbare Zahlen", "auswirkt", "Betrieb wie unserem"]
+      },
+      "resolution": {
+        "recognized_by": {
+          "language": "Monoton, präzise, Denkpausen, Frage nach Belegen 'belastbare Zahlen'.",
+          "body": "Aufrecht, distanziert, Kirchturmgeste, Notizen.",
+          "question_type": "Will Datenbeleg vor Zeitinvestition, kein Ergebnis-Sofort."
+        },
+        "hidden_psychology": "Logik und Qualität; die Datenfrage ist Prüfsignal, kein Desinteresse."
+      },
+      "wrong_type_hints": {
+        "D": "'Bevor ich Zeit investiere' klingt zeitbewusst, aber er bleibt monoton und will den Beleg - D würde lauter, schneller und wollte das Ergebnis sofort.",
+        "I": "Keine Begeisterung, kein Status, keine Anekdote; nüchtern und faktenorientiert.",
+        "S": "Kein Team-Verweis, kein 'in Ruhe umsehen'; er prüft aktiv mit eigener Frage statt abzuwarten."
+      }
+    }
+  ]
+}

@@ -1,6 +1,7 @@
 import { Flame, Trophy, Award, Star } from 'lucide-react'
 
-export default function GamificationStats({ streak, badges, totalXp }: any) {
+export default function GamificationStats({ streak, badges, totalXp, pp = 0 }: any) {
+    const practicePoints = pp || 0
     // Current Streak Data
     const currentStreak = streak?.current_streak || 0
     const isFire = currentStreak > 0
@@ -9,7 +10,7 @@ export default function GamificationStats({ streak, badges, totalXp }: any) {
     const recentBadges = badges?.sort((a: any, b: any) => new Date(b.earned_at).getTime() - new Date(a.earned_at).getTime()).slice(0, 3) || []
 
     return (
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-4 mb-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-4 gap-4 mb-8">
 
             {/* STREAK CARD */}
             <div className="bg-gradient-to-br from-orange-500 to-red-600 rounded-2xl p-6 text-white shadow-lg shadow-orange-500/20 relative overflow-hidden">
@@ -41,6 +42,22 @@ export default function GamificationStats({ streak, badges, totalXp }: any) {
                     <p className="text-xs mt-2 opacity-70">Level-Aufstieg in Kürze...</p>
                 </div>
                 <Star className="absolute -bottom-4 -right-4 w-32 h-32 text-indigo-400 opacity-20 rotate-12" />
+            </div>
+
+            {/* PRACTICE POINTS CARD (Fleiß-Belohnung für Wiederholungen) */}
+            <div className="bg-gradient-to-br from-emerald-500 to-teal-600 rounded-2xl p-6 text-white shadow-lg shadow-emerald-500/20 relative overflow-hidden">
+                <div className="relative z-10">
+                    <div className="flex items-center gap-2 mb-2 opacity-80">
+                        <Award className="w-5 h-5" />
+                        <span className="text-sm font-bold uppercase tracking-wider">Practice Points</span>
+                    </div>
+                    <div className="text-4xl font-black flex items-baseline gap-2">
+                        {practicePoints}
+                        <span className="text-lg font-medium opacity-80">PP</span>
+                    </div>
+                    <p className="text-xs mt-2 opacity-70">Jede Wiederholung zahlt sich aus.</p>
+                </div>
+                <Award className="absolute -bottom-4 -right-4 w-32 h-32 text-emerald-300 opacity-20 rotate-12" />
             </div>
 
             {/* BADGES PREVIEW */}
